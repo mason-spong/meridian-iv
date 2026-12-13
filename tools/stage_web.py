@@ -12,6 +12,7 @@ from urllib.parse import quote
 from build import digest, out, require, root, work
 
 PAGES = ('index.html', 'Guide.html')
+FILM_URL = 'https://www.youtube.com/watch?v=0kmZ85pZ2b0'
 PRINTS = 'Meridian-IV-Prints.zip'
 ASSEMBLY = 'Meridian-IV-UNPRINTED.glb'
 DEMO = 'Meridian-IV-Demo.zip'
@@ -98,7 +99,8 @@ def build_site(args):
         return f'href="{repo}/{kind}/{args.tag}/{quote(path)}"'
 
     shell = files['index.html'].decode()
-    nav = f'''<nav id="workLinks" aria-label="Project files">
+    nav = f'''<nav id="workLinks" aria-label="Project links">
+ <a href="{FILM_URL}" target="_blank" rel="noopener">Watch the launch film <span>YouTube ↗</span></a>
  <a href="Guide.html">Build guide <span>↗</span></a>
  <a href="{repo}/blob/{args.tag}/conversations/Transcript.md" target="_blank" rel="noopener">Conversations <span>GitHub ↗</span></a>
  <a href="{release}{PRINTS}">Print projects <span>3MF ZIP ↓</span></a>
@@ -164,7 +166,7 @@ def build_site(args):
     require(len([k for k in linked if k.endswith('.3mf')]) == 10, 'Incomplete project links')
     for page, text in pages.items():
         for ref in re.findall(r'\b(?:href|src)="([^"]+)"', text):
-            require(ref in PAGES or ref == args.cdn or ref.startswith(base) or ref.startswith(('#', 'https://', 'data:')), page + ' ' + ref)
+            require(ref in PAGES or ref in (args.cdn, FILM_URL) or ref.startswith(base) or ref.startswith(('#', 'https://', 'data:')), page + ' ' + ref)
         require('Renderer.zip' not in text, 'Unexpected local source archive')
     require(all(base + key in '\n'.join(pages.values()) for key in cdn), 'Unused CDN asset')
 

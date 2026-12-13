@@ -1,6 +1,6 @@
 # Meridian № 04
 
-**[Try the lathe in your browser](https://masonspong.com/projects/meridian/)** · [Design conversations](conversations/Transcript.md) · [Film source](film/README.md) · [MIT](LICENSE)
+**[Try the lathe in your browser](https://masonspong.com/projects/meridian/)** · [Watch the launch film](https://www.youtube.com/watch?v=0kmZ85pZ2b0) · [Design conversations](conversations/Transcript.md) · [Film source](film/README.md) · [MIT](LICENSE)
 
 Turn the crank, cut a groove in wax, then take the lathe apart to see how it works. Tap the question mark for a walkthrough of your first cut.
 

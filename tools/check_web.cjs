@@ -34,7 +34,11 @@ async function visit(context, width, height, warm) {
   await p.click('#prototype');
   const menu = p.locator('#workLinks a');
   assert.match(await p.innerText('#prototypePage'), /never been 3D printed/);
-  const links = await menu.evaluateAll(items => items.map(item => item.href));
+  const [film, ...links] = await menu.evaluateAll(items => items.map(item => item.href));
+  assert.equal(film, 'https://www.youtube.com/watch?v=0kmZ85pZ2b0');
+  assert.equal(await menu.first().getAttribute('target'), '_blank');
+  assert.match(await menu.first().getAttribute('rel'), /\bnoopener\b/);
+  await menu.first().click({trial:true, timeout:4000});
   assert.equal(links.length, 6);
   assert.equal(links[0], origin+'Guide.html');
   assert(links[1].endsWith('/conversations/Transcript.md'));

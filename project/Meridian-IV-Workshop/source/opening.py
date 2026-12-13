@@ -8,7 +8,7 @@ def package(page,points,roads):
     page=page.replace('<button id="project"', '<button id="prototype" aria-haspopup="dialog">Unprinted prototype</button><button id="project"',1)
     page=page.replace('<div id="setupPage">',file('prototype.html')+'<div id="setupPage">',1)
     page=page.replace(" $('#learn').onclick=", " $('#prototype').onclick=()=>panel('prototypePage');\n $('#learn').onclick=",1)
-    page=page.replace('<div id="helpPage">','<div id="helpPage"><p><b>Simulation only.</b> This design has never been printed, assembled or tested in real life.</p>',1)
+    page=page.replace('<div id="helpPage">','<div id="helpPage"><p><b>Simulation only.</b> This lathe has never been printed, assembled or physically tested.</p>',1)
     # The title and close button share a fixed row. Only the active page scrolls.
     page=page.replace('<dialog id="benchPanel">', '<dialog id="benchPanel" aria-labelledby="panelTitle"><h2 id="panelTitle" tabindex="-1" autofocus></h2>',1)
     page=page.replace(' if(!d.open)d.showModal();d.scrollTop=0;', """ const body=document.getElementById(id);
@@ -20,8 +20,8 @@ def package(page,points,roads):
     p=page.replace('<body class="practice">','<body class="practice opening">')
     p=p.replace('</style>',file('opening.css')+'</style>',1)
     p=p.replace('<div id="canvas"><div id="loading" role="status">Preparing model…</div></div>',file('opening.html')+'<div id="canvas"></div>')
-    p=p.replace('<title>Meridian IV · The workshop</title>','''<title>Meridian № 04 · Unprinted hand lathe simulation</title>
-<meta name="description" content="Turn a wax blank on a hand-cranked miniature lathe, take it apart and explore its 3D printing plates.">
+    p=p.replace('<title>Meridian IV · The workshop</title>','''<title>Meridian № 04 · Interactive wax lathe</title>
+<meta name="description" content="Cut a groove in wax, take the lathe apart and watch the parts print layer by layer. A simulation of an unprinted prototype.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%23182f46'/%3E%3Cpath fill='%23e3b762' d='M16 2l2 10 6-4-4 6 10 2-10 2 4 6-6-4-2 10-2-10-6 4 4-6-10-2 10-2-4-6 6 4z'/%3E%3C/svg%3E">''')
     p=p.replace('</main>','</main>\n<script>'+file('opening.js')+'</script>',1)
     a=p.index("const raw = '")

@@ -34,7 +34,7 @@ const debut=(()=>{
   by('retryBench').hidden=false;
   by('retryBench').firstElementChild.textContent=/webgl|context/i.test(String(error))?
    'The 3D view needs WebGL. Enable hardware acceleration or open Meridian in another browser.':
-   'The workshop couldn’t finish loading. Try again in a current browser with the full file.';
+   'Meridian couldn’t load. Try again or open it in another browser.';
   by('retryBench').lastElementChild.onclick=()=>location.reload();
   paper.setAttribute('role','alert');paper.removeAttribute('aria-label')
  }

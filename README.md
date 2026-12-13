@@ -1,18 +1,17 @@
 # Meridian № 04
 
-[Workshop](#explore) · [Design conversations](conversations/Transcript.md) · [Film source](film/README.md) · [MIT](LICENSE)
+**[Try the lathe in your browser](https://masonspong.com/projects/meridian/)** · [Design conversations](conversations/Transcript.md) · [Film source](film/README.md) · [MIT](LICENSE)
 
-**Unprinted digital prototype**
+Turn the crank, cut a groove in wax, then take the lathe apart to see how it works. Tap the question mark for a walkthrough of your first cut.
 
-This hand-cranked wax lathe has never been printed, assembled or physically tested. All images show a simulation. The design has no demonstrated cutting performance, dimensional accuracy, service life or safe operating envelope.
+**Unprinted prototype.** This hand-cranked lathe has never been printed, assembled or physically tested. All images are renders. Fit, accuracy, durability and safe operation remain unverified.
 
 ![Rendered navy and brass miniature lathe with a wax blank and two bench clamps](project/Meridian-IV-Workshop/images/Meridian.jpg)
 
 ## Explore
 
-- **Find the files.** Open the repository’s Releases tab for the downloadable packages. During private review the release is a draft visible to maintainers. You can also [build from source](docs/REBUILD.md).
-- **Try the lathe.** Extract the Demo ZIP and open Meridian IV.html in a WebGL browser. No server or account is required. Drag to orbit, tap Crank to turn and use the question mark for the first simulated pass.
-- **Inspect the design.** Extract the Workshop ZIP and open Guide.html. Select **Unprinted prototype** in the packaged viewer for the guide, project story and downloads.
+- **Use it offline.** Download the Demo ZIP from [Releases](https://github.com/mason-spong/meridian-iv/releases), extract it and open `Meridian IV.html` in a WebGL browser.
+- **Inspect the design.** Open the [illustrated build guide](https://masonspong.com/projects/meridian/Guide.html) or download the Workshop ZIP for the guide, model and engineering reports.
 - **Read the [design conversations](conversations/Transcript.md).** Thirty exchanges about the machine, the simulator and the film. See the [chapter notes](conversations/README.md) for engineering context.
 - **Review the [manufacturing plan](docs/PRINT-STATUS.txt).** The nine editable H3C projects include three trials. Plate 14 is an optional joint sample. Recheck profiles and slice locally. No machine job is supplied.
 - **Reproduce the [digital release](docs/REBUILD.md).** The full checkout contains source, design snapshots, calibration assumptions and renderer inputs. See [checksums](docs/SHA256SUMS) and [review notes](docs/REVIEW.md).

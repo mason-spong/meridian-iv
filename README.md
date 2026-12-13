@@ -12,7 +12,7 @@ Turn the crank, cut a groove in wax, then take the lathe apart to see how it wor
 
 - **Use it offline.** Download the Demo ZIP from [Releases](https://github.com/mason-spong/meridian-iv/releases), extract it and open `Meridian IV.html` in a WebGL browser.
 - **Inspect the design.** Open the [illustrated build guide](https://masonspong.com/projects/meridian/Guide.html) or download the Workshop ZIP for the guide, model and engineering reports.
-- **Read the [design conversations](conversations/Transcript.md).** Thirty exchanges about the machine, the simulator and the film. See the [chapter notes](conversations/README.md) for engineering context.
+- **Read the [design conversations](conversations/Transcript.md).** Follow 19 chapters of prompts, replies and expandable progress updates. Jump to [the clamp redesign](conversations/chapters/06.md), [wax and chips](conversations/chapters/10.md) or [the final cut](conversations/chapters/18.md).
 - **Review the [manufacturing plan](docs/PRINT-STATUS.txt).** The nine editable H3C projects include three trials. Plate 14 is an optional joint sample. Recheck profiles and slice locally. No machine job is supplied.
 - **Reproduce the [digital release](docs/REBUILD.md).** The full checkout contains source, design snapshots, calibration assumptions and renderer inputs. See [checksums](docs/SHA256SUMS) and [review notes](docs/REVIEW.md).
 - **[Make the film](film/README.md).** Inspect the camera, render a proof, rebuild the score or export a 68-second study using the simulator.

@@ -1,6 +1,6 @@
 # Making Meridian
 
-Start with [30 exchanges from the design conversation](Transcript.md). These excerpts include both sides of the discussion and some ideas that changed during development.
+Read the [design conversation in 19 chapters](Transcript.md), from the first proposal to the final film and the print viewer update. Expand the progress notes in each chapter to follow the work between replies.
 
 The four shorter chapters below pair selected requests with editorial summaries. Punctuation in these chapters is normalized. The collection omits raw logs, personal details and private attachments.
 

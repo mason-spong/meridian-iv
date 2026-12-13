@@ -1,4 +1,4 @@
-# Review edition 0.1.5
+# Reviewing Meridian № 04
 
 **Unprinted, unassembled, physically untested.** The purpose of this release is to demonstrate the software and invite design review.
 

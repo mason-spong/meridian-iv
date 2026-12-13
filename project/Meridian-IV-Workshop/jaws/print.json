@@ -1,0 +1,117 @@
+[
+  {
+    "part": "100-Anchor",
+    "file": "print/100-Anchor-N.stl",
+    "color": "N"
+  },
+  {
+    "part": "100-Anchor",
+    "file": "print/100-Anchor-G.stl",
+    "color": "G"
+  },
+  {
+    "part": "110-Anchor",
+    "file": "print/110-Anchor-N.stl",
+    "color": "N"
+  },
+  {
+    "part": "110-Anchor",
+    "file": "print/110-Anchor-G.stl",
+    "color": "G"
+  },
+  {
+    "part": "101-Shoe-nut",
+    "file": "print/101-Shoe-nut-G.stl",
+    "color": "G"
+  },
+  {
+    "part": "111-Shoe-nut",
+    "file": "print/111-Shoe-nut-G.stl",
+    "color": "G"
+  },
+  {
+    "part": "102-Clamp-wheel",
+    "file": "print/102-Clamp-wheel-N.stl",
+    "color": "N"
+  },
+  {
+    "part": "102-Clamp-wheel",
+    "file": "print/102-Clamp-wheel-G.stl",
+    "color": "G"
+  },
+  {
+    "part": "102-Clamp-wheel",
+    "file": "print/102-Clamp-wheel-S.stl",
+    "color": "S"
+  },
+  {
+    "part": "112-Clamp-wheel",
+    "file": "print/112-Clamp-wheel-N.stl",
+    "color": "N"
+  },
+  {
+    "part": "112-Clamp-wheel",
+    "file": "print/112-Clamp-wheel-G.stl",
+    "color": "G"
+  },
+  {
+    "part": "112-Clamp-wheel",
+    "file": "print/112-Clamp-wheel-S.stl",
+    "color": "S"
+  },
+  {
+    "part": "103-Pressure-cup",
+    "file": "print/103-Pressure-cup-K.stl",
+    "color": "K"
+  },
+  {
+    "part": "113-Pressure-cup",
+    "file": "print/113-Pressure-cup-K.stl",
+    "color": "K"
+  },
+  {
+    "part": "104-Escutcheon",
+    "file": "print/104-Escutcheon-N.stl",
+    "color": "N"
+  },
+  {
+    "part": "104-Escutcheon",
+    "file": "print/104-Escutcheon-G.stl",
+    "color": "G"
+  },
+  {
+    "part": "114-Escutcheon",
+    "file": "print/114-Escutcheon-N.stl",
+    "color": "N"
+  },
+  {
+    "part": "114-Escutcheon",
+    "file": "print/114-Escutcheon-G.stl",
+    "color": "G"
+  },
+  {
+    "part": "01-Bed",
+    "file": "print/01-Bed-K.stl",
+    "color": "K"
+  },
+  {
+    "part": "01-Bed",
+    "file": "print/01-Bed-B.stl",
+    "color": "B"
+  },
+  {
+    "part": "01-Bed",
+    "file": "print/01-Bed-G.stl",
+    "color": "G"
+  },
+  {
+    "part": "01-Bed",
+    "file": "print/01-Bed-N.stl",
+    "color": "N"
+  },
+  {
+    "part": "01-Bed",
+    "file": "print/01-Bed-W.stl",
+    "color": "W"
+  }
+]

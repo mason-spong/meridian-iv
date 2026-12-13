@@ -1,0 +1,665 @@
+mode,k,plow,depth,n,runout,phase,uneven,jump,rate,peak,axisPeak,need,force,chip,result
+ring,3.5,0.045,0.1,0,0,0,false,0,0,1.01078,0,0.424527,0.527841,0.1,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,3.5,0.045,0.1,1,0,0,false,0,0,1.002294,0,0.420963,0.516517,0.097769,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,3.5,0.045,0.1,2,0,0,false,0,0,0.845772,0,0.355224,0.30897,0.050166,clear
+ring,3.5,0.045,0.1,4,0,0,false,0,0,0.756549,0,0.317751,0.190298,0.025084,clear
+ring,3.5,0.045,0.1,8,0,0,false,0,0,0.710508,0,0.298413,0.128936,0.012549,clear
+ring,3.5,0.1,0.1,0,0,0,false,0,0,1.070763,0,0.44972,0.607591,0.1,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,3.5,0.1,0.1,1,0,0,false,0,0,1.00076,0,0.420319,0.51418,0.081594,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,3.5,0.1,0.1,2,0,0,false,0,0,0.905268,0,0.380213,0.388205,0.050175,clear
+ring,3.5,0.1,0.1,4,0,0,false,0,0,0.816612,0,0.342977,0.27035,0.025091,clear
+ring,3.5,0.1,0.1,8,0,0,false,0,0,0.770322,0,0.323535,0.208623,0.01255,clear
+ring,6.3,0.045,0.1,0,0,0,false,0,0,1.289127,0,0.541433,0.897914,0.1,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,6.3,0.045,0.1,1,0,0,false,0,0,1.000247,0,0.420104,0.513019,0.056729,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,6.3,0.045,0.1,2,0,0,false,0,0,0.992291,0,0.416762,0.504096,0.050171,clear
+ring,6.3,0.045,0.1,4,0,0,false,0,0,0.831838,0,0.349372,0.290643,0.025087,clear
+ring,6.3,0.045,0.1,8,0,0,false,0,0,0.748692,0,0.314451,0.179801,0.012548,clear
+ring,6.3,0.1,0.1,0,0,0,false,0,0,1.34911,0,0.566626,0.977664,0.1,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,6.3,0.1,0.1,1,0,0,false,0,0,1.003909,0,0.421642,0.517723,0.048552,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,6.3,0.1,0.1,2,0,0,false,0,0,1.000945,0,0.420397,0.513781,0.048088,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,6.3,0.1,0.1,4,0,0,false,0,0,0.8915,0,0.37443,0.370141,0.025095,clear
+ring,6.3,0.1,0.1,8,0,0,false,0,0,0.808391,0,0.339524,0.259353,0.012547,clear
+ring,8.2,0.045,0.1,0,0,0,false,0,0,1.478005,0,0.620762,1.149035,0.1,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.045,0.1,1,0,0,false,0,0,1.005872,0,0.422466,0.520261,0.045062,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.045,0.1,2,0,0,false,0,0,1.002234,0,0.420938,0.515426,0.044625,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.045,0.1,4,0,0,false,0,0,0.883042,0,0.370878,0.358888,0.025092,clear
+ring,8.2,0.045,0.1,8,0,0,false,0,0,0.774507,0,0.325293,0.214203,0.012546,clear
+ring,8.2,0.1,0.1,0,0,0,false,0,0,1.537989,0,0.645955,1.228785,0.1,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.1,0.1,1,0,0,false,0,0,1.001334,0,0.42056,0.514105,0.037798,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.1,0.1,2,0,0,false,0,0,1.000842,0,0.420354,0.513451,0.037739,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.1,0.1,4,0,0,false,0,0,0.942957,0,0.396042,0.438743,0.025089,clear
+ring,8.2,0.1,0.1,8,0,0,false,0,0,0.834408,0,0.350451,0.294094,0.012547,clear
+ring,10.3,0.045,0.1,0,0,0,false,0,0,1.686766,0,0.708442,1.42659,0.1,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.045,0.1,1,0,0,false,0,0,1.005077,0,0.422132,0.519047,0.036511,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.045,0.1,2,0,0,false,0,0,1.002752,0,0.421156,0.515959,0.036289,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.045,0.1,4,0,0,false,0,0,0.939008,0,0.394383,0.433479,0.02509,clear
+ring,10.3,0.045,0.1,8,0,0,false,0,0,0.803357,0,0.33741,0.252659,0.012548,clear
+ring,10.3,0.1,0.1,0,0,0,false,0,0,1.746749,0,0.733635,1.50634,0.1,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.1,0.1,1,0,0,false,0,0,1.005121,0,0.422151,0.519009,0.03159,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.1,0.1,2,0,0,false,0,0,1.001146,0,0.420481,0.513729,0.03118,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.1,0.1,4,0,0,false,0,0,0.998727,0,0.419465,0.513074,0.025085,clear
+ring,10.3,0.1,0.1,8,0,0,false,0,0,0.86305,0,0.362481,0.332366,0.012545,clear
+band,3.5,0.045,0.05,2,0,0,false,0,0.09,0.745728,0.634419,0.313206,0.175269,0.044488,clear
+band,3.5,0.045,0.05,2,0,0,false,0,0.18,0.745728,0.649899,0.313206,0.175269,0.05,clear
+band,3.5,0.045,0.05,2,0,0,false,0,0.3,0.745728,0.669714,0.313206,0.175269,0.05,clear
+band,3.5,0.045,0.1,4,0,0,false,0,0.09,0.756549,0.648114,0.317751,0.190298,0.079235,clear
+band,3.5,0.045,0.1,4,0,0,false,0,0.18,0.756549,0.676024,0.317751,0.190298,0.1,clear
+band,3.5,0.045,0.1,4,0,0,false,0,0.3,0.756549,0.71352,0.317751,0.190298,0.1,clear
+band,3.5,0.1,0.05,2,0,0,false,0,0.09,0.801667,0.644824,0.3367,0.249569,0.044573,clear
+band,3.5,0.1,0.05,2,0,0,false,0,0.18,0.801667,0.664609,0.3367,0.249569,0.05,clear
+band,3.5,0.1,0.05,2,0,0,false,0,0.3,0.801667,0.688787,0.3367,0.249569,0.05,clear
+band,3.5,0.1,0.1,4,0,0,false,0,0.09,0.816612,0.660619,0.342977,0.27035,0.07941,clear
+band,3.5,0.1,0.1,4,0,0,false,0,0.18,0.816612,0.692782,0.342977,0.27035,0.1,clear
+band,3.5,0.1,0.1,4,0,0,false,0,0.3,0.816612,0.734972,0.342977,0.27035,0.1,clear
+band,6.3,0.045,0.05,2,0,0,false,0,0.09,0.814714,0.644238,0.34218,0.266898,0.044573,clear
+band,6.3,0.045,0.05,2,0,0,false,0,0.18,0.814714,0.669679,0.34218,0.266898,0.05,clear
+band,6.3,0.045,0.05,2,0,0,false,0,0.3,0.814714,0.703397,0.34218,0.266898,0.05,clear
+band,6.3,0.045,0.1,4,0,0,false,0,0.09,0.831838,0.667813,0.349372,0.290643,0.079585,clear
+band,6.3,0.045,0.1,4,0,0,false,0,0.18,0.831838,0.716134,0.349372,0.290643,0.1,clear
+band,6.3,0.045,0.1,4,0,0,false,0,0.3,0.831838,0.783787,0.349372,0.290643,0.1,clear
+band,6.3,0.1,0.05,2,0,0,false,0,0.09,0.870495,0.654678,0.365608,0.340983,0.044658,clear
+band,6.3,0.1,0.05,2,0,0,false,0,0.18,0.870495,0.684366,0.365608,0.340983,0.05,clear
+band,6.3,0.1,0.05,2,0,0,false,0,0.3,0.870495,0.724861,0.365608,0.340983,0.05,clear
+band,6.3,0.1,0.1,4,0,0,false,0,0.09,0.8915,0.680393,0.37443,0.370141,0.079758,clear
+band,6.3,0.1,0.1,4,0,0,false,0,0.18,0.8915,0.733048,0.37443,0.370141,0.1,clear
+band,6.3,0.1,0.1,4,0,0,false,0,0.3,0.8915,0.806224,0.37443,0.370141,0.1,clear
+band,8.2,0.045,0.05,2,0,0,false,0,0.09,0.86137,0.650871,0.361775,0.328866,0.044573,clear
+band,8.2,0.045,0.05,2,0,0,false,0,0.18,0.86137,0.683198,0.361775,0.328866,0.05,clear
+band,8.2,0.045,0.05,2,0,0,false,0,0.3,0.86137,0.726767,0.361775,0.328866,0.05,clear
+band,8.2,0.045,0.1,4,0,0,false,0,0.09,0.883042,0.681272,0.370878,0.358888,0.079758,clear
+band,8.2,0.045,0.1,4,0,0,false,0,0.18,0.883042,0.74388,0.370878,0.358888,0.1,clear
+band,8.2,0.045,0.1,4,0,0,false,0,0.3,0.883042,0.833932,0.370878,0.358888,0.1,clear
+band,8.2,0.1,0.05,2,0,0,false,0,0.09,0.917715,0.661335,0.38544,0.4037,0.044658,clear
+band,8.2,0.1,0.05,2,0,0,false,0,0.18,0.917715,0.697936,0.38544,0.4037,0.05,clear
+band,8.2,0.1,0.05,2,0,0,false,0,0.3,0.917715,0.748091,0.38544,0.4037,0.05,clear
+band,8.2,0.1,0.1,4,0,0,false,0,0.09,0.942957,0.693903,0.396042,0.438743,0.07993,clear
+band,8.2,0.1,0.1,4,0,0,false,0,0.18,0.942957,0.761359,0.396042,0.438743,0.1,clear
+band,8.2,0.1,0.1,4,0,0,false,0,0.3,0.942957,0.856721,0.396042,0.438743,0.1,clear
+band,10.3,0.045,0.05,2,0,0,false,0,0.09,0.91325,0.658332,0.383565,0.397775,0.044658,clear
+band,10.3,0.045,0.05,2,0,0,false,0,0.18,0.91325,0.698233,0.383565,0.397775,0.05,clear
+band,10.3,0.045,0.05,2,0,0,false,0,0.3,0.91325,0.752953,0.383565,0.397775,0.05,clear
+band,10.3,0.045,0.1,4,0,0,false,0,0.09,0.939008,0.696238,0.394383,0.433479,0.07993,clear
+band,10.3,0.045,0.1,4,0,0,false,0,0.18,0.939008,0.775484,0.394383,0.433479,0.1,clear
+band,10.3,0.045,0.1,4,0,0,false,0,0.3,0.939008,0.890512,0.394383,0.433479,0.1,clear
+band,10.3,0.1,0.05,2,0,0,false,0,0.09,0.969295,0.668822,0.407104,0.472196,0.044741,clear
+band,10.3,0.1,0.05,2,0,0,false,0,0.18,0.969295,0.713312,0.407104,0.472196,0.05,clear
+band,10.3,0.1,0.05,2,0,0,false,0,0.3,0.969295,0.77416,0.407104,0.472196,0.05,clear
+band,10.3,0.1,0.1,4,0,0,false,0,0.09,0.998727,0.708923,0.419465,0.513074,0.080102,clear
+band,10.3,0.1,0.1,4,0,0,false,0,0.18,0.998727,0.793162,0.419465,0.513074,0.1,clear
+band,10.3,0.1,0.1,4,0,0,false,0,0.3,0.998727,0.913963,0.419465,0.513074,0.1,clear
+ring,3.5,0.045,0.1,4,0,0,false,0,0,0.756549,0,0.317751,0.190298,0.025084,clear
+ring,3.5,0.045,0.1,4,0,0,false,0.025,0,0.845535,0,0.355125,0.308648,0.050087,clear
+ring,3.5,0.045,0.1,4,0,0,false,0.05,0,0.940346,0,0.394945,0.435279,0.075096,clear
+ring,3.5,0.045,0.1,4,0,0,false,0.1,0,1.121431,0,0.471001,0.67676,0.125028,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,3.5,0.045,0.1,4,0,0,true,0,0,0.756519,0,0.317738,0.190259,0.025152,clear
+ring,3.5,0.045,0.1,4,0,0,true,0.025,0,0.845359,0,0.355051,0.308421,0.050165,clear
+ring,3.5,0.045,0.1,4,0,0,true,0.05,0,0.940314,0,0.394932,0.435266,0.0751,clear
+ring,3.5,0.045,0.1,4,0,0,true,0.1,0,1.121291,0,0.470942,0.676569,0.125004,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,3.5,0.045,0.1,4,0.1,0,false,0,0,0.75775,0,0.318255,0.192234,0.025099,clear
+ring,3.5,0.045,0.1,4,0.1,0,false,0.025,0,0.843574,0,0.354301,0.306059,0.050079,clear
+ring,3.5,0.045,0.1,4,0.1,0,false,0.05,0,0.938626,0,0.394223,0.433036,0.075084,clear
+ring,3.5,0.045,0.1,4,0.1,0,false,0.1,0,1.118226,0,0.469655,0.672515,0.124965,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,3.5,0.045,0.1,4,0.1,0,true,0,0,0.757669,0,0.318221,0.192141,0.025176,clear
+ring,3.5,0.045,0.1,4,0.1,0,true,0.025,0,0.843553,0,0.354292,0.306032,0.050071,clear
+ring,3.5,0.045,0.1,4,0.1,0,true,0.05,0,0.938538,0,0.394186,0.43292,0.075057,clear
+ring,3.5,0.045,0.1,4,0.1,0,true,0.1,0,1.11833,0,0.469699,0.672649,0.125012,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,3.5,0.045,0.1,4,0.1,1.570796,false,0,0,0.757999,0,0.318359,0.192321,0.0251,clear
+ring,3.5,0.045,0.1,4,0.1,1.570796,false,0.025,0,0.840939,0,0.353194,0.302192,0.050087,clear
+ring,3.5,0.045,0.1,4,0.1,1.570796,false,0.05,0,0.935953,0,0.3931,0.428957,0.075077,clear
+ring,3.5,0.045,0.1,4,0.1,1.570796,false,0.1,0,1.008068,0,0.423389,0.526351,0.099706,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,3.5,0.045,0.1,4,0.1,1.570796,true,0,0,0.757929,0,0.31833,0.192622,0.025161,clear
+ring,3.5,0.045,0.1,4,0.1,1.570796,true,0.025,0,0.839499,0,0.35259,0.300242,0.05013,clear
+ring,3.5,0.045,0.1,4,0.1,1.570796,true,0.05,0,0.934722,0,0.392583,0.427229,0.075151,clear
+ring,3.5,0.045,0.1,4,0.1,1.570796,true,0.1,0,1.002159,0,0.420907,0.518434,0.098146,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,3.5,0.045,0.1,4,0.1,3.141593,false,0,0,0.757945,0,0.318337,0.192326,0.025099,clear
+ring,3.5,0.045,0.1,4,0.1,3.141593,false,0.025,0,0.842821,0,0.353985,0.30482,0.05008,clear
+ring,3.5,0.045,0.1,4,0.1,3.141593,false,0.05,0,0.937979,0,0.393951,0.431844,0.075096,clear
+ring,3.5,0.045,0.1,4,0.1,3.141593,false,0.1,0,1.00485,0,0.422037,0.522303,0.098909,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,3.5,0.045,0.1,4,0.1,3.141593,true,0,0,0.758142,0,0.31842,0.192593,0.025163,clear
+ring,3.5,0.045,0.1,4,0.1,3.141593,true,0.025,0,0.843625,0,0.354322,0.305965,0.050166,clear
+ring,3.5,0.045,0.1,4,0.1,3.141593,true,0.05,0,0.938655,0,0.394235,0.432803,0.075164,clear
+ring,3.5,0.045,0.1,4,0.1,3.141593,true,0.1,0,1.001901,0,0.420798,0.518262,0.098113,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,3.5,0.045,0.1,4,0.1,4.712389,false,0,0,0.758028,0,0.318372,0.19252,0.025089,clear
+ring,3.5,0.045,0.1,4,0.1,4.712389,false,0.025,0,0.844371,0,0.354636,0.307019,0.05009,clear
+ring,3.5,0.045,0.1,4,0.1,4.712389,false,0.05,0,0.939428,0,0.39456,0.433989,0.075075,clear
+ring,3.5,0.045,0.1,4,0.1,4.712389,false,0.1,0,1.09785,0,0.461097,0.645497,0.123183,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,3.5,0.045,0.1,4,0.1,4.712389,true,0,0,0.757738,0,0.31825,0.192505,0.025167,clear
+ring,3.5,0.045,0.1,4,0.1,4.712389,true,0.025,0,0.845076,0,0.354932,0.308019,0.050116,clear
+ring,3.5,0.045,0.1,4,0.1,4.712389,true,0.05,0,0.940125,0,0.394852,0.434976,0.075099,clear
+ring,3.5,0.045,0.1,4,0.1,4.712389,true,0.1,0,1.097576,0,0.460982,0.645131,0.123111,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,3.5,0.045,0.1,4,0.2,0,false,0,0,0.766274,0,0.321835,0.205799,0.025093,clear
+ring,3.5,0.045,0.1,4,0.2,0,false,0.025,0,0.841561,0,0.353456,0.303392,0.050089,clear
+ring,3.5,0.045,0.1,4,0.2,0,false,0.05,0,0.936598,0,0.393371,0.430348,0.075083,clear
+ring,3.5,0.045,0.1,4,0.2,0,false,0.1,0,1.115287,0,0.46842,0.668619,0.124987,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,3.5,0.045,0.1,4,0.2,0,true,0,0,0.766252,0,0.321826,0.205381,0.025145,clear
+ring,3.5,0.045,0.1,4,0.2,0,true,0.025,0,0.841752,0,0.353536,0.303648,0.050045,clear
+ring,3.5,0.045,0.1,4,0.2,0,true,0.05,0,0.936737,0,0.393429,0.430534,0.075033,clear
+ring,3.5,0.045,0.1,4,0.2,0,true,0.1,0,1.115301,0,0.468426,0.668635,0.125,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,3.5,0.045,0.1,4,0.2,1.570796,false,0,0,0.766185,0,0.321798,0.205772,0.025101,clear
+ring,3.5,0.045,0.1,4,0.2,1.570796,false,0.025,0,0.840669,0,0.353081,0.301829,0.050092,clear
+ring,3.5,0.045,0.1,4,0.2,1.570796,false,0.05,0,0.935968,0,0.393106,0.428966,0.075083,clear
+ring,3.5,0.045,0.1,4,0.2,1.570796,false,0.1,0,1.009597,0,0.424031,0.528467,0.100123,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,3.5,0.045,0.1,4,0.2,1.570796,true,0,0,0.766329,0,0.321858,0.206049,0.025165,clear
+ring,3.5,0.045,0.1,4,0.2,1.570796,true,0.025,0,0.839315,0,0.352512,0.299973,0.05012,clear
+ring,3.5,0.045,0.1,4,0.2,1.570796,true,0.05,0,0.93445,0,0.392469,0.426885,0.07512,clear
+ring,3.5,0.045,0.1,4,0.2,1.570796,true,0.1,0,1.013741,0,0.425771,0.533863,0.101187,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,3.5,0.045,0.1,4,0.2,3.141593,false,0,0,0.766414,0,0.321894,0.205845,0.025091,clear
+ring,3.5,0.045,0.1,4,0.2,3.141593,false,0.025,0,0.84296,0,0.354043,0.305012,0.050092,clear
+ring,3.5,0.045,0.1,4,0.2,3.141593,false,0.05,0,0.937906,0,0.393921,0.431738,0.075083,clear
+ring,3.5,0.045,0.1,4,0.2,3.141593,false,0.1,0,1.001632,0,0.420686,0.518113,0.098083,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,3.5,0.045,0.1,4,0.2,3.141593,true,0,0,0.766659,0,0.321997,0.206193,0.025163,clear
+ring,3.5,0.045,0.1,4,0.2,3.141593,true,0.025,0,0.843586,0,0.354306,0.305866,0.050146,clear
+ring,3.5,0.045,0.1,4,0.2,3.141593,true,0.05,0,0.938398,0,0.394127,0.432444,0.075174,clear
+ring,3.5,0.045,0.1,4,0.2,3.141593,true,0.1,0,1.010061,0,0.424226,0.529251,0.100278,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,3.5,0.045,0.1,4,0.2,4.712389,false,0,0,0.766371,0,0.321876,0.205466,0.025092,clear
+ring,3.5,0.045,0.1,4,0.2,4.712389,false,0.025,0,0.844375,0,0.354637,0.307039,0.05009,clear
+ring,3.5,0.045,0.1,4,0.2,4.712389,false,0.05,0,0.939291,0,0.394502,0.433778,0.075064,clear
+ring,3.5,0.045,0.1,4,0.2,4.712389,false,0.1,0,1.009039,0,0.423796,0.528212,0.100073,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,3.5,0.045,0.1,4,0.2,4.712389,true,0,0,0.766386,0,0.321882,0.205903,0.025163,clear
+ring,3.5,0.045,0.1,4,0.2,4.712389,true,0.025,0,0.845015,0,0.354906,0.307937,0.050059,clear
+ring,3.5,0.045,0.1,4,0.2,4.712389,true,0.05,0,0.940055,0,0.394823,0.434894,0.075099,clear
+ring,3.5,0.045,0.1,4,0.2,4.712389,true,0.1,0,1.00215,0,0.420903,0.519138,0.098285,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,3.5,0.1,0.1,4,0,0,false,0,0,0.816612,0,0.342977,0.27035,0.025091,clear
+ring,3.5,0.1,0.1,4,0,0,false,0.025,0,0.905199,0,0.380184,0.388113,0.050093,clear
+ring,3.5,0.1,0.1,4,0,0,false,0.05,0,1.00012,0,0.42005,0.514943,0.075091,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,3.5,0.1,0.1,4,0,0,false,0.1,0,1.181292,0,0.496142,0.756561,0.125037,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,3.5,0.1,0.1,4,0,0,true,0,0,0.816386,0,0.342882,0.270049,0.025145,clear
+ring,3.5,0.1,0.1,4,0,0,true,0.025,0,0.905209,0,0.380188,0.388128,0.050121,clear
+ring,3.5,0.1,0.1,4,0,0,true,0.05,0,1.000021,0,0.420009,0.514821,0.075163,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,3.5,0.1,0.1,4,0,0,true,0.1,0,1.181066,0,0.496048,0.756254,0.124991,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,3.5,0.1,0.1,4,0.1,0,false,0,0,0.817671,0,0.343422,0.272365,0.025097,clear
+ring,3.5,0.1,0.1,4,0.1,0,false,0.025,0,0.903494,0,0.379467,0.385861,0.050093,clear
+ring,3.5,0.1,0.1,4,0.1,0,false,0.05,0,0.998669,0,0.419441,0.513073,0.075089,clear
+ring,3.5,0.1,0.1,4,0.1,0,false,0.1,0,1.178101,0,0.494802,0.752335,0.124985,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,3.5,0.1,0.1,4,0.1,0,true,0,0,0.81762,0,0.343401,0.272239,0.025147,clear
+ring,3.5,0.1,0.1,4,0.1,0,true,0.025,0,0.903437,0,0.379443,0.385787,0.050039,clear
+ring,3.5,0.1,0.1,4,0.1,0,true,0.05,0,0.998346,0,0.419305,0.512644,0.075033,clear
+ring,3.5,0.1,0.1,4,0.1,0,true,0.1,0,1.178112,0,0.494807,0.752345,0.125,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,3.5,0.1,0.1,4,0.1,1.570796,false,0,0,0.817724,0,0.343444,0.271959,0.025092,clear
+ring,3.5,0.1,0.1,4,0.1,1.570796,false,0.025,0,0.900726,0,0.378305,0.381719,0.050083,clear
+ring,3.5,0.1,0.1,4,0.1,1.570796,false,0.05,0,0.995729,0,0.418206,0.508558,0.075081,clear
+ring,3.5,0.1,0.1,4,0.1,1.570796,false,0.1,0,1.006147,0,0.422582,0.524087,0.083546,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,3.5,0.1,0.1,4,0.1,1.570796,true,0,0,0.818003,0,0.343561,0.272297,0.025145,clear
+ring,3.5,0.1,0.1,4,0.1,1.570796,true,0.025,0,0.899373,0,0.377737,0.379854,0.050142,clear
+ring,3.5,0.1,0.1,4,0.1,1.570796,true,0.05,0,0.994253,0,0.417586,0.506466,0.075129,clear
+ring,3.5,0.1,0.1,4,0.1,1.570796,true,0.1,0,1.004041,0,0.421697,0.521264,0.08299,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,3.5,0.1,0.1,4,0.1,3.141593,false,0,0,0.817773,0,0.343465,0.272135,0.025095,clear
+ring,3.5,0.1,0.1,4,0.1,3.141593,false,0.025,0,0.902802,0,0.379177,0.384645,0.050073,clear
+ring,3.5,0.1,0.1,4,0.1,3.141593,false,0.05,0,0.997917,0,0.419125,0.511668,0.075094,clear
+ring,3.5,0.1,0.1,4,0.1,3.141593,false,0.1,0,1.004948,0,0.422078,0.522724,0.083277,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,3.5,0.1,0.1,4,0.1,3.141593,true,0,0,0.818034,0,0.343574,0.272481,0.025146,clear
+ring,3.5,0.1,0.1,4,0.1,3.141593,true,0.025,0,0.903354,0,0.379409,0.385427,0.050134,clear
+ring,3.5,0.1,0.1,4,0.1,3.141593,true,0.05,0,0.998563,0,0.419396,0.512601,0.075128,clear
+ring,3.5,0.1,0.1,4,0.1,3.141593,true,0.1,0,1.000298,0,0.420125,0.516408,0.082033,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,3.5,0.1,0.1,4,0.1,4.712389,false,0,0,0.817783,0,0.343469,0.272273,0.025099,clear
+ring,3.5,0.1,0.1,4,0.1,4.712389,false,0.025,0,0.904429,0,0.37986,0.386979,0.050064,clear
+ring,3.5,0.1,0.1,4,0.1,4.712389,false,0.05,0,0.999222,0,0.419673,0.513673,0.07509,clear
+ring,3.5,0.1,0.1,4,0.1,4.712389,false,0.1,0,1.157741,0,0.486251,0.72536,0.123206,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,3.5,0.1,0.1,4,0.1,4.712389,true,0,0,0.817587,0,0.343387,0.272127,0.025164,clear
+ring,3.5,0.1,0.1,4,0.1,4.712389,true,0.025,0,0.904948,0,0.380078,0.387755,0.050094,clear
+ring,3.5,0.1,0.1,4,0.1,4.712389,true,0.05,0,0.999933,0,0.419972,0.514691,0.075108,clear
+ring,3.5,0.1,0.1,4,0.1,4.712389,true,0.1,0,1.157335,0,0.486081,0.724815,0.123098,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,3.5,0.1,0.1,4,0.2,0,false,0,0,0.829786,0,0.34851,0.290982,0.025098,clear
+ring,3.5,0.1,0.1,4,0.2,0,false,0.025,0,0.901747,0,0.378734,0.383552,0.050089,clear
+ring,3.5,0.1,0.1,4,0.2,0,false,0.05,0,0.996515,0,0.418536,0.510219,0.075096,clear
+ring,3.5,0.1,0.1,4,0.2,0,false,0.1,0,1.175074,0,0.493531,0.74833,0.12497,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,3.5,0.1,0.1,4,0.2,0,true,0,0,0.829628,0,0.348444,0.290757,0.025109,clear
+ring,3.5,0.1,0.1,4,0.2,0,true,0.025,0,0.901619,0,0.37868,0.383383,0.050033,clear
+ring,3.5,0.1,0.1,4,0.2,0,true,0.05,0,0.996572,0,0.41856,0.510298,0.075035,clear
+ring,3.5,0.1,0.1,4,0.2,0,true,0.1,0,1.175111,0,0.493547,0.748373,0.124997,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,3.5,0.1,0.1,4,0.2,1.570796,false,0,0,0.829666,0,0.34846,0.290936,0.025099,clear
+ring,3.5,0.1,0.1,4,0.2,1.570796,false,0.025,0,0.900758,0,0.378318,0.381756,0.050078,clear
+ring,3.5,0.1,0.1,4,0.2,1.570796,false,0.05,0,0.995574,0,0.418141,0.508323,0.075094,clear
+ring,3.5,0.1,0.1,4,0.2,1.570796,false,0.1,0,1.005285,0,0.42222,0.523046,0.083341,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,3.5,0.1,0.1,4,0.2,1.570796,true,0,0,0.829758,0,0.348498,0.291053,0.025158,clear
+ring,3.5,0.1,0.1,4,0.2,1.570796,true,0.025,0,0.899414,0,0.377754,0.379911,0.050129,clear
+ring,3.5,0.1,0.1,4,0.2,1.570796,true,0.05,0,0.994608,0,0.417735,0.506956,0.075128,clear
+ring,3.5,0.1,0.1,4,0.2,1.570796,true,0.1,0,1.011891,0,0.424994,0.531734,0.085053,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,3.5,0.1,0.1,4,0.2,3.141593,false,0,0,0.829526,0,0.348401,0.290882,0.025096,clear
+ring,3.5,0.1,0.1,4,0.2,3.141593,false,0.025,0,0.902847,0,0.379196,0.384716,0.050087,clear
+ring,3.5,0.1,0.1,4,0.2,3.141593,false,0.05,0,0.99778,0,0.419067,0.511486,0.075099,clear
+ring,3.5,0.1,0.1,4,0.2,3.141593,false,0.1,0,1.012087,0,0.425076,0.532341,0.085172,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,3.5,0.1,0.1,4,0.2,3.141593,true,0,0,0.829691,0,0.34847,0.291099,0.025168,clear
+ring,3.5,0.1,0.1,4,0.2,3.141593,true,0.025,0,0.903524,0,0.37948,0.385672,0.050127,clear
+ring,3.5,0.1,0.1,4,0.2,3.141593,true,0.05,0,0.998554,0,0.419393,0.512614,0.075141,clear
+ring,3.5,0.1,0.1,4,0.2,3.141593,true,0.1,0,1.002777,0,0.421166,0.519853,0.082712,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,3.5,0.1,0.1,4,0.2,4.712389,false,0,0,0.829946,0,0.348577,0.291073,0.025094,clear
+ring,3.5,0.1,0.1,4,0.2,4.712389,false,0.025,0,0.904224,0,0.379774,0.386703,0.050087,clear
+ring,3.5,0.1,0.1,4,0.2,4.712389,false,0.05,0,0.999214,0,0.41967,0.513615,0.075087,clear
+ring,3.5,0.1,0.1,4,0.2,4.712389,false,0.1,0,1.054841,0,0.443033,0.588789,0.096295,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,3.5,0.1,0.1,4,0.2,4.712389,true,0,0,0.829834,0,0.34853,0.290975,0.025164,clear
+ring,3.5,0.1,0.1,4,0.2,4.712389,true,0.025,0,0.905053,0,0.380122,0.387884,0.050078,clear
+ring,3.5,0.1,0.1,4,0.2,4.712389,true,0.05,0,0.999885,0,0.419952,0.51463,0.075116,clear
+ring,3.5,0.1,0.1,4,0.2,4.712389,true,0.1,0,1.05443,0,0.442861,0.588239,0.096187,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,6.3,0.045,0.1,4,0,0,false,0,0,0.831838,0,0.349372,0.290643,0.025087,clear
+ring,6.3,0.045,0.1,4,0,0,false,0.025,0,0.991325,0,0.416357,0.502811,0.050083,clear
+ring,6.3,0.045,0.1,4,0,0,false,0.05,0,1.146753,0,0.481636,0.709205,0.07503,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,6.3,0.045,0.1,4,0,0,false,0.1,0,1.488395,0,0.625126,1.165955,0.12503,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,6.3,0.045,0.1,4,0,0,true,0,0,0.831588,0,0.349267,0.290311,0.025169,clear
+ring,6.3,0.045,0.1,4,0,0,true,0.025,0,0.991379,0,0.416379,0.50288,0.050137,clear
+ring,6.3,0.045,0.1,4,0,0,true,0.05,0,1.146503,0,0.481531,0.708869,0.075004,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,6.3,0.045,0.1,4,0,0,true,0.1,0,1.488149,0,0.625023,1.165619,0.125004,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,6.3,0.045,0.1,4,0.1,0,false,0,0,0.833899,0,0.350238,0.293899,0.025095,clear
+ring,6.3,0.045,0.1,4,0.1,0,false,0.025,0,0.988184,0,0.415037,0.498655,0.050084,clear
+ring,6.3,0.045,0.1,4,0.1,0,false,0.05,0,1.141252,0,0.479326,0.701922,0.075003,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,6.3,0.045,0.1,4,0.1,0,false,0.1,0,1.482894,0,0.622816,1.158672,0.125003,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,6.3,0.045,0.1,4,0.1,0,true,0,0,0.833696,0,0.350152,0.293656,0.025136,clear
+ring,6.3,0.045,0.1,4,0.1,0,true,0.025,0,0.988266,0,0.415072,0.498765,0.050043,clear
+ring,6.3,0.045,0.1,4,0.1,0,true,0.05,0,1.141122,0,0.479271,0.701742,0.075003,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,6.3,0.045,0.1,4,0.1,0,true,0.1,0,1.482768,0,0.622762,1.158492,0.125003,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,6.3,0.045,0.1,4,0.1,1.570796,false,0,0,0.834505,0,0.350492,0.294344,0.025099,clear
+ring,6.3,0.045,0.1,4,0.1,1.570796,false,0.025,0,0.983046,0,0.412879,0.491222,0.050088,clear
+ring,6.3,0.045,0.1,4,0.1,1.570796,false,0.05,0,1.013614,0,0.425718,0.532593,0.05903,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,6.3,0.045,0.1,4,0.1,1.570796,false,0.1,0,1.126848,0,0.473276,0.685457,0.077004,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,6.3,0.045,0.1,4,0.1,1.570796,true,0,0,0.834327,0,0.350417,0.294056,0.02512,clear
+ring,6.3,0.045,0.1,4,0.1,1.570796,true,0.025,0,0.980589,0,0.411847,0.487856,0.050141,clear
+ring,6.3,0.045,0.1,4,0.1,1.570796,true,0.05,0,1.001038,0,0.420436,0.515803,0.057056,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,6.3,0.045,0.1,4,0.1,1.570796,true,0.1,0,1.126406,0,0.473091,0.684864,0.076934,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,6.3,0.045,0.1,4,0.1,3.141593,false,0,0,0.834147,0,0.350342,0.293977,0.02509,clear
+ring,6.3,0.045,0.1,4,0.1,3.141593,false,0.025,0,0.986798,0,0.414455,0.496422,0.050091,clear
+ring,6.3,0.045,0.1,4,0.1,3.141593,false,0.05,0,1.008847,0,0.423716,0.526495,0.058313,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,6.3,0.045,0.1,4,0.1,3.141593,false,0.1,0,1.001855,0,0.420779,0.519015,0.057434,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,6.3,0.045,0.1,4,0.1,3.141593,true,0,0,0.834612,0,0.350537,0.294596,0.025159,clear
+ring,6.3,0.045,0.1,4,0.1,3.141593,true,0.025,0,0.987705,0,0.414836,0.497686,0.050139,clear
+ring,6.3,0.045,0.1,4,0.1,3.141593,true,0.05,0,1.005747,0,0.422414,0.522266,0.057816,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,6.3,0.045,0.1,4,0.1,3.141593,true,0.1,0,1.005074,0,0.422131,0.523212,0.057927,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,6.3,0.045,0.1,4,0.1,4.712389,false,0,0,0.833988,0,0.350275,0.293892,0.025095,clear
+ring,6.3,0.045,0.1,4,0.1,4.712389,false,0.025,0,0.989719,0,0.415682,0.500554,0.050078,clear
+ring,6.3,0.045,0.1,4,0.1,4.712389,false,0.05,0,1.104667,0,0.46396,0.653389,0.073233,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,6.3,0.045,0.1,4,0.1,4.712389,false,0.1,0,1.446309,0,0.60745,1.110151,0.123233,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,6.3,0.045,0.1,4,0.1,4.712389,true,0,0,0.834243,0,0.350382,0.294307,0.025155,clear
+ring,6.3,0.045,0.1,4,0.1,4.712389,true,0.025,0,0.991043,0,0.416238,0.502401,0.050067,clear
+ring,6.3,0.045,0.1,4,0.1,4.712389,true,0.05,0,1.103823,0,0.463606,0.652262,0.073101,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,6.3,0.045,0.1,4,0.1,4.712389,true,0.1,0,1.445404,0,0.60707,1.10894,0.123101,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,6.3,0.045,0.1,4,0.2,0,false,0,0,0.847016,0,0.355747,0.314181,0.025095,clear
+ring,6.3,0.045,0.1,4,0.2,0,false,0.025,0,0.985081,0,0.413734,0.494544,0.050073,clear
+ring,6.3,0.045,0.1,4,0.2,0,false,0.05,0,1.135708,0,0.476997,0.694572,0.074988,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,6.3,0.045,0.1,4,0.2,0,false,0.1,0,1.477353,0,0.620488,1.151322,0.124988,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,6.3,0.045,0.1,4,0.2,0,true,0,0,0.846861,0,0.355681,0.31397,0.025138,clear
+ring,6.3,0.045,0.1,4,0.2,0,true,0.025,0,0.985022,0,0.413709,0.494467,0.05004,clear
+ring,6.3,0.045,0.1,4,0.2,0,true,0.05,0,1.135734,0,0.477008,0.694603,0.075001,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,6.3,0.045,0.1,4,0.2,0,true,0.1,0,1.47738,0,0.6205,1.151353,0.125001,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,6.3,0.045,0.1,4,0.2,1.570796,false,0,0,0.846826,0,0.355667,0.314059,0.025094,clear
+ring,6.3,0.045,0.1,4,0.2,1.570796,false,0.025,0,0.983242,0,0.412961,0.491491,0.050099,clear
+ring,6.3,0.045,0.1,4,0.2,1.570796,false,0.05,0,1.007185,0,0.423018,0.524124,0.058035,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,6.3,0.045,0.1,4,0.2,1.570796,false,0.1,0,1.024903,0,0.430459,0.549704,0.061042,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,6.3,0.045,0.1,4,0.2,1.570796,true,0,0,0.847028,0,0.355752,0.31502,0.025161,clear
+ring,6.3,0.045,0.1,4,0.2,1.570796,true,0.025,0,0.980351,0,0.411748,0.487547,0.05012,clear
+ring,6.3,0.045,0.1,4,0.2,1.570796,true,0.05,0,1.011953,0,0.42502,0.530341,0.058766,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,6.3,0.045,0.1,4,0.2,1.570796,true,0.1,0,1.013139,0,0.425518,0.533938,0.059189,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,6.3,0.045,0.1,4,0.2,3.141593,false,0,0,0.846619,0,0.35558,0.313931,0.025097,clear
+ring,6.3,0.045,0.1,4,0.2,3.141593,false,0.025,0,0.986845,0,0.414475,0.496489,0.050101,clear
+ring,6.3,0.045,0.1,4,0.2,3.141593,false,0.05,0,1.02166,0,0.429097,0.543611,0.060326,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,6.3,0.045,0.1,4,0.2,3.141593,false,0.1,0,1.006903,0,0.422899,0.525938,0.058248,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,6.3,0.045,0.1,4,0.2,3.141593,true,0,0,0.847007,0,0.355743,0.315022,0.025182,clear
+ring,6.3,0.045,0.1,4,0.2,3.141593,true,0.025,0,0.987699,0,0.414834,0.497668,0.050157,clear
+ring,6.3,0.045,0.1,4,0.2,3.141593,true,0.05,0,1.011314,0,0.424752,0.52979,0.058701,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,6.3,0.045,0.1,4,0.2,3.141593,true,0.1,0,1.017516,0,0.427357,0.539987,0.0599,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,6.3,0.045,0.1,4,0.2,4.712389,false,0,0,0.847217,0,0.355831,0.314318,0.025095,clear
+ring,6.3,0.045,0.1,4,0.2,4.712389,false,0.025,0,0.989692,0,0.415671,0.50049,0.05008,clear
+ring,6.3,0.045,0.1,4,0.2,4.712389,false,0.05,0,1.009663,0,0.424059,0.527902,0.058479,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,6.3,0.045,0.1,4,0.2,4.712389,false,0.1,0,1.261189,0,0.529699,0.864245,0.096314,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,6.3,0.045,0.1,4,0.2,4.712389,true,0,0,0.847057,0,0.355764,0.314178,0.025172,clear
+ring,6.3,0.045,0.1,4,0.2,4.712389,true,0.025,0,0.990992,0,0.416217,0.502334,0.050083,clear
+ring,6.3,0.045,0.1,4,0.2,4.712389,true,0.05,0,1.027428,0,0.43152,0.551648,0.061271,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,6.3,0.045,0.1,4,0.2,4.712389,true,0.1,0,1.260334,0,0.52934,0.8631,0.096189,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,6.3,0.1,0.1,4,0,0,false,0,0,0.8915,0,0.37443,0.370141,0.025095,clear
+ring,6.3,0.1,0.1,4,0,0,false,0.025,0,1.0303,0,0.432726,0.553761,0.050017,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,6.3,0.1,0.1,4,0,0,false,0.05,0,1.206589,0,0.506767,0.788824,0.075017,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,6.3,0.1,0.1,4,0,0,false,0.1,0,1.548121,0,0.650211,1.245574,0.125017,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,6.3,0.1,0.1,4,0,0,true,0,0,0.891366,0,0.374374,0.369983,0.025162,clear
+ring,6.3,0.1,0.1,4,0,0,true,0.025,0,1.030175,0,0.432674,0.553592,0.050002,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,6.3,0.1,0.1,4,0,0,true,0.05,0,1.206425,0,0.506698,0.788602,0.075002,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,6.3,0.1,0.1,4,0,0,true,0.1,0,1.54796,0,0.650143,1.245352,0.125002,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,6.3,0.1,0.1,4,0.1,0,false,0,0,0.894031,0,0.375493,0.374197,0.025095,clear
+ring,6.3,0.1,0.1,4,0.1,0,false,0.025,0,1.027632,0,0.431605,0.550231,0.050018,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,6.3,0.1,0.1,4,0.1,0,false,0.05,0,1.201244,0,0.504522,0.781751,0.075018,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,6.3,0.1,0.1,4,0.1,0,false,0.1,0,1.542777,0,0.647966,1.238501,0.125018,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,6.3,0.1,0.1,4,0.1,0,true,0,0,0.893651,0,0.375333,0.373772,0.025144,clear
+ring,6.3,0.1,0.1,4,0.1,0,true,0.025,0,1.027418,0,0.431515,0.549943,0.049991,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,6.3,0.1,0.1,4,0.1,0,true,0.05,0,1.200977,0,0.504411,0.781391,0.074991,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,6.3,0.1,0.1,4,0.1,0,true,0.1,0,1.542513,0,0.647856,1.238141,0.124991,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,6.3,0.1,0.1,4,0.1,1.570796,false,0,0,0.894055,0,0.375503,0.373742,0.02509,clear
+ring,6.3,0.1,0.1,4,0.1,1.570796,false,0.025,0,1.011562,0,0.424856,0.529081,0.049887,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,6.3,0.1,0.1,4,0.1,1.570796,false,0.05,0,1.009493,0,0.423987,0.527275,0.049675,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,6.3,0.1,0.1,4,0.1,1.570796,false,0.1,0,1.18273,0,0.496747,0.760114,0.077052,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,6.3,0.1,0.1,4,0.1,1.570796,true,0,0,0.894467,0,0.375676,0.374243,0.025164,clear
+ring,6.3,0.1,0.1,4,0.1,1.570796,true,0.025,0,1.007153,0,0.423004,0.523125,0.049187,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,6.3,0.1,0.1,4,0.1,1.570796,true,0.05,0,1.014015,0,0.425886,0.533223,0.050374,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,6.3,0.1,0.1,4,0.1,1.570796,true,0.1,0,1.181943,0,0.496416,0.759059,0.076928,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,6.3,0.1,0.1,4,0.1,3.141593,false,0,0,0.893873,0,0.375427,0.37365,0.025091,clear
+ring,6.3,0.1,0.1,4,0.1,3.141593,false,0.025,0,1.008775,0,0.423685,0.525614,0.04948,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,6.3,0.1,0.1,4,0.1,3.141593,false,0.05,0,1.004649,0,0.421953,0.521069,0.048945,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,6.3,0.1,0.1,4,0.1,3.141593,false,0.1,0,1.046822,0,0.439665,0.579034,0.055761,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,6.3,0.1,0.1,4,0.1,3.141593,true,0,0,0.894311,0,0.375611,0.374232,0.025158,clear
+ring,6.3,0.1,0.1,4,0.1,3.141593,true,0.025,0,1.009769,0,0.424103,0.526856,0.049626,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,6.3,0.1,0.1,4,0.1,3.141593,true,0.05,0,1.014277,0,0.425996,0.533754,0.050437,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,6.3,0.1,0.1,4,0.1,3.141593,true,0.1,0,1.046177,0,0.439394,0.578169,0.055659,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,6.3,0.1,0.1,4,0.1,4.712389,false,0,0,0.894074,0,0.375511,0.374169,0.025089,clear
+ring,6.3,0.1,0.1,4,0.1,4.712389,false,0.025,0,1.001147,0,0.420482,0.51512,0.048246,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,6.3,0.1,0.1,4,0.1,4.712389,false,0.05,0,1.160531,0,0.487423,0.727745,0.073246,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,6.3,0.1,0.1,4,0.1,4.712389,false,0.1,0,1.5062,0,0.632604,1.190014,0.123246,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,6.3,0.1,0.1,4,0.1,4.712389,true,0,0,0.89388,0,0.37543,0.373909,0.025165,clear
+ring,6.3,0.1,0.1,4,0.1,4.712389,true,0.025,0,1.000223,0,0.420093,0.513888,0.048101,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,6.3,0.1,0.1,4,0.1,4.712389,true,0.05,0,1.159609,0,0.487036,0.726513,0.073101,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,6.3,0.1,0.1,4,0.1,4.712389,true,0.1,0,1.505213,0,0.63219,1.188691,0.123101,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,6.3,0.1,0.1,4,0.2,0,false,0,0,0.910505,0,0.382412,0.399709,0.025089,clear
+ring,6.3,0.1,0.1,4,0.2,0,false,0.025,0,1.024647,0,0.430352,0.546278,0.049969,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,6.3,0.1,0.1,4,0.2,0,false,0.05,0,1.195568,0,0.502139,0.774234,0.074969,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,6.3,0.1,0.1,4,0.2,0,false,0.1,0,1.537102,0,0.645583,1.230984,0.124969,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,6.3,0.1,0.1,4,0.2,0,true,0,0,0.910238,0,0.3823,0.399337,0.025151,clear
+ring,6.3,0.1,0.1,4,0.2,0,true,0.025,0,1.024774,0,0.430405,0.546443,0.049998,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,6.3,0.1,0.1,4,0.2,0,true,0.05,0,1.195646,0,0.502171,0.774331,0.074998,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,6.3,0.1,0.1,4,0.2,0,true,0.1,0,1.537183,0,0.645617,1.231081,0.124998,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,6.3,0.1,0.1,4,0.2,1.570796,false,0,0,0.910283,0,0.382319,0.399572,0.025092,clear
+ring,6.3,0.1,0.1,4,0.2,1.570796,false,0.025,0,1.013366,0,0.425614,0.531532,0.049977,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,6.3,0.1,0.1,4,0.2,1.570796,false,0.05,0,1.012122,0,0.425091,0.530854,0.050096,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,6.3,0.1,0.1,4,0.2,1.570796,false,0.1,0,1.023056,0,0.429683,0.54742,0.052044,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,6.3,0.1,0.1,4,0.2,1.570796,true,0,0,0.910386,0,0.382362,0.399657,0.025147,clear
+ring,6.3,0.1,0.1,4,0.2,1.570796,true,0.025,0,1.0134,0,0.425628,0.531449,0.049999,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,6.3,0.1,0.1,4,0.2,1.570796,true,0.05,0,1.019178,0,0.428055,0.540119,0.051185,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,6.3,0.1,0.1,4,0.2,1.570796,true,0.1,0,1.012437,0,0.425224,0.533184,0.05037,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,6.3,0.1,0.1,4,0.2,3.141593,false,0,0,0.910037,0,0.382216,0.399426,0.025092,clear
+ring,6.3,0.1,0.1,4,0.2,3.141593,false,0.025,0,1.012571,0,0.42528,0.530718,0.050011,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,6.3,0.1,0.1,4,0.2,3.141593,false,0.05,0,1.025817,0,0.430843,0.549314,0.052266,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,6.3,0.1,0.1,4,0.2,3.141593,false,0.1,0,1.004811,0,0.422021,0.523317,0.04921,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,6.3,0.1,0.1,4,0.2,3.141593,true,0,0,0.910283,0,0.382319,0.400494,0.025153,clear
+ring,6.3,0.1,0.1,4,0.2,3.141593,true,0.025,0,1.006067,0,0.422548,0.522034,0.049059,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,6.3,0.1,0.1,4,0.2,3.141593,true,0.05,0,1.012866,0,0.425404,0.532009,0.050232,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,6.3,0.1,0.1,4,0.2,3.141593,true,0.1,0,1.014459,0,0.426073,0.536077,0.05071,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,6.3,0.1,0.1,4,0.2,4.712389,false,0,0,0.910757,0,0.382518,0.399891,0.025091,clear
+ring,6.3,0.1,0.1,4,0.2,4.712389,false,0.025,0,1.007584,0,0.423185,0.524337,0.04933,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,6.3,0.1,0.1,4,0.2,4.712389,false,0.05,0,1.011928,0,0.42501,0.531088,0.050123,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,6.3,0.1,0.1,4,0.2,4.712389,false,0.1,0,1.320836,0,0.554751,0.943868,0.0963,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,6.3,0.1,0.1,4,0.2,4.712389,true,0,0,0.910429,0,0.38238,0.399537,0.02515,clear
+ring,6.3,0.1,0.1,4,0.2,4.712389,true,0.025,0,1.002358,0,0.42099,0.517509,0.048527,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,6.3,0.1,0.1,4,0.2,4.712389,true,0.05,0,1.000201,0,0.420084,0.515576,0.048299,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,6.3,0.1,0.1,4,0.2,4.712389,true,0.1,0,1.320055,0,0.554423,0.942821,0.096186,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.045,0.1,4,0,0,false,0,0,0.883042,0,0.370878,0.358888,0.025092,clear
+ring,8.2,0.045,0.1,4,0,0,false,0.025,0,1.069402,0,0.449149,0.605748,0.050008,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.045,0.1,4,0,0,false,0.05,0,1.292556,0,0.542873,0.903217,0.075008,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.045,0.1,4,0,0,false,0.1,0,1.73726,0,0.729649,1.497717,0.125008,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.045,0.1,4,0,0,true,0,0,0.882544,0,0.370668,0.358225,0.025152,clear
+ring,8.2,0.045,0.1,4,0,0,true,0.025,0,1.069273,0,0.449095,0.605571,0.05,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.045,0.1,4,0,0,true,0.05,0,1.292356,0,0.54279,0.902944,0.075,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.045,0.1,4,0,0,true,0.1,0,1.737065,0,0.729567,1.497444,0.125,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.045,0.1,4,0.1,0,false,0,0,0.885925,0,0.372089,0.363487,0.025092,clear
+ring,8.2,0.045,0.1,4,0.1,0,false,0.025,0,1.065778,0,0.447627,0.600948,0.049992,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.045,0.1,4,0.1,0,false,0.05,0,1.285436,0,0.539883,0.893787,0.074992,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.045,0.1,4,0.1,0,false,0.1,0,1.730141,0,0.726659,1.488287,0.124992,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.045,0.1,4,0.1,0,true,0,0,0.885691,0,0.37199,0.363157,0.025143,clear
+ring,8.2,0.045,0.1,4,0.1,0,true,0.025,0,1.065786,0,0.44763,0.600953,0.050002,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.045,0.1,4,0.1,0,true,0.05,0,1.285368,0,0.539854,0.893688,0.075002,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.045,0.1,4,0.1,0,true,0.1,0,1.730077,0,0.726632,1.488188,0.125002,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.045,0.1,4,0.1,1.570796,false,0,0,0.886122,0,0.372171,0.363173,0.025101,clear
+ring,8.2,0.045,0.1,4,0.1,1.570796,false,0.025,0,1.008567,0,0.423598,0.525177,0.045506,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.045,0.1,4,0.1,1.570796,false,0.05,0,1.003311,0,0.421391,0.519122,0.044959,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.045,0.1,4,0.1,1.570796,false,0.1,0,1.268464,0,0.532755,0.874652,0.077075,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.045,0.1,4,0.1,1.570796,true,0,0,0.885903,0,0.372079,0.363606,0.02517,clear
+ring,8.2,0.045,0.1,4,0.1,1.570796,true,0.025,0,1.004919,0,0.422066,0.520234,0.045059,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.045,0.1,4,0.1,1.570796,true,0.05,0,1.011419,0,0.424796,0.529856,0.045928,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.045,0.1,4,0.1,1.570796,true,0.1,0,1.267273,0,0.532255,0.873057,0.076931,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.045,0.1,4,0.1,3.141593,false,0,0,0.886238,0,0.37222,0.363469,0.025097,clear
+ring,8.2,0.045,0.1,4,0.1,3.141593,false,0.025,0,1.003633,0,0.421526,0.518854,0.044935,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.045,0.1,4,0.1,3.141593,false,0.05,0,1.016932,0,0.427112,0.537486,0.046618,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.045,0.1,4,0.1,3.141593,false,0.1,0,1.091785,0,0.45855,0.639154,0.055802,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.045,0.1,4,0.1,3.141593,true,0,0,0.88661,0,0.372376,0.364122,0.025165,clear
+ring,8.2,0.045,0.1,4,0.1,3.141593,true,0.025,0,1.002294,0,0.420963,0.516984,0.044766,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.045,0.1,4,0.1,3.141593,true,0.05,0,1.009743,0,0.424092,0.527796,0.045742,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.045,0.1,4,0.1,3.141593,true,0.1,0,1.090652,0,0.458074,0.637636,0.055665,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.045,0.1,4,0.1,4.712389,false,0,0,0.88576,0,0.372019,0.362984,0.025088,clear
+ring,8.2,0.045,0.1,4,0.1,4.712389,false,0.025,0,1.030826,0,0.432947,0.554584,0.048162,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.045,0.1,4,0.1,4.712389,false,0.05,0,1.238361,0,0.520112,0.831334,0.073162,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.045,0.1,4,0.1,4.712389,false,0.1,0,1.682003,0,0.706441,1.424433,0.123162,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.045,0.1,4,0.1,4.712389,true,0,0,0.885922,0,0.372087,0.363328,0.02516,clear
+ring,8.2,0.045,0.1,4,0.1,4.712389,true,0.025,0,1.030325,0,0.432737,0.553917,0.048102,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.045,0.1,4,0.1,4.712389,true,0.05,0,1.237862,0,0.519902,0.830667,0.073102,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.045,0.1,4,0.1,4.712389,true,0.1,0,1.681468,0,0.706217,1.423717,0.123102,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.045,0.1,4,0.2,0,false,0,0,0.901899,0,0.378798,0.388122,0.025093,clear
+ring,8.2,0.045,0.1,4,0.2,0,false,0.025,0,1.062467,0,0.446236,0.59656,0.050019,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.045,0.1,4,0.2,0,false,0.05,0,1.278602,0,0.537013,0.884729,0.075019,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.045,0.1,4,0.2,0,false,0.1,0,1.723309,0,0.72379,1.479229,0.125019,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.045,0.1,4,0.2,0,true,0,0,0.901592,0,0.378669,0.387686,0.025125,clear
+ring,8.2,0.045,0.1,4,0.2,0,true,0.025,0,1.06232,0,0.446175,0.596361,0.050006,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.045,0.1,4,0.2,0,true,0.05,0,1.27841,0,0.536932,0.884469,0.075006,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.045,0.1,4,0.2,0,true,0.1,0,1.723119,0,0.72371,1.478969,0.125006,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.045,0.1,4,0.2,1.570796,false,0,0,0.90164,0,0.378689,0.38793,0.025093,clear
+ring,8.2,0.045,0.1,4,0.2,1.570796,false,0.025,0,1.025241,0,0.430601,0.547378,0.047511,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.045,0.1,4,0.2,1.570796,false,0.05,0,1.011699,0,0.424914,0.53037,0.045975,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.045,0.1,4,0.2,1.570796,false,0.1,0,1.022637,0,0.429507,0.546952,0.047473,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.045,0.1,4,0.2,1.570796,true,0,0,0.901816,0,0.378763,0.389012,0.025174,clear
+ring,8.2,0.045,0.1,4,0.2,1.570796,true,0.025,0,1.025869,0,0.430865,0.548082,0.047575,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.045,0.1,4,0.2,1.570796,true,0.05,0,1.022824,0,0.429586,0.545059,0.047302,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.045,0.1,4,0.2,1.570796,true,0.1,0,1.010313,0,0.424332,0.530437,0.045981,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.045,0.1,4,0.2,3.141593,false,0,0,0.901362,0,0.378572,0.387731,0.025089,clear
+ring,8.2,0.045,0.1,4,0.2,3.141593,false,0.025,0,1.018466,0,0.427756,0.538627,0.046721,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.045,0.1,4,0.2,3.141593,false,0.05,0,1.028976,0,0.43217,0.553611,0.048074,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.045,0.1,4,0.2,3.141593,false,0.1,0,1.036846,0,0.435475,0.566188,0.04921,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.045,0.1,4,0.2,3.141593,true,0,0,0.901776,0,0.378746,0.388995,0.025148,clear
+ring,8.2,0.045,0.1,4,0.2,3.141593,true,0.025,0,1.008145,0,0.423421,0.524867,0.045478,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.045,0.1,4,0.2,3.141593,true,0.05,0,1.012373,0,0.425197,0.531435,0.046071,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.045,0.1,4,0.2,3.141593,true,0.1,0,1.011047,0,0.42464,0.5316,0.046086,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.045,0.1,4,0.2,4.712389,false,0,0,0.902216,0,0.378931,0.388369,0.025103,clear
+ring,8.2,0.045,0.1,4,0.2,4.712389,false,0.025,0,1.008259,0,0.423469,0.52531,0.045518,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.045,0.1,4,0.2,4.712389,false,0.05,0,1.014411,0,0.426052,0.533828,0.046287,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.045,0.1,4,0.2,4.712389,false,0.1,0,1.441461,0,0.605414,1.104891,0.096287,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.045,0.1,4,0.2,4.712389,true,0,0,0.901908,0,0.378802,0.388053,0.025175,clear
+ring,8.2,0.045,0.1,4,0.2,4.712389,true,0.025,0,1.00002,0,0.420008,0.514469,0.044538,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.045,0.1,4,0.2,4.712389,true,0.05,0,1.013666,0,0.42574,0.532835,0.046198,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.045,0.1,4,0.2,4.712389,true,0.1,0,1.440665,0,0.605079,1.103824,0.096198,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.1,0.1,4,0,0,false,0,0,0.942957,0,0.396042,0.438743,0.025089,clear
+ring,8.2,0.1,0.1,4,0,0,false,0.025,0,1.125002,0,0.472501,0.679665,0.049979,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.1,0.1,4,0,0,false,0.05,0,1.352215,0,0.56793,0.982599,0.074979,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.1,0.1,4,0,0,false,0.1,0,1.79681,0,0.75466,1.577099,0.124979,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.1,0.1,4,0,0,true,0,0,0.942275,0,0.395756,0.437835,0.025128,clear
+ring,8.2,0.1,0.1,4,0,0,true,0.025,0,1.125088,0,0.472537,0.679774,0.049996,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.1,0.1,4,0,0,true,0.05,0,1.352252,0,0.567946,0.982642,0.074996,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.1,0.1,4,0,0,true,0.1,0,1.79685,0,0.754677,1.577142,0.124996,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.1,0.1,4,0.1,0,false,0,0,0.945537,0,0.397126,0.442949,0.025095,clear
+ring,8.2,0.1,0.1,4,0.1,0,false,0.025,0,1.121696,0,0.471112,0.675289,0.050003,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.1,0.1,4,0.1,0,false,0.05,0,1.345416,0,0.565075,0.9736,0.075003,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.1,0.1,4,0.1,0,false,0.1,0,1.790012,0,0.751805,1.5681,0.125003,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.1,0.1,4,0.1,0,true,0,0,0.945053,0,0.396922,0.442344,0.025147,clear
+ring,8.2,0.1,0.1,4,0.1,0,true,0.025,0,1.121532,0,0.471043,0.675067,0.049989,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.1,0.1,4,0.1,0,true,0.05,0,1.345195,0,0.564982,0.973299,0.074989,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.1,0.1,4,0.1,0,true,0.1,0,1.789794,0,0.751713,1.567799,0.124989,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.1,0.1,4,0.1,1.570796,false,0,0,0.946217,0,0.397411,0.443331,0.025091,clear
+ring,8.2,0.1,0.1,4,0.1,1.570796,false,0.025,0,1.008105,0,0.423404,0.524688,0.038754,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.1,0.1,4,0.1,1.570796,false,0.05,0,1.001793,0,0.420753,0.517227,0.03808,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.1,0.1,4,0.1,1.570796,false,0.1,0,1.323533,0,0.555884,0.948221,0.077014,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.1,0.1,4,0.1,1.570796,true,0,0,0.946112,0,0.397367,0.444095,0.025158,clear
+ring,8.2,0.1,0.1,4,0.1,1.570796,true,0.025,0,1.007446,0,0.423127,0.523725,0.038667,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.1,0.1,4,0.1,1.570796,true,0.05,0,1.012574,0,0.425281,0.531535,0.039373,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.1,0.1,4,0.1,1.570796,true,0.1,0,1.322793,0,0.555573,0.947228,0.076924,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.1,0.1,4,0.1,3.141593,false,0,0,0.945775,0,0.397225,0.442902,0.025096,clear
+ring,8.2,0.1,0.1,4,0.1,3.141593,false,0.025,0,1.001118,0,0.42047,0.515634,0.037936,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.1,0.1,4,0.1,3.141593,false,0.05,0,1.015563,0,0.426536,0.535786,0.039757,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.1,0.1,4,0.1,3.141593,false,0.1,0,1.147164,0,0.481809,0.713201,0.055783,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.1,0.1,4,0.1,3.141593,true,0,0,0.946514,0,0.397536,0.443923,0.025165,clear
+ring,8.2,0.1,0.1,4,0.1,3.141593,true,0.025,0,1.018098,0,0.427601,0.538097,0.039966,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.1,0.1,4,0.1,3.141593,true,0.05,0,1.006539,0,0.422746,0.523649,0.03866,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.1,0.1,4,0.1,3.141593,true,0.1,0,1.146148,0,0.481382,0.711839,0.05566,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.1,0.1,4,0.1,4.712389,false,0,0,0.945867,0,0.397264,0.443257,0.025089,clear
+ring,8.2,0.1,0.1,4,0.1,4.712389,false,0.025,0,1.086739,0,0.45643,0.628935,0.048171,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.1,0.1,4,0.1,4.712389,false,0.05,0,1.294222,0,0.543573,0.905685,0.073171,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.1,0.1,4,0.1,4.712389,false,0.1,0,1.741891,0,0.731594,1.504292,0.123171,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.1,0.1,4,0.1,4.712389,true,0,0,0.945546,0,0.397129,0.442897,0.025175,clear
+ring,8.2,0.1,0.1,4,0.1,4.712389,true,0.025,0,1.086157,0,0.456186,0.628159,0.048101,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.1,0.1,4,0.1,4.712389,true,0.05,0,1.293641,0,0.543329,0.904909,0.073101,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.1,0.1,4,0.1,4.712389,true,0.1,0,1.741269,0,0.731333,1.503459,0.123101,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.1,0.1,4,0.2,0,false,0,0,0.965263,0,0.40541,0.473475,0.02509,clear
+ring,8.2,0.1,0.1,4,0.2,0,false,0.025,0,1.118152,0,0.469624,0.670597,0.049995,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.1,0.1,4,0.2,0,false,0.05,0,1.338398,0,0.562127,0.964306,0.074995,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.1,0.1,4,0.2,0,false,0.1,0,1.782993,0,0.748857,1.558806,0.124995,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.1,0.1,4,0.2,0,true,0,0,0.964907,0,0.405261,0.472968,0.025157,clear
+ring,8.2,0.1,0.1,4,0.2,0,true,0.025,0,1.118146,0,0.469621,0.670583,0.050003,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.1,0.1,4,0.2,0,true,0.05,0,1.338315,0,0.562092,0.964188,0.075003,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.1,0.1,4,0.2,0,true,0.1,0,1.782915,0,0.748824,1.558688,0.125003,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.1,0.1,4,0.2,1.570796,false,0,0,0.964963,0,0.405284,0.473263,0.025091,clear
+ring,8.2,0.1,0.1,4,0.2,1.570796,false,0.025,0,1.022952,0,0.42964,0.544476,0.040542,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.1,0.1,4,0.2,1.570796,false,0.05,0,1.033446,0,0.434047,0.559445,0.041894,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.1,0.1,4,0.2,1.570796,false,0.1,0,1.003726,0,0.421565,0.521836,0.038497,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.1,0.1,4,0.2,1.570796,true,0,0,0.965077,0,0.405332,0.473315,0.025148,clear
+ring,8.2,0.1,0.1,4,0.2,1.570796,true,0.025,0,1.026384,0,0.431081,0.548906,0.040942,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.1,0.1,4,0.2,1.570796,true,0.05,0,1.011163,0,0.424688,0.529688,0.039206,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.1,0.1,4,0.2,1.570796,true,0.1,0,1.029375,0,0.432338,0.556034,0.041586,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.1,0.1,4,0.2,3.141593,false,0,0,0.964632,0,0.405145,0.47303,0.025095,clear
+ring,8.2,0.1,0.1,4,0.2,3.141593,false,0.025,0,1.011996,0,0.425038,0.530165,0.039249,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.1,0.1,4,0.2,3.141593,false,0.05,0,1.013783,0,0.425789,0.533526,0.039553,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.1,0.1,4,0.2,3.141593,false,0.1,0,1.017945,0,0.427537,0.541079,0.040235,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.1,0.1,4,0.2,3.141593,true,0,0,0.9648,0,0.405216,0.473248,0.025177,clear
+ring,8.2,0.1,0.1,4,0.2,3.141593,true,0.025,0,1.031203,0,0.433105,0.555627,0.041549,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.1,0.1,4,0.2,3.141593,true,0.05,0,1.031057,0,0.433044,0.556429,0.041622,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.1,0.1,4,0.2,3.141593,true,0.1,0,1.029147,0,0.432242,0.555916,0.041575,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.1,0.1,4,0.2,4.712389,false,0,0,0.965631,0,0.405565,0.473771,0.025091,clear
+ring,8.2,0.1,0.1,4,0.2,4.712389,false,0.025,0,1.031481,0,0.433222,0.556314,0.041611,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.1,0.1,4,0.2,4.712389,false,0.05,0,1.069998,0,0.449399,0.607894,0.046271,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.1,0.1,4,0.2,4.712389,false,0.1,0,1.501056,0,0.630443,1.184443,0.096271,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.1,0.1,4,0.2,4.712389,true,0,0,0.965211,0,0.405389,0.473291,0.025138,clear
+ring,8.2,0.1,0.1,4,0.2,4.712389,true,0.025,0,1.021645,0,0.429091,0.543352,0.04044,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.1,0.1,4,0.2,4.712389,true,0.05,0,1.06936,0,0.449131,0.607043,0.046194,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,8.2,0.1,0.1,4,0.2,4.712389,true,0.1,0,1.500373,0,0.630157,1.183528,0.096194,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.045,0.1,4,0,0,false,0,0,0.939008,0,0.394383,0.433479,0.02509,clear
+ring,10.3,0.045,0.1,4,0,0,false,0.025,0,1.173584,0,0.492905,0.744253,0.04993,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.045,0.1,4,0,0,false,0.05,0,1.452985,0,0.610254,1.116688,0.07493,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.045,0.1,4,0,0,false,0.1,0,2.011603,0,0.844873,1.863438,0.12493,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.045,0.1,4,0,0,true,0,0,0.938768,0,0.394283,0.433161,0.025156,clear
+ring,10.3,0.045,0.1,4,0,0,true,0.025,0,1.174247,0,0.493184,0.74513,0.050003,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.045,0.1,4,0,0,true,0.05,0,1.453609,0,0.610516,1.117511,0.075003,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.045,0.1,4,0,0,true,0.1,0,2.012229,0,0.845136,1.864261,0.125003,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.045,0.1,4,0.1,0,false,0,0,0.94264,0,0.395909,0.439081,0.02509,clear
+ring,10.3,0.045,0.1,4,0.1,0,false,0.025,0,1.169573,0,0.491221,0.738943,0.049967,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.045,0.1,4,0.1,0,false,0.05,0,1.444607,0,0.606735,1.105595,0.074967,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.045,0.1,4,0.1,0,false,0.1,0,2.003224,0,0.841354,1.852345,0.124967,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.045,0.1,4,0.1,0,true,0,0,0.942799,0,0.395975,0.439407,0.025128,clear
+ring,10.3,0.045,0.1,4,0.1,0,true,0.025,0,1.169965,0,0.491385,0.739458,0.050014,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.045,0.1,4,0.1,0,true,0.05,0,1.444933,0,0.606872,1.10602,0.075014,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.045,0.1,4,0.1,0,true,0.1,0,2.003554,0,0.841493,1.85277,0.125014,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.045,0.1,4,0.1,1.570796,false,0,0,0.943704,0,0.396356,0.439945,0.025091,clear
+ring,10.3,0.045,0.1,4,0.1,1.570796,false,0.025,0,1.003067,0,0.421288,0.518028,0.036438,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.045,0.1,4,0.1,1.570796,false,0.05,0,1.019618,0,0.428239,0.540987,0.038089,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.045,0.1,4,0.1,1.570796,false,0.1,0,1.423939,0,0.598054,1.08236,0.077023,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.045,0.1,4,0.1,1.570796,true,0,0,0.943084,0,0.396095,0.439068,0.025157,clear
+ring,10.3,0.045,0.1,4,0.1,1.570796,true,0.025,0,1.00359,0,0.421508,0.518639,0.036482,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.045,0.1,4,0.1,1.570796,true,0.05,0,1.010557,0,0.424434,0.528893,0.037219,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.045,0.1,4,0.1,1.570796,true,0.1,0,1.422932,0,0.597631,1.08101,0.076926,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.045,0.1,4,0.1,3.141593,false,0,0,0.943408,0,0.396231,0.439739,0.025093,clear
+ring,10.3,0.045,0.1,4,0.1,3.141593,false,0.025,0,1.018966,0,0.427966,0.539394,0.037975,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.045,0.1,4,0.1,3.141593,false,0.05,0,1.014444,0,0.426066,0.534337,0.037611,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.045,0.1,4,0.1,3.141593,false,0.1,0,1.20264,0,0.505109,0.787379,0.055809,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.045,0.1,4,0.1,3.141593,true,0,0,0.943904,0,0.39644,0.440585,0.025158,clear
+ring,10.3,0.045,0.1,4,0.1,3.141593,true,0.025,0,1.014775,0,0.426206,0.533718,0.037566,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.045,0.1,4,0.1,3.141593,true,0.05,0,1.0026,0,0.421092,0.51844,0.036468,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.045,0.1,4,0.1,3.141593,true,0.1,0,1.201137,0,0.504478,0.785365,0.055664,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.045,0.1,4,0.1,4.712389,false,0,0,0.943255,0,0.396167,0.439771,0.025092,clear
+ring,10.3,0.045,0.1,4,0.1,4.712389,false,0.025,0,1.125963,0,0.472904,0.681093,0.048165,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.045,0.1,4,0.1,4.712389,false,0.05,0,1.386658,0,0.582397,1.028718,0.073165,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.045,0.1,4,0.1,4.712389,false,0.1,0,1.943075,0,0.816091,1.77256,0.123165,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.045,0.1,4,0.1,4.712389,true,0,0,0.942992,0,0.396057,0.439487,0.025169,clear
+ring,10.3,0.045,0.1,4,0.1,4.712389,true,0.025,0,1.125282,0,0.472619,0.680186,0.0481,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.045,0.1,4,0.1,4.712389,true,0.05,0,1.385979,0,0.582111,1.027811,0.0731,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.045,0.1,4,0.1,4.712389,true,0.1,0,1.942348,0,0.815786,1.771586,0.1231,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.045,0.1,4,0.2,0,false,0,0,0.962812,0,0.404381,0.470231,0.025098,clear
+ring,10.3,0.045,0.1,4,0.2,0,false,0.025,0,1.165914,0,0.489684,0.734095,0.050042,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.045,0.1,4,0.2,0,false,0.05,0,1.436561,0,0.603356,1.094934,0.075042,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.045,0.1,4,0.2,0,false,0.1,0,1.995178,0,0.837975,1.841684,0.125042,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.045,0.1,4,0.2,0,true,0,0,0.96223,0,0.404137,0.469365,0.025165,clear
+ring,10.3,0.045,0.1,4,0.2,0,true,0.025,0,1.165534,0,0.489524,0.733586,0.05001,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.045,0.1,4,0.2,0,true,0.05,0,1.436111,0,0.603167,1.09433,0.07501,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.045,0.1,4,0.2,0,true,0.1,0,1.994732,0,0.837788,1.84108,0.12501,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.045,0.1,4,0.2,1.570796,false,0,0,0.962571,0,0.40428,0.470054,0.025097,clear
+ring,10.3,0.045,0.1,4,0.2,1.570796,false,0.025,0,1.006851,0,0.422877,0.523123,0.036804,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.045,0.1,4,0.2,1.570796,false,0.05,0,1.014524,0,0.4261,0.534306,0.037609,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.045,0.1,4,0.2,1.570796,false,0.1,0,1.022058,0,0.429264,0.546367,0.038476,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.045,0.1,4,0.2,1.570796,true,0,0,0.962864,0,0.404403,0.470457,0.025165,clear
+ring,10.3,0.045,0.1,4,0.2,1.570796,true,0.025,0,1.013079,0,0.425493,0.531279,0.037391,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.045,0.1,4,0.2,1.570796,true,0.05,0,1.031199,0,0.433103,0.556394,0.039197,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.045,0.1,4,0.2,1.570796,true,0.1,0,1.00883,0,0.423709,0.528641,0.037201,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.045,0.1,4,0.2,3.141593,false,0,0,0.962195,0,0.404122,0.469745,0.025096,clear
+ring,10.3,0.045,0.1,4,0.2,3.141593,false,0.025,0,1.032133,0,0.433496,0.556973,0.039239,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.045,0.1,4,0.2,3.141593,false,0.05,0,1.034515,0,0.434496,0.561178,0.039541,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.045,0.1,4,0.2,3.141593,false,0.1,0,1.040075,0,0.436831,0.570704,0.040226,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.045,0.1,4,0.2,3.141593,true,0,0,0.962805,0,0.404378,0.471411,0.025159,clear
+ring,10.3,0.045,0.1,4,0.2,3.141593,true,0.025,0,1.016265,0,0.426831,0.535819,0.037717,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.045,0.1,4,0.2,3.141593,true,0.05,0,1.011189,0,0.4247,0.530024,0.037301,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.045,0.1,4,0.2,3.141593,true,0.1,0,1.006428,0,0.4227,0.5256,0.036983,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.045,0.1,4,0.2,4.712389,false,0,0,0.96229,0,0.404162,0.469254,0.025093,clear
+ring,10.3,0.045,0.1,4,0.2,4.712389,false,0.025,0,1.014612,0,0.426137,0.533929,0.037582,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.045,0.1,4,0.2,4.712389,false,0.05,0,1.10584,0,0.464453,0.655652,0.046335,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.045,0.1,4,0.2,4.712389,false,0.1,0,1.641451,0,0.689409,1.37186,0.096335,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.045,0.1,4,0.2,4.712389,true,0,0,0.962136,0,0.404097,0.46916,0.025151,clear
+ring,10.3,0.045,0.1,4,0.2,4.712389,true,0.025,0,1.000169,0,0.420071,0.514821,0.036207,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.045,0.1,4,0.2,4.712389,true,0.05,0,1.104308,0,0.463809,0.653608,0.046188,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.045,0.1,4,0.2,4.712389,true,0.1,0,1.639811,0,0.688721,1.369663,0.096188,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.1,0.1,4,0,0,false,0,0,0.998727,0,0.419465,0.513074,0.025085,clear
+ring,10.3,0.1,0.1,4,0,0,false,0.025,0,1.229902,0,0.516559,0.819126,0.049977,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.1,0.1,4,0,0,false,0.05,0,1.513407,0,0.635631,1.197087,0.074977,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.1,0.1,4,0,0,false,0.1,0,2.071913,0,0.870204,1.943837,0.124977,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.1,0.1,4,0,0,true,0,0,0.998596,0,0.41941,0.5129,0.02513,clear
+ring,10.3,0.1,0.1,4,0,0,true,0.025,0,1.230023,0,0.51661,0.819281,0.049996,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.1,0.1,4,0,0,true,0.05,0,1.513462,0,0.635654,1.197153,0.074996,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.1,0.1,4,0,0,true,0.1,0,2.071973,0,0.870228,1.943903,0.124996,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.1,0.1,4,0.1,0,false,0,0,1.000297,0,0.420125,0.515228,0.025084,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.1,0.1,4,0.1,0,false,0.025,0,1.225456,0,0.514692,0.813237,0.049974,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.1,0.1,4,0.1,0,false,0.05,0,1.504543,0,0.631908,1.185348,0.074974,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.1,0.1,4,0.1,0,false,0.1,0,2.063052,0,0.866482,1.932098,0.124974,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.1,0.1,4,0.1,0,true,0,0,1.00031,0,0.42013,0.51614,0.025152,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.1,0.1,4,0.1,0,true,0.025,0,1.225677,0,0.514784,0.813528,0.05,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.1,0.1,4,0.1,0,true,0.05,0,1.504727,0,0.631985,1.185587,0.075,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.1,0.1,4,0.1,0,true,0.1,0,2.063238,0,0.86656,1.932337,0.125,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.1,0.1,4,0.1,1.570796,false,0,0,1.000908,0,0.420381,0.516222,0.025086,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.1,0.1,4,0.1,1.570796,false,0.025,0,1.005228,0,0.422196,0.520986,0.031744,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.1,0.1,4,0.1,1.570796,false,0.05,0,1.000508,0,0.420213,0.515631,0.031328,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.1,0.1,4,0.1,1.570796,false,0.1,0,1.479944,0,0.621576,1.157182,0.077064,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.1,0.1,4,0.1,1.570796,true,0,0,1.000074,0,0.420031,0.515006,0.025151,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.1,0.1,4,0.1,1.570796,true,0.025,0,1.008367,0,0.423514,0.525081,0.032062,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.1,0.1,4,0.1,1.570796,true,0.05,0,1.016692,0,0.427011,0.537159,0.033,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.1,0.1,4,0.1,1.570796,true,0.1,0,1.478593,0,0.621009,1.155371,0.076934,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.1,0.1,4,0.1,3.141593,false,0,0,1.001043,0,0.420438,0.516617,0.025093,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.1,0.1,4,0.1,3.141593,false,0.025,0,1.019915,0,0.428364,0.540746,0.033279,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.1,0.1,4,0.1,3.141593,false,0.05,0,1.019131,0,0.428035,0.540667,0.033272,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.1,0.1,4,0.1,3.141593,false,0.1,0,1.25794,0,0.528335,0.861319,0.055787,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.1,0.1,4,0.1,3.141593,true,0,0,1.000023,0,0.42001,0.515246,0.025144,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.1,0.1,4,0.1,3.141593,true,0.025,0,1.014454,0,0.426071,0.533373,0.032706,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.1,0.1,4,0.1,3.141593,true,0.05,0,1.006902,0,0.422899,0.524251,0.031997,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.1,0.1,4,0.1,3.141593,true,0.1,0,1.256614,0,0.527778,0.859542,0.055659,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.1,0.1,4,0.1,4.712389,false,0,0,1.000869,0,0.420365,0.516608,0.025083,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.1,0.1,4,0.1,4.712389,false,0.025,0,1.181792,0,0.496353,0.755332,0.048164,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.1,0.1,4,0.1,4.712389,false,0.05,0,1.442436,0,0.605823,1.102957,0.073164,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.1,0.1,4,0.1,4.712389,false,0.1,0,2.002874,0,0.841207,1.852298,0.123164,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.1,0.1,4,0.1,4.712389,true,0,0,1.000215,0,0.42009,0.51585,0.02513,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.1,0.1,4,0.1,4.712389,true,0.025,0,1.181104,0,0.496063,0.754415,0.048098,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.1,0.1,4,0.1,4.712389,true,0.05,0,1.441748,0,0.605534,1.10204,0.073098,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.1,0.1,4,0.1,4.712389,true,0.1,0,2.002138,0,0.840898,1.851313,0.123098,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.1,0.1,4,0.2,0,false,0,0,1.000063,0,0.420027,0.514913,0.025094,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.1,0.1,4,0.2,0,false,0.025,0,1.221535,0,0.513045,0.80805,0.050015,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.1,0.1,4,0.2,0,false,0.05,0,1.4963,0,0.628446,1.174436,0.075015,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.1,0.1,4,0.2,0,false,0.1,0,2.054805,0,0.863018,1.921186,0.125015,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.1,0.1,4,0.2,0,true,0,0,1.001162,0,0.420488,0.517279,0.025078,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.1,0.1,4,0.2,0,true,0.025,0,1.22135,0,0.512967,0.807795,0.050007,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.1,0.1,4,0.2,0,true,0.05,0,1.496006,0,0.628322,1.174033,0.075007,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.1,0.1,4,0.2,0,true,0.1,0,2.054517,0,0.862897,1.920783,0.125007,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.1,0.1,4,0.2,1.570796,false,0,0,1.000744,0,0.420313,0.516023,0.025088,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.1,0.1,4,0.2,1.570796,false,0.025,0,1.017241,0,0.427241,0.537024,0.032989,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.1,0.1,4,0.2,1.570796,false,0.05,0,1.019399,0,0.428148,0.540892,0.03329,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.1,0.1,4,0.2,1.570796,false,0.1,0,1.024515,0,0.430296,0.549748,0.033978,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.1,0.1,4,0.2,1.570796,true,0,0,1.000125,0,0.420053,0.515087,0.025141,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.1,0.1,4,0.2,1.570796,true,0.025,0,1.024787,0,0.430411,0.546931,0.033759,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.1,0.1,4,0.2,1.570796,true,0.05,0,1.036503,0,0.435331,0.563558,0.03505,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.1,0.1,4,0.2,1.570796,true,0.1,0,1.013715,0,0.42576,0.53527,0.032853,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.1,0.1,4,0.2,3.141593,false,0,0,1.000632,0,0.420265,0.516093,0.025093,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.1,0.1,4,0.2,3.141593,false,0.025,0,1.001238,0,0.42052,0.515993,0.031356,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.1,0.1,4,0.2,3.141593,false,0.05,0,1.037929,0,0.43593,0.565827,0.035227,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.1,0.1,4,0.2,3.141593,false,0.1,0,1.048662,0,0.440438,0.582299,0.03572,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.1,0.1,4,0.2,3.141593,true,0,0,1.000477,0,0.4202,0.515896,0.025161,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.1,0.1,4,0.2,3.141593,true,0.025,0,1.022886,0,0.429612,0.544708,0.033586,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.1,0.1,4,0.2,3.141593,true,0.05,0,1.013976,0,0.42587,0.533823,0.032741,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.1,0.1,4,0.2,3.141593,true,0.1,0,1.010569,0,0.424439,0.53123,0.032539,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.1,0.1,4,0.2,4.712389,false,0,0,1.000249,0,0.420105,0.515817,0.025092,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.1,0.1,4,0.2,4.712389,false,0.025,0,1.021659,0,0.429097,0.543397,0.033484,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.1,0.1,4,0.2,4.712389,false,0.05,0,1.161338,0,0.487762,0.7296,0.046314,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.1,0.1,4,0.2,4.712389,false,0.1,0,1.70095,0,0.714399,1.451285,0.096314,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.1,0.1,4,0.2,4.712389,true,0,0,1.00064,0,0.420269,0.516459,0.025128,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.1,0.1,4,0.2,4.712389,true,0.025,0,1.006572,0,0.42276,0.523429,0.031933,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.1,0.1,4,0.2,4.712389,true,0.05,0,1.160134,0,0.487256,0.727992,0.046198,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.
+ring,10.3,0.1,0.1,4,0.2,4.712389,true,0.1,0,1.699661,0,0.713858,1.449558,0.096198,Cutting torque exceeds hand torque. Withdraw and take a smaller bite.

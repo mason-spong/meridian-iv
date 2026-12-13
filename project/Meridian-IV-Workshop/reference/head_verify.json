@@ -1,0 +1,274 @@
+{
+  "input": "assembly STLs",
+  "method": "One freedom at a time, others fixed. Bounds to first overlap above 1e-6 mm\u00b3. Null if no hit in bracket. Centered thread phase, no jam applied unless stated. No compliance, contact force, roughness or thermal effects.",
+  "fits": {
+    "spindle_radial": {
+      "unit": "mm",
+      "bracket": 1.0,
+      "minus": 0.1,
+      "plus": 0.1,
+      "span": 0.2
+    },
+    "quill_radial": {
+      "unit": "mm",
+      "bracket": 1.0,
+      "minus": 0.18,
+      "plus": 0.18,
+      "span": 0.36
+    },
+    "centre_radial": {
+      "unit": "mm",
+      "bracket": 1.0,
+      "minus": 0.02,
+      "plus": 0.02,
+      "span": 0.04
+    },
+    "arbor_radial": {
+      "unit": "mm",
+      "bracket": 1.0,
+      "minus": 0.02,
+      "plus": 0.02,
+      "span": 0.04
+    },
+    "quill_axial": {
+      "unit": "mm",
+      "bracket": 1.0,
+      "minus": 0.4817,
+      "plus": 0.4817,
+      "span": 0.9635
+    },
+    "ring_axial": {
+      "unit": "mm",
+      "bracket": 1.0,
+      "minus": 0.4818,
+      "plus": 0.4818,
+      "span": 0.9635
+    },
+    "hub_axial": {
+      "unit": "mm",
+      "bracket": 1.0,
+      "minus": 0.5179,
+      "plus": 0.518,
+      "span": 1.0358
+    },
+    "jam_axial": {
+      "unit": "mm",
+      "bracket": 1.0,
+      "minus": 0.518,
+      "plus": 0.5179,
+      "span": 1.0358
+    },
+    "centre_axial": {
+      "unit": "mm",
+      "bracket": 1.0,
+      "minus": null,
+      "plus": 0.02,
+      "span": null
+    },
+    "arbor_axial": {
+      "unit": "mm",
+      "bracket": 1.0,
+      "minus": 0.02,
+      "plus": 0.5178,
+      "span": 0.5378
+    },
+    "wheel_hex": {
+      "unit": "deg",
+      "bracket": 6,
+      "minus": 2.049,
+      "plus": 2.049,
+      "span": 4.098
+    },
+    "quill_rotation": {
+      "unit": "deg",
+      "bracket": 30,
+      "minus": 17.1101,
+      "plus": 17.1096,
+      "span": 34.2197
+    },
+    "spindle_end_with_nuts_fixed_to_shaft": {
+      "unit": "mm",
+      "bracket": 1.0,
+      "minus": 0.1,
+      "plus": 0.1,
+      "span": 0.2
+    },
+    "spindle_pure_tilt_x+0.00": {
+      "unit": "deg",
+      "bracket": 1,
+      "minus": 0.1076,
+      "plus": 0.1076,
+      "span": 0.2153,
+      "tip_at_110_mm_one_side": 0.1295,
+      "pivot_x_mm": 41.06
+    },
+    "spindle_pure_tilt_x-0.09": {
+      "unit": "deg",
+      "bracket": 1,
+      "minus": 0.0108,
+      "plus": 0.0108,
+      "span": 0.0215,
+      "tip_at_110_mm_one_side": 0.013,
+      "pivot_x_mm": 41.06
+    },
+    "spindle_pure_tilt_x+0.09": {
+      "unit": "deg",
+      "bracket": 1,
+      "minus": 0.2049,
+      "plus": 0.2049,
+      "span": 0.4098,
+      "tip_at_110_mm_one_side": 0.2465,
+      "pivot_x_mm": 41.06
+    },
+    "quill_pure_tilt": {
+      "unit": "deg",
+      "bracket": 1,
+      "minus": 0.3555,
+      "plus": 0.3555,
+      "span": 0.7111,
+      "tip_at_182_mm_one_side": 0.3971,
+      "pivot_x_mm": 246
+    },
+    "opposed_hub_flanks_14_17": {
+      "unit": "mm",
+      "bracket": 0.1,
+      "minus": 0.0095,
+      "plus": 0.0095,
+      "span": 0.0189,
+      "rotations_deg": [
+        -22.86,
+        22.86
+      ],
+      "quill_start_shift_mm": 0
+    },
+    "opposed_quill_flanks_20_23": {
+      "unit": "mm",
+      "bracket": 0.1,
+      "minus": 0.003,
+      "plus": 0.01,
+      "span": 0.013,
+      "rotations_deg": [
+        0,
+        -33.966
+      ],
+      "quill_start_shift_mm": 0.4717
+    },
+    "opposed_quill_radial": {
+      "unit": "mm",
+      "bracket": 0.2,
+      "minus": 0.0025,
+      "plus": 0.0025,
+      "span": 0.005
+    },
+    "opposed_quill_tilt": {
+      "unit": "deg",
+      "bracket": 0.1,
+      "minus": 0.0023,
+      "plus": 0.0025,
+      "span": 0.0048,
+      "pivot_x_mm": 246,
+      "tip_at_182_mm_worst_side": 0.0028
+    }
+  },
+  "sweeps": {
+    "reference": {
+      "pairs": 66,
+      "max_overlap_mm3": 0.0
+    },
+    "spindle_from_right": {
+      "pairs": 123,
+      "max_overlap_mm3": 0.0
+    },
+    "wheel_from_left": {
+      "pairs": 106,
+      "max_overlap_mm3": 0.0
+    },
+    "hub_from_left": {
+      "pairs": 150,
+      "max_overlap_mm3": 0.0
+    },
+    "jam_from_left": {
+      "pairs": 78,
+      "max_overlap_mm3": 0.0
+    },
+    "arbor_from_right": {
+      "pairs": 89,
+      "max_overlap_mm3": 0.0
+    },
+    "axle_from_left": {
+      "pairs": 49,
+      "max_overlap_mm3": 0.0
+    },
+    "grip": {
+      "pairs": 36,
+      "max_overlap_mm3": 0.0
+    },
+    "lock_ring_over_quill": {
+      "pairs": 118,
+      "max_overlap_mm3": 0.0
+    },
+    "quill_from_right": {
+      "pairs": 100,
+      "max_overlap_mm3": 0.0
+    },
+    "quill_range": {
+      "pairs": 48,
+      "max_overlap_mm3": 0.0
+    },
+    "live_centre_from_left": {
+      "pairs": 33,
+      "max_overlap_mm3": 0.0
+    },
+    "revolution": {
+      "pairs": 288,
+      "max_overlap_mm3": 0.0
+    },
+    "blank_entry_quill_plus_10": {
+      "pairs": 62,
+      "max_overlap_mm3": 0.0
+    }
+  },
+  "blank_entry": {
+    "x_mm": [
+      111,
+      191
+    ],
+    "diameter_mm": 26,
+    "tip_gap_mm": 82,
+    "axial_margin_each_end_mm": 1
+  },
+  "cone_drag": {
+    "assumptions": "Illustrative uniform pressure, pure axial thrust. Dry friction coefficients and loads are scenarios, not measurements. Excludes journal drag, binding, compliance, cutting transients and wax failure.",
+    "head_mean_radius_mm": 16.431549439347606,
+    "tail_mean_radius_mm": 6.231504374823596,
+    "examples": [
+      {
+        "mu": 0.2,
+        "thrust_N": 1,
+        "tangential_cut_N": 0,
+        "front_Nmm": 4.6475,
+        "tail_Nmm": 1.7625,
+        "tangential_grip_N": 0.1563,
+        "average_per_fin_at_8_2_mm_N": 0.0716
+      },
+      {
+        "mu": 0.2,
+        "thrust_N": 1,
+        "tangential_cut_N": 0.5,
+        "front_Nmm": 4.6475,
+        "tail_Nmm": 1.7625,
+        "tangential_grip_N": 0.3149,
+        "average_per_fin_at_8_2_mm_N": 0.3359
+      },
+      {
+        "mu": 0.4,
+        "thrust_N": 2,
+        "tangential_cut_N": 0.5,
+        "front_Nmm": 18.5902,
+        "tail_Nmm": 7.0501,
+        "tangential_grip_N": 0.7839,
+        "average_per_fin_at_8_2_mm_N": 0.5508
+      }
+    ]
+  }
+}

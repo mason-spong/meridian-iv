@@ -1,0 +1,446 @@
+[
+  {
+    "part": "13-Handwheel",
+    "file": "layout/13-Handwheel-N.stl",
+    "plate": "03-Spindle",
+    "color": "N"
+  },
+  {
+    "part": "13-Handwheel",
+    "file": "layout/13-Handwheel-K.stl",
+    "plate": "03-Spindle",
+    "color": "K"
+  },
+  {
+    "part": "13-Handwheel",
+    "file": "layout/13-Handwheel-G.stl",
+    "plate": "03-Spindle",
+    "color": "G"
+  },
+  {
+    "part": "13-Handwheel",
+    "file": "layout/13-Handwheel-B.stl",
+    "plate": "03-Spindle",
+    "color": "B"
+  },
+  {
+    "part": "13-Handwheel",
+    "file": "layout/13-Handwheel-W.stl",
+    "plate": "03-Spindle",
+    "color": "W"
+  },
+  {
+    "part": "125-Counterpoise",
+    "file": "layout/125-Counterpoise-N.stl",
+    "plate": "13-Controls",
+    "color": "N"
+  },
+  {
+    "part": "125-Counterpoise",
+    "file": "layout/125-Counterpoise-K.stl",
+    "plate": "13-Controls",
+    "color": "K"
+  },
+  {
+    "part": "125-Counterpoise",
+    "file": "layout/125-Counterpoise-G.stl",
+    "plate": "13-Controls",
+    "color": "G"
+  },
+  {
+    "part": "60-Cross-slide",
+    "color": "N",
+    "file": "layout/60-Cross-slide-N.stl",
+    "plate": "05-Slide"
+  },
+  {
+    "part": "60-Cross-slide",
+    "color": "K",
+    "file": "layout/60-Cross-slide-K.stl",
+    "plate": "05-Slide"
+  },
+  {
+    "part": "60-Cross-slide",
+    "color": "G",
+    "file": "layout/60-Cross-slide-G.stl",
+    "plate": "05-Slide"
+  },
+  {
+    "part": "60-Cross-slide",
+    "color": "B",
+    "file": "layout/60-Cross-slide-B.stl",
+    "plate": "05-Slide"
+  },
+  {
+    "part": "62-Depth-dial",
+    "color": "K",
+    "file": "layout/62-Depth-dial-K.stl",
+    "plate": "05-Slide"
+  },
+  {
+    "part": "62-Depth-dial",
+    "color": "G",
+    "file": "layout/62-Depth-dial-G.stl",
+    "plate": "05-Slide"
+  },
+  {
+    "part": "62-Depth-dial",
+    "color": "N",
+    "file": "layout/62-Depth-dial-N.stl",
+    "plate": "05-Slide"
+  },
+  {
+    "part": "62-Depth-dial",
+    "color": "W",
+    "file": "layout/62-Depth-dial-W.stl",
+    "plate": "05-Slide"
+  },
+  {
+    "part": "63-Thrust-key",
+    "color": "G",
+    "file": "layout/63-Thrust-key-G.stl",
+    "plate": "05-Slide"
+  },
+  {
+    "part": "64-Depth-lock",
+    "color": "G",
+    "file": "layout/64-Depth-lock-G.stl",
+    "plate": "05-Slide"
+  },
+  {
+    "part": "65-Draw-key",
+    "color": "G",
+    "file": "layout/65-Draw-key-G.stl",
+    "plate": "05-Slide"
+  },
+  {
+    "part": "66-Taper-gib",
+    "color": "W",
+    "file": "layout/66-Taper-gib-W.stl",
+    "plate": "05-Slide"
+  },
+  {
+    "part": "67-Index",
+    "color": "G",
+    "file": "layout/67-Index-G.stl",
+    "plate": "05-Slide"
+  },
+  {
+    "part": "67-Index",
+    "color": "W",
+    "file": "layout/67-Index-W.stl",
+    "plate": "05-Slide"
+  },
+  {
+    "part": "68-Thrust-nut",
+    "color": "W",
+    "file": "layout/68-Thrust-nut-W.stl",
+    "plate": "05-Slide"
+  },
+  {
+    "part": "69-Thrust-lock",
+    "color": "G",
+    "file": "layout/69-Thrust-lock-G.stl",
+    "plate": "05-Slide"
+  },
+  {
+    "part": "11-Spindle",
+    "color": "K",
+    "file": "layout/11-Spindle-K.stl",
+    "plate": "03-Spindle"
+  },
+  {
+    "part": "11-Spindle",
+    "color": "G",
+    "file": "layout/11-Spindle-G.stl",
+    "plate": "03-Spindle"
+  },
+  {
+    "part": "11-Spindle",
+    "color": "N",
+    "file": "layout/11-Spindle-N.stl",
+    "plate": "03-Spindle"
+  },
+  {
+    "part": "12-Spur-Arbor",
+    "color": "B",
+    "file": "layout/12-Spur-Arbor-B.stl",
+    "plate": "03-Spindle"
+  },
+  {
+    "part": "12-Spur-Arbor",
+    "color": "G",
+    "file": "layout/12-Spur-Arbor-G.stl",
+    "plate": "03-Spindle"
+  },
+  {
+    "part": "12-Spur-Arbor",
+    "color": "K",
+    "file": "layout/12-Spur-Arbor-K.stl",
+    "plate": "03-Spindle"
+  },
+  {
+    "part": "12-Spur-Arbor",
+    "color": "S",
+    "file": "layout/12-Spur-Arbor-S.stl",
+    "plate": "03-Spindle"
+  },
+  {
+    "part": "14-Hub-Nut",
+    "color": "B",
+    "file": "layout/14-Hub-Nut-B.stl",
+    "plate": "03-Spindle"
+  },
+  {
+    "part": "14-Hub-Nut",
+    "color": "G",
+    "file": "layout/14-Hub-Nut-G.stl",
+    "plate": "03-Spindle"
+  },
+  {
+    "part": "14-Hub-Nut",
+    "color": "N",
+    "file": "layout/14-Hub-Nut-N.stl",
+    "plate": "03-Spindle"
+  },
+  {
+    "part": "17-Jam-Nut",
+    "color": "K",
+    "file": "layout/17-Jam-Nut-K.stl",
+    "plate": "03-Spindle"
+  },
+  {
+    "part": "17-Jam-Nut",
+    "color": "G",
+    "file": "layout/17-Jam-Nut-G.stl",
+    "plate": "03-Spindle"
+  },
+  {
+    "part": "21-Live-Centre",
+    "color": "S",
+    "file": "layout/21-Live-Centre-S.stl",
+    "plate": "03-Spindle"
+  },
+  {
+    "part": "21-Live-Centre",
+    "color": "G",
+    "file": "layout/21-Live-Centre-G.stl",
+    "plate": "03-Spindle"
+  },
+  {
+    "part": "22-Quill",
+    "color": "K",
+    "file": "layout/22-Quill-K.stl",
+    "plate": "03-Spindle"
+  },
+  {
+    "part": "22-Quill",
+    "color": "N",
+    "file": "layout/22-Quill-N.stl",
+    "plate": "03-Spindle"
+  },
+  {
+    "part": "22-Quill",
+    "color": "G",
+    "file": "layout/22-Quill-G.stl",
+    "plate": "03-Spindle"
+  },
+  {
+    "part": "23-Lock-Ring",
+    "color": "K",
+    "file": "layout/23-Lock-Ring-K.stl",
+    "plate": "03-Spindle"
+  },
+  {
+    "part": "23-Lock-Ring",
+    "color": "G",
+    "file": "layout/23-Lock-Ring-G.stl",
+    "plate": "03-Spindle"
+  },
+  {
+    "part": "140-Selector",
+    "file": "layout/140-Selector-G.stl",
+    "plate": "05-Slide",
+    "color": "G"
+  },
+  {
+    "part": "141-Trial",
+    "file": "layout/141-Trial-N.stl",
+    "plate": "11-Trial",
+    "color": "N"
+  },
+  {
+    "part": "140-Selector",
+    "file": "layout/140-Selector-G.stl",
+    "plate": "11-Trial",
+    "color": "G"
+  },
+  {
+    "part": "01-Bed",
+    "file": "layout/01-Bed-K.stl",
+    "color": "K",
+    "plate": "01-Bed"
+  },
+  {
+    "part": "01-Bed",
+    "file": "layout/01-Bed-B.stl",
+    "color": "B",
+    "plate": "01-Bed"
+  },
+  {
+    "part": "01-Bed",
+    "file": "layout/01-Bed-G.stl",
+    "color": "G",
+    "plate": "01-Bed"
+  },
+  {
+    "part": "01-Bed",
+    "file": "layout/01-Bed-N.stl",
+    "color": "N",
+    "plate": "01-Bed"
+  },
+  {
+    "part": "01-Bed",
+    "file": "layout/01-Bed-W.stl",
+    "color": "W",
+    "plate": "01-Bed"
+  },
+  {
+    "part": "100-Anchor",
+    "file": "layout/100-Anchor-N.stl",
+    "plate": "12-Bench",
+    "color": "N"
+  },
+  {
+    "part": "100-Anchor",
+    "file": "layout/100-Anchor-G.stl",
+    "plate": "12-Bench",
+    "color": "G"
+  },
+  {
+    "part": "110-Anchor",
+    "file": "layout/110-Anchor-N.stl",
+    "plate": "12-Bench",
+    "color": "N"
+  },
+  {
+    "part": "110-Anchor",
+    "file": "layout/110-Anchor-G.stl",
+    "plate": "12-Bench",
+    "color": "G"
+  },
+  {
+    "part": "101-Shoe-nut",
+    "file": "layout/101-Shoe-nut-G.stl",
+    "plate": "12-Bench",
+    "color": "G"
+  },
+  {
+    "part": "111-Shoe-nut",
+    "file": "layout/111-Shoe-nut-G.stl",
+    "plate": "12-Bench",
+    "color": "G"
+  },
+  {
+    "part": "102-Clamp-wheel",
+    "file": "layout/102-Clamp-wheel-N.stl",
+    "plate": "12-Bench",
+    "color": "N"
+  },
+  {
+    "part": "102-Clamp-wheel",
+    "file": "layout/102-Clamp-wheel-G.stl",
+    "plate": "12-Bench",
+    "color": "G"
+  },
+  {
+    "part": "102-Clamp-wheel",
+    "file": "layout/102-Clamp-wheel-S.stl",
+    "plate": "12-Bench",
+    "color": "S"
+  },
+  {
+    "part": "112-Clamp-wheel",
+    "file": "layout/112-Clamp-wheel-N.stl",
+    "plate": "12-Bench",
+    "color": "N"
+  },
+  {
+    "part": "112-Clamp-wheel",
+    "file": "layout/112-Clamp-wheel-G.stl",
+    "plate": "12-Bench",
+    "color": "G"
+  },
+  {
+    "part": "112-Clamp-wheel",
+    "file": "layout/112-Clamp-wheel-S.stl",
+    "plate": "12-Bench",
+    "color": "S"
+  },
+  {
+    "part": "103-Pressure-cup",
+    "file": "layout/103-Pressure-cup-K.stl",
+    "plate": "12-Bench",
+    "color": "K"
+  },
+  {
+    "part": "113-Pressure-cup",
+    "file": "layout/113-Pressure-cup-K.stl",
+    "plate": "12-Bench",
+    "color": "K"
+  },
+  {
+    "part": "104-Escutcheon",
+    "file": "layout/104-Escutcheon-N.stl",
+    "plate": "12-Bench",
+    "color": "N"
+  },
+  {
+    "part": "104-Escutcheon",
+    "file": "layout/104-Escutcheon-G.stl",
+    "plate": "12-Bench",
+    "color": "G"
+  },
+  {
+    "part": "114-Escutcheon",
+    "file": "layout/114-Escutcheon-N.stl",
+    "plate": "12-Bench",
+    "color": "N"
+  },
+  {
+    "part": "114-Escutcheon",
+    "file": "layout/114-Escutcheon-G.stl",
+    "plate": "12-Bench",
+    "color": "G"
+  },
+  {
+    "part": "120-Spindle-pin",
+    "file": "layout/120-Spindle-pin-G.stl",
+    "plate": "13-Controls",
+    "color": "G"
+  },
+  {
+    "part": "120-Spindle-pin",
+    "file": "layout/120-Spindle-pin-K.stl",
+    "plate": "13-Controls",
+    "color": "K"
+  },
+  {
+    "part": "121-Barrel-grip",
+    "file": "layout/121-Barrel-grip-G.stl",
+    "plate": "13-Controls",
+    "color": "G"
+  },
+  {
+    "part": "121-Barrel-grip",
+    "file": "layout/121-Barrel-grip-B.stl",
+    "plate": "13-Controls",
+    "color": "B"
+  },
+  {
+    "part": "121-Barrel-grip",
+    "file": "layout/121-Barrel-grip-N.stl",
+    "plate": "13-Controls",
+    "color": "N"
+  }
+]

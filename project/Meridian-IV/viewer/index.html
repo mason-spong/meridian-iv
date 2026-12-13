@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5, viewport-fit=cover">
+<meta name="theme-color" content="#f3f0e9">
+<title>Meridian № 04 · Hand-fed bench lathe</title>
+<style>/*STYLE*/</style>
+</head>
+<body class="practice">
+<svg xmlns="http://www.w3.org/2000/svg" class="defs" aria-hidden="true">
+<defs>
+<symbol id="iso" viewBox="0 0 24 24"><path d="M12 2 2.7 7.3v10L12 22l9.3-4.7v-10zM2.7 7.3 12 12l9.3-4.7M12 12v10"/></symbol>
+<symbol id="spread" viewBox="0 0 24 24"><path d="m12 2 10 5-10 5L2 7Zm-10 10 10 5 10-5M2 17l10 5 10-5"/></symbol>
+<symbol id="list" viewBox="0 0 24 24"><path d="M9 6h12M9 12h12M9 18h12M3 6h1M3 12h1M3 18h1"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" d="M7 4.8 19 12 7 19.2z"/></symbol>
+<symbol id="pause" viewBox="0 0 24 24"><path stroke-width="4" stroke-linecap="butt" d="M8 4v16M16 4v16"/></symbol>
+<symbol id="minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+<symbol id="plus" viewBox="0 0 24 24"><path d="M5 12h14m-7-7v14"/></symbol>
+<symbol id="fit" viewBox="0 0 24 24"><path d="M8 4H4v4m12-4h4v4M4 16v4h4m8 0h4v-4"/><circle cx="12" cy="12" r="3.5"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+<symbol id="still" viewBox="0 0 24 24"><path d="M4 6.5h3L9 4h6l2 2.5h3a2 2 0 0 1 2 2V18a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8.5a2 2 0 0 1 2-2Z"/><circle cx="12" cy="13" r="4.2"/></symbol>
+<symbol id="info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9v.5"/></symbol>
+</defs>
+</svg>
+<main>
+<div id="canvas"><div id="loading" role="status">Preparing model…</div></div>
+/*SHOP*/
+<header>
+<div class="brand">
+<div class="wordmark">Meridian<span>№ 04</span></div>
+<button id="toBench">← Operate</button>
+</div>
+<nav aria-label="Model tools">
+<div class="menu" id="appearance">
+<button id="finish" aria-label="Print appearance" aria-expanded="false" aria-controls="finishPanel"><i class="sample"></i><span>Print</span><svg class="chev"><use href="#down"/></svg></button>
+<section id="finishPanel" hidden aria-label="Surface settings">
+<div class="switch"><button data-mode="1" aria-pressed="true">Print</button><button data-mode="2" aria-pressed="false">Paths</button><button data-mode="0" aria-pressed="false">CAD</button></div>
+<div class="explain" id="pathNote" hidden>Exposed passes without plate grain. Dark slivers can show the filament beneath a gap. Inspect individual solid-color paths.</div>
+<div id="plateControls">
+<div class="kicker">Build plate</div>
+<button data-finish="0" aria-pressed="true"><i class="sample"></i>Textured PEI</button>
+<button data-finish="1" aria-pressed="false"><i class="sample smooth"></i>Smooth</button>
+<button data-finish="2" aria-pressed="false"><i class="sample prism"></i>Holographic</button>
+<div class="explain" id="finishNote">Plate texture appears on first layers only. Colors and gloss are estimates.</div>
+</div>
+<div class="lamp"><label for="lamp">Light direction</label><button id="relight">Reset</button></div>
+<input id="lamp" type="range" min="-180" max="180" value="0" step="1">
+<button id="photo" aria-pressed="true">Studio lens</button>
+<button id="desk" aria-pressed="true">Maple desk</button>
+<button id="wax" aria-pressed="true">Show wax study</button>
+<button id="inspect" data-view="wheel">Inspect handwheel <b>↗</b></button>
+</section>
+</div>
+<div class="menu">
+<button id="view" aria-label="Camera views" aria-expanded="false" aria-controls="views"><svg><use href="#iso"/></svg><span>View</span><svg class="chev"><use href="#down"/></svg></button>
+<div id="views" hidden>
+<button data-view="home">Three-quarter</button>
+<button data-view="assembly">Assembly guide</button>
+<button data-view="follow">Follow the cut</button>
+<button data-view="slip">Depth screw</button>
+<button data-view="wheel">Wheel face</button>
+<button data-view="reverse">Wheel back</button>
+<button data-view="infill">Top fill</button>
+<button data-view="rim">Rim detail</button>
+<button data-view="edge">Layer lines</button>
+<button data-view="plate">Nameplate</button>
+<button data-view="dial">Feed dial</button>
+<button data-view="front">Front</button>
+<button data-view="end">Crank end</button>
+<button data-view="top">Top</button>
+<button data-view="back">Back</button>
+</div>
+</div>
+<button id="explode" aria-pressed="false" title="Toggle exploded view (E)"><svg><use href="#spread"/></svg><span>Explode</span></button>
+<button id="parts" aria-expanded="false" aria-controls="index"><svg><use href="#list"/></svg><span>Parts</span></button>
+</nav>
+</header>
+<aside id="index" hidden aria-label="Parts index">
+<div class="heading"><div>Parts <span id="count"></span></div><button id="closeIndex" aria-label="Close parts index"><svg><use href="#close"/></svg></button></div>
+<div id="rows"></div>
+<div id="selection" hidden><div id="selname"></div><div id="detail"></div><div class="actions"><button id="solo" aria-pressed="false">Isolate</button><button id="deselect">Clear</button></div></div>
+</aside>
+<div id="stage" hidden><span id="bandLabel"></span><span id="volume" title="Crank revolutions"></span></div>
+<div id="hint" hidden></div>
+<button id="backToLathe" hidden><svg><use href="#close"/></svg>Handwheel</button>
+<footer>
+<div class="howto">
+<button id="infoButton" aria-label="About this mechanism and controls" title="Mechanism and controls"><svg><use href="#info"/></svg></button>
+<div id="gestures"><div>Drag to orbit</div><div>Scroll to zoom</div></div><div id="ruler" hidden></div>
+</div>
+<section id="lesson" hidden>
+<div id="chapter"></div><button id="finishLesson" aria-label="Leave guide"><svg><use href="#close"/></svg></button>
+<div id="lessonTitle"></div><div id="lessonText"></div><div id="paging"><button id="prior">Back</button><button id="forward">Next</button></div>
+</section><div class="transport">
+<div class="cutbar">
+<label class="pass"><span id="passText">Finished</span><svg class="chev"><use href="#down"/></svg><select id="passChoice" aria-label="Cut tour, finished reel or depth pass"></select></label>
+<span id="phase">Play cut tour</span>
+<button id="single" title="Finish one operation and pause" aria-label="Finish one operation and pause"><svg viewBox="0 0 24 24"><path d="m6 5 10 7-10 7z" fill="currentColor"/><path d="M19 5v14" stroke-width="2.5"/></svg></button>
+</div>
+<button id="run" aria-label="Play mechanism" title="Play mechanism (Space)"><svg><use href="#play"/></svg></button>
+<div class="mm"><label for="feed">Carriage</label><output for="feed" id="readout">0.0 mm</output></div>
+<div class="scale"><input type="range" id="feed" min="-28" max="28" value="0" step="0.01" aria-label="Carriage offset in millimetres"><div class="ticks"></div><div class="marks"><span>−28</span><span>0</span><span>+28</span></div></div>
+</div>
+<div class="zoom">
+<button id="save" aria-label="Save view as PNG" title="Save view as PNG"><svg><use href="#still"/></svg></button>
+<button id="zoomout" aria-label="Zoom out" title="Zoom out"><svg><use href="#minus"/></svg></button>
+<button id="zoomin" aria-label="Zoom in" title="Zoom in"><svg><use href="#plus"/></svg></button>
+<button id="reset" aria-label="Reset camera" title="Reset camera (R)"><svg><use href="#fit"/></svg></button>
+</div>
+</footer>
+</main>
+<dialog id="about" aria-labelledby="abouttitle">
+<button id="closeAbout" aria-label="Close"><svg><use href="#close"/></svg></button>
+<div class="kicker">Meridian &nbsp; / &nbsp; № 04</div>
+<h2 id="abouttitle">Turning a wax reel</h2>
+<p>Choose View → Follow the cut and press Play. Three traverses form the middle. Twelve local cuts make four rings. Each turn moves the work under the edge. A finished pass leaves a brighter surface.</p>
+<p><strong>Left hand on the crank.</strong> Turn clockwise seen from the left. For a straight pass, use the lower right wheel with your right hand. Feed counterclockwise seen from the right. The upper right wheel holds the blank.</p>
+<p>Stop the crank. Turn the front dial counterclockwise for a tiny infeed. Lock the gold collar, check the setting and only then crank. Retract before returning.</p>
+<p><strong>Ideal motion study.</strong> The two handwheels are independent. This replay assumes a 0.20 mm feed per crank revolution. The removable dial key, hands, actual lock seating, chips, force and backlash are omitted. Read the field book before any physical trial.</p>
+<p>Print shows the sliced faces of 54 parts on the CAD shape. Zoom in to see the strand paths and simulated side layers. Choose View → Rim detail, change the plate, then orbit to catch the light. Choose Paths for exposed filament without a plate imprint. Press P to compare with CAD. Turn off Show wax study to see the empty machine.</p>
+<p>Textured PEI is the sliced setting. The other plates simulate a different imprint on the same paths. Color, gloss, seams and grain are estimates. Hidden surfaces and small gaps use approximations.</p>
+<dl>
+<dt>Photo</dt><dd>Pause to refine focus and surface detail. The camera button saves the view as a PNG. The ruler measures at the focus plane. Turn off Studio lens for an orthographic view. Isolation and exploded views always use that projection.</dd>
+<dt>Orbit</dt><dd>Drag with one finger or the mouse</dd>
+<dt>Zoom</dt><dd>Pinch or scroll</dd>
+<dt>Pan</dt><dd>Use two fingers or Shift + drag</dd>
+<dt>Identify</dt><dd>Tap a piece or open Parts</dd>
+<dt>Feed</dt><dd>Drag the scale or press Space to play</dd>
+<dt>Step</dt><dd>Focus the slider and use ← or → for 3 mm, or Shift for one 0.10 mm mark</dd>
+<dt>Shortcuts</dt><dd>E to explode · R to reset the camera</dd>
+</dl>
+</dialog>
+<script>/*THREE_LICENSE*/
+/*THREE_BUNDLE*/</script>
+<script>/*SCRIPT*/</script>
+</body>
+</html>

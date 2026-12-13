@@ -1,0 +1,9 @@
+{
+  "scope": "401 key transfer samples on the open stand. Centered nominal pose with parked key, 25 mm desk, bare feed rim, released collar. Proxy wax cylinder relieved at centers. Discrete sampling only. No continuous path, flex, phase or fit guarantee.",
+  "frames": 401,
+  "bodies": 67,
+  "checks": 7682,
+  "display_contact_threshold_mm3": 0.001,
+  "script_sha256": "e6c1f86779099d18b5c88ce663f35aff92e3aaa405f5155f8676548a20033c51",
+  "contacts": {}
+}

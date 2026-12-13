@@ -1,0 +1,27 @@
+[
+  {
+    "part": "120-Spindle-pin",
+    "file": "layout/120-Spindle-pin-G.stl",
+    "color": "G"
+  },
+  {
+    "part": "120-Spindle-pin",
+    "file": "layout/120-Spindle-pin-K.stl",
+    "color": "K"
+  },
+  {
+    "part": "121-Barrel-grip",
+    "file": "layout/121-Barrel-grip-G.stl",
+    "color": "G"
+  },
+  {
+    "part": "121-Barrel-grip",
+    "file": "layout/121-Barrel-grip-B.stl",
+    "color": "B"
+  },
+  {
+    "part": "121-Barrel-grip",
+    "file": "layout/121-Barrel-grip-N.stl",
+    "color": "N"
+  }
+]

@@ -1,0 +1,104 @@
+{
+  "scope": "Exported geometry, rigid sampled configurations and prescribed flex only. No measured material behavior or wear. Distances mm.",
+  "assembly_mesh_hash": "602bb29e741ec10c542b9134687bb6c80ea259389d6f318a3d59b6f4be777fc5",
+  "files": {
+    "60-Cross-slide-N.stl": {
+      "sha256": "27109be99aa499a312463deda1bd11665e8bf409544ba74cb51068f2686d8148",
+      "print_sha256": "524020e09215494bc2e397af2061fa9f6a1127ac262136e9b9af6b7cd22724a0",
+      "print_roundtrip_max": 9.839035332522956e-06
+    },
+    "60-Cross-slide-K.stl": {
+      "sha256": "f513591bc2220f1ae39700d1bc5ecf782fc1c5cb9d207eb175196590ffeae69a",
+      "print_sha256": "255fd1d1ef1160c5fde5c7295a801fba321ec048295cbd436a97ee4e2c06e1f6",
+      "print_roundtrip_max": 1.0096794587318163e-05
+    },
+    "60-Cross-slide-G.stl": {
+      "sha256": "c7adf9bb82ee18175d3047e1214aa974f406095388031ff888a8d5a7e13fb52b",
+      "print_sha256": "978f6eddadb187d893d5c5513467ba9487e8400da49b60d481a28b9d6362d0bc",
+      "print_roundtrip_max": 1.0096794587318163e-05
+    },
+    "60-Cross-slide-B.stl": {
+      "sha256": "1e0f37a9a77bea28c1259c153b94aa128f2c7be5af6b6b4ccd3a06e92549a49b",
+      "print_sha256": "8f74f113b5dbd25a7fe8338cb78a4f428dcf4f3384d0fa3ab8c47b1da6087173",
+      "print_roundtrip_max": 9.218632500468391e-06
+    },
+    "140-Selector-G.stl": {
+      "sha256": "9b0c7eae39e46b0928b46dcb2a98ed755093cd2378cba58963ce6f3dac16d427",
+      "print_sha256": "6cfe7aa8968bf81c9726583d96311183f035b2b726660a89fcf05854462d12d6",
+      "print_roundtrip_max": 8.314486898645102e-06
+    }
+  },
+  "removal_mm3": 0.0,
+  "added_mm3": 681.3761562791644,
+  "gaps_live": {
+    "60": 0.1999969482421875,
+    "62": 6.330002186705222,
+    "64": 0.29631171917921506,
+    "66": 10.699996948242188,
+    "67": 3.4058741370912333,
+    "68": 14.428919125404832,
+    "69": 7.641573335417207
+  },
+  "teeth_clear_gap": 3.0831617278848498,
+  "control_interference_mm3": {
+    "misaligned_half_flute": 17.2538756264078,
+    "push_past_stop": 32.10794512927529,
+    "pull_past_stop": 2.507946655154228,
+    "no_deflection_between_pockets": 7.408942942968848
+  },
+  "counts": {
+    "selector_installed": 516,
+    "slide_additions": 129,
+    "mount": 184,
+    "mount_raise": 34,
+    "mount_drop": 34,
+    "cam_path": 161,
+    "cam_extremes": 153,
+    "collar_rotation": 450,
+    "float": 55,
+    "placement_corners": 4
+  },
+  "flexibility": [
+    {
+      "lift": 0.8,
+      "slop": 0,
+      "strain": 0.008734357940707151,
+      "force_N": 8.330759743094227
+    },
+    {
+      "lift": 0.8,
+      "slop": 0.2,
+      "strain": 0.006550768455530364,
+      "force_N": 6.248069807320671
+    },
+    {
+      "lift": 0.8,
+      "slop": 0.5,
+      "strain": 0.003275384227765182,
+      "force_N": 3.1240349036603354
+    },
+    {
+      "lift": 1.15,
+      "slop": 0,
+      "strain": 0.012555639539766527,
+      "force_N": 11.975467130697949
+    },
+    {
+      "lift": 1.15,
+      "slop": 0.2,
+      "strain": 0.01037205005458974,
+      "force_N": 9.892777194924394
+    },
+    {
+      "lift": 1.15,
+      "slop": 0.5,
+      "strain": 0.007096665826824558,
+      "force_N": 6.768742291264058
+    }
+  ],
+  "tilt_upper_bound_at_index_mm": 0.6581818181818183,
+  "print_section_mm": [
+    0.0,
+    8.0
+  ]
+}

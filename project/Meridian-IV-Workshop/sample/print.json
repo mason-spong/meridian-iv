@@ -1,0 +1,44 @@
+[
+  {
+    "plate": "14-Joint",
+    "part": "150-Seat",
+    "file": "layout/150-Seat-K.stl",
+    "color": "K"
+  },
+  {
+    "plate": "14-Joint",
+    "part": "150-Seat",
+    "file": "layout/150-Seat-B.stl",
+    "color": "B"
+  },
+  {
+    "plate": "14-Joint",
+    "part": "150-Seat",
+    "file": "layout/150-Seat-G.stl",
+    "color": "G"
+  },
+  {
+    "plate": "14-Joint",
+    "part": "150-Seat",
+    "file": "layout/150-Seat-N.stl",
+    "color": "N"
+  },
+  {
+    "plate": "14-Joint",
+    "part": "150-Seat",
+    "file": "layout/150-Seat-W.stl",
+    "color": "W"
+  },
+  {
+    "plate": "14-Joint",
+    "part": "151-Crown",
+    "file": "layout/151-Crown-N.stl",
+    "color": "N"
+  },
+  {
+    "plate": "14-Joint",
+    "part": "151-Crown",
+    "file": "layout/151-Crown-G.stl",
+    "color": "G"
+  }
+]

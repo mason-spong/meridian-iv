@@ -1,0 +1,303 @@
+{
+  "frame_nut_sha256": "ca8ba3c14d81c0667964dee371882ca3cb071726ae049a66c6886bff49687621",
+  "frame_volume": 129234.11053113473,
+  "actual_nut_contact_mm2": 253.7965091979292,
+  "pressure_MPa_at_10N": {
+    "nut": 0.039401645166842164,
+    "upper_pad": 0.018796992481203006,
+    "cup": 0.03602420622270152,
+    "tip": 0.23251269991511367
+  },
+  "E_MPa": 1200,
+  "nu": 0.33,
+  "F_N": 10,
+  "meshes": [
+    {
+      "toe_rotation_mrad": 2.793484002255844,
+      "step": 1.0,
+      "elements": 4809,
+      "volume": 129443.0,
+      "opening": 0.05951242860561573,
+      "vm_max": 0.674994334375831,
+      "vm_99pct": 0.26334540219474195,
+      "vm_peak_center": [
+        -75.5,
+        19.5
+      ],
+      "equilibrium_max_residual": 3.4294437448313573e-10
+    },
+    {
+      "toe_rotation_mrad": 2.778282203764519,
+      "step": 0.5,
+      "elements": 19205,
+      "volume": 129248.0,
+      "opening": 0.059084180690716984,
+      "vm_max": 0.7885481623113438,
+      "vm_99pct": 0.2574589344698811,
+      "vm_peak_center": [
+        -74.75,
+        19.75
+      ],
+      "equilibrium_max_residual": 1.3908739763090048e-09
+    },
+    {
+      "toe_rotation_mrad": 2.7797412544419156,
+      "step": 0.25,
+      "elements": 76816,
+      "volume": 129245.125,
+      "opening": 0.05901343677484581,
+      "vm_max": 0.8445957620758592,
+      "vm_99pct": 0.2607414815245947,
+      "vm_peak_center": [
+        -75.375,
+        20.125
+      ],
+      "equilibrium_max_residual": 5.814775176261649e-09
+    }
+  ],
+  "responses": [
+    {
+      "E_MPa": 600,
+      "table_mm": 15,
+      "contact_N_per_mm": 100,
+      "compliance_mm_per_N": 0.022390090338115953,
+      "advance_10N_deg": 26.868108405739143,
+      "F_30deg_N": 11.165653922101889,
+      "settlement_to_half_force_from_10N_mm": 0.11195045169057977
+    },
+    {
+      "E_MPa": 600,
+      "table_mm": 15,
+      "contact_N_per_mm": 500,
+      "compliance_mm_per_N": 0.014390090338115951,
+      "advance_10N_deg": 17.26810840573914,
+      "F_30deg_N": 17.37306675120788,
+      "settlement_to_half_force_from_10N_mm": 0.07195045169057976
+    },
+    {
+      "E_MPa": 600,
+      "table_mm": 15,
+      "contact_N_per_mm": 1000000.0,
+      "compliance_mm_per_N": 0.01239109033811595,
+      "advance_10N_deg": 14.86930840573914,
+      "F_30deg_N": 20.175787051683475,
+      "settlement_to_half_force_from_10N_mm": 0.061955451690579755
+    },
+    {
+      "E_MPa": 600,
+      "table_mm": 25,
+      "contact_N_per_mm": 100,
+      "compliance_mm_per_N": 0.02228025824309541,
+      "advance_10N_deg": 26.73630989171449,
+      "F_30deg_N": 11.22069579590597,
+      "settlement_to_half_force_from_10N_mm": 0.11140129121547704
+    },
+    {
+      "E_MPa": 600,
+      "table_mm": 25,
+      "contact_N_per_mm": 500,
+      "compliance_mm_per_N": 0.014280258243095407,
+      "advance_10N_deg": 17.136309891714486,
+      "F_30deg_N": 17.5066862058238,
+      "settlement_to_half_force_from_10N_mm": 0.07140129121547703
+    },
+    {
+      "E_MPa": 600,
+      "table_mm": 25,
+      "contact_N_per_mm": 1000000.0,
+      "compliance_mm_per_N": 0.012281258243095406,
+      "advance_10N_deg": 14.737509891714488,
+      "F_30deg_N": 20.356220433728883,
+      "settlement_to_half_force_from_10N_mm": 0.061406291215477034
+    },
+    {
+      "E_MPa": 600,
+      "table_mm": 45,
+      "contact_N_per_mm": 100,
+      "compliance_mm_per_N": 0.02206059405305432,
+      "advance_10N_deg": 26.472712863665187,
+      "F_30deg_N": 11.332423750637265,
+      "settlement_to_half_force_from_10N_mm": 0.11030297026527161
+    },
+    {
+      "E_MPa": 600,
+      "table_mm": 45,
+      "contact_N_per_mm": 500,
+      "compliance_mm_per_N": 0.014060594053054319,
+      "advance_10N_deg": 16.872712863665182,
+      "F_30deg_N": 17.780187597813025,
+      "settlement_to_half_force_from_10N_mm": 0.07030297026527159
+    },
+    {
+      "E_MPa": 600,
+      "table_mm": 45,
+      "contact_N_per_mm": 1000000.0,
+      "compliance_mm_per_N": 0.012061594053054318,
+      "advance_10N_deg": 14.473912863665182,
+      "F_30deg_N": 20.726945286033178,
+      "settlement_to_half_force_from_10N_mm": 0.06030797026527159
+    },
+    {
+      "E_MPa": 1200,
+      "table_mm": 15,
+      "contact_N_per_mm": 100,
+      "compliance_mm_per_N": 0.016195045169057974,
+      "advance_10N_deg": 19.43405420286957,
+      "F_30deg_N": 15.436820174953663,
+      "settlement_to_half_force_from_10N_mm": 0.08097522584528988
+    },
+    {
+      "E_MPa": 1200,
+      "table_mm": 15,
+      "contact_N_per_mm": 500,
+      "compliance_mm_per_N": 0.008195045169057976,
+      "advance_10N_deg": 9.83405420286957,
+      "F_30deg_N": 30.506238201581215,
+      "settlement_to_half_force_from_10N_mm": 0.04097522584528988
+    },
+    {
+      "E_MPa": 1200,
+      "table_mm": 15,
+      "contact_N_per_mm": 1000000.0,
+      "compliance_mm_per_N": 0.006196045169057976,
+      "advance_10N_deg": 7.435254202869571,
+      "F_30deg_N": 40.34831786709022,
+      "settlement_to_half_force_from_10N_mm": 0.03098022584528988
+    },
+    {
+      "E_MPa": 1200,
+      "table_mm": 25,
+      "contact_N_per_mm": 100,
+      "compliance_mm_per_N": 0.016140129121547706,
+      "advance_10N_deg": 19.368154945857246,
+      "F_30deg_N": 15.489343246098334,
+      "settlement_to_half_force_from_10N_mm": 0.08070064560773853
+    },
+    {
+      "E_MPa": 1200,
+      "table_mm": 25,
+      "contact_N_per_mm": 500,
+      "compliance_mm_per_N": 0.008140129121547704,
+      "advance_10N_deg": 9.768154945857244,
+      "F_30deg_N": 30.712043539730345,
+      "settlement_to_half_force_from_10N_mm": 0.04070064560773852
+    },
+    {
+      "E_MPa": 1200,
+      "table_mm": 25,
+      "contact_N_per_mm": 1000000.0,
+      "compliance_mm_per_N": 0.006141129121547704,
+      "advance_10N_deg": 7.3693549458572445,
+      "F_30deg_N": 40.70912613167696,
+      "settlement_to_half_force_from_10N_mm": 0.03070564560773852
+    },
+    {
+      "E_MPa": 1200,
+      "table_mm": 45,
+      "contact_N_per_mm": 100,
+      "compliance_mm_per_N": 0.01603029702652716,
+      "advance_10N_deg": 19.236356431832597,
+      "F_30deg_N": 15.595468978915143,
+      "settlement_to_half_force_from_10N_mm": 0.08015148513263581
+    },
+    {
+      "E_MPa": 1200,
+      "table_mm": 45,
+      "contact_N_per_mm": 500,
+      "compliance_mm_per_N": 0.00803029702652716,
+      "advance_10N_deg": 9.636356431832592,
+      "F_30deg_N": 31.13209874730086,
+      "settlement_to_half_force_from_10N_mm": 0.0401514851326358
+    },
+    {
+      "E_MPa": 1200,
+      "table_mm": 45,
+      "contact_N_per_mm": 1000000.0,
+      "compliance_mm_per_N": 0.0060312970265271595,
+      "advance_10N_deg": 7.237556431832592,
+      "F_30deg_N": 41.450454006897225,
+      "settlement_to_half_force_from_10N_mm": 0.0301564851326358
+    },
+    {
+      "E_MPa": 2000,
+      "table_mm": 15,
+      "contact_N_per_mm": 100,
+      "compliance_mm_per_N": 0.013717027101434786,
+      "advance_10N_deg": 16.460432521721742,
+      "F_30deg_N": 18.22552351550361,
+      "settlement_to_half_force_from_10N_mm": 0.06858513550717393
+    },
+    {
+      "E_MPa": 2000,
+      "table_mm": 15,
+      "contact_N_per_mm": 500,
+      "compliance_mm_per_N": 0.0057170271014347854,
+      "advance_10N_deg": 6.860432521721743,
+      "F_30deg_N": 43.72902131901006,
+      "settlement_to_half_force_from_10N_mm": 0.028585135507173925
+    },
+    {
+      "E_MPa": 2000,
+      "table_mm": 15,
+      "contact_N_per_mm": 1000000.0,
+      "compliance_mm_per_N": 0.003718027101434786,
+      "advance_10N_deg": 4.461632521721743,
+      "F_30deg_N": 67.23996172688602,
+      "settlement_to_half_force_from_10N_mm": 0.01859013550717393
+    },
+    {
+      "E_MPa": 2000,
+      "table_mm": 25,
+      "contact_N_per_mm": 100,
+      "compliance_mm_per_N": 0.013684077472928623,
+      "advance_10N_deg": 16.420892967514348,
+      "F_30deg_N": 18.269408405102794,
+      "settlement_to_half_force_from_10N_mm": 0.06842038736464312
+    },
+    {
+      "E_MPa": 2000,
+      "table_mm": 25,
+      "contact_N_per_mm": 500,
+      "compliance_mm_per_N": 0.0056840774729286225,
+      "advance_10N_deg": 6.820892967514347,
+      "F_30deg_N": 43.98251100388184,
+      "settlement_to_half_force_from_10N_mm": 0.028420387364643113
+    },
+    {
+      "E_MPa": 2000,
+      "table_mm": 25,
+      "contact_N_per_mm": 1000000.0,
+      "compliance_mm_per_N": 0.0036850774729286226,
+      "advance_10N_deg": 4.422092967514347,
+      "F_30deg_N": 67.84117887250788,
+      "settlement_to_half_force_from_10N_mm": 0.018425387364643112
+    },
+    {
+      "E_MPa": 2000,
+      "table_mm": 45,
+      "contact_N_per_mm": 100,
+      "compliance_mm_per_N": 0.013618178215916297,
+      "advance_10N_deg": 16.341813859099556,
+      "F_30deg_N": 18.357815269872997,
+      "settlement_to_half_force_from_10N_mm": 0.06809089107958148
+    },
+    {
+      "E_MPa": 2000,
+      "table_mm": 45,
+      "contact_N_per_mm": 500,
+      "compliance_mm_per_N": 0.005618178215916296,
+      "advance_10N_deg": 6.7418138590995556,
+      "F_30deg_N": 44.4984104085111,
+      "settlement_to_half_force_from_10N_mm": 0.02809089107958148
+    },
+    {
+      "E_MPa": 2000,
+      "table_mm": 45,
+      "contact_N_per_mm": 1000000.0,
+      "compliance_mm_per_N": 0.003619178215916296,
+      "advance_10N_deg": 4.343013859099555,
+      "F_30deg_N": 69.07645467707523,
+      "settlement_to_half_force_from_10N_mm": 0.01809589107958148
+    }
+  ]
+}

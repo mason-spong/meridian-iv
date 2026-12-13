@@ -1,0 +1,29 @@
+{
+  "scope": "Nominal geometry plus estimated extruded bead footprints. No physical print or fit test.",
+  "ruler_marks": 57,
+  "travel_mm": [
+    -28,
+    28
+  ],
+  "zero_x_mm": 163,
+  "deck_gap_mm": 0.8,
+  "fork_gap_mm": 0.7,
+  "slices": {
+    "Pair-03-04": {
+      "tip_width_at_0_45_mm_by_layer_mm": [
+        1.3,
+        1.497,
+        1.497
+      ],
+      "gcode_sha256": "96fda1a20914134b74af402e31bb1dea607db83262e89d5edc53560d40ed1a72"
+    },
+    "04-Feed": {
+      "tip_width_at_0_45_mm_by_layer_mm": [
+        1.3,
+        1.497,
+        1.497
+      ],
+      "gcode_sha256": "e91fa05238947465cb87e281dca79efe341d0561d3b244cfaad2ce02598345e5"
+    }
+  }
+}

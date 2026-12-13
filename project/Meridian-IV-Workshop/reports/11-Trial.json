@@ -1,0 +1,129 @@
+{
+  "source": "sliced.3mf:Metadata/plate_1.gcode",
+  "scope": "nominal layer wall overlap only",
+  "step_mm": 0.1,
+  "min_rest_mm": 0.1,
+  "max_air_mm": 1.0,
+  "settings": {
+    "brim_type": "no_brim",
+    "curr_bed_type": "Textured PEI Plate",
+    "elefant_foot_compensation": "0.1",
+    "enable_mixed_color_sublayer": "0",
+    "enable_prime_tower": "1",
+    "enable_support": "0",
+    "extruder_nozzle_volume_type": "Standard,Standard,Standard,Standard,Standard,Standard,Standard,TPU285,Standard",
+    "filament_colour": "#FFFFFF;#000000;#042F56;#5B6579;#E4BD68;#A6A9AA",
+    "filament_diameter": "1.75,1.75,1.75,1.75,1.75,1.75",
+    "filament_is_mixed": "0,0,0,0,0,0",
+    "filament_nozzle_map": "0,0,0,0,1,0",
+    "filament_type": "PLA;PLA;PLA;PLA;PLA;PLA",
+    "initial_layer_infill_line_width": "0.6",
+    "initial_layer_line_width": "0.5",
+    "initial_layer_print_height": "0.2",
+    "initial_layer_speed": "50,50",
+    "layer_height": "0.2",
+    "minimum_sparse_infill_area": "15",
+    "outer_wall_speed": "60,60",
+    "print_sequence": "by layer",
+    "print_settings_id": "0.20mm Standard @BBL H3C",
+    "printer_model": "Bambu Lab H3C",
+    "printer_settings_id": "Bambu Lab H3C 0.4 nozzle",
+    "seam_position": "aligned",
+    "sparse_infill_density": "15%",
+    "textured_plate_temp": "55,55,55,55,55,55",
+    "textured_plate_temp_initial_layer": "55,55,55,55,55,55",
+    "wall_generator": "arachne",
+    "wall_loops": "4"
+  },
+  "studio": "02.09.02.65",
+  "time": "33m 7s",
+  "declared_layers": 119,
+  "grams": 13.58,
+  "gcode_sha256": "92202dead9311f94ae5e78eda1e6eab7d4c58e45a7442bf25d54ea6ea30da9a1",
+  "box": null,
+  "tool_layers": {},
+  "layers": 119,
+  "wall_result": "PASS",
+  "longest_wall_mm": 0.09990616,
+  "wall_failures": 0,
+  "worst_walls": [
+    [
+      0.09990616,
+      23.0,
+      150.31,
+      106.82,
+      "Inner wall"
+    ]
+  ],
+  "longest_bridge": [
+    [
+      4.7979175,
+      23.0,
+      175.06,
+      116.19,
+      "Bridge"
+    ]
+  ],
+  "run_fields": [
+    "mm",
+    "z",
+    "x",
+    "y",
+    "feature"
+  ],
+  "part_tools": [
+    2,
+    4
+  ],
+  "part_tool_transitions": 40,
+  "tower_layers": 40,
+  "review": [
+    "Review bridge anchoring and span. Bridges do not decide the wall result.",
+    "Confirm Studio Preview, physical tool assignment, plate and sample results before sending.",
+    "Studio logged 7 warning lines. Inspect studio.log.",
+    "Studio logged 1 error lines. Inspect studio.log."
+  ],
+  "feature_mm": {
+    "Inner wall": 56767.02,
+    "Outer wall": 23048.91,
+    "Bottom surface": 693.15,
+    "Prime tower": 12318.82,
+    "Internal solid infill": 5795.19,
+    "Sparse infill": 19764.69,
+    "Floating vertical shell": 400.14,
+    "Bridge": 968.79,
+    "Gap infill": 8.07,
+    "Top surface": 2056.42
+  },
+  "checker_sha256": "cd967a5b3f3e43f53a0cbaf27baee8ceedd9b0ad4a1c1a501371044313c629a0",
+  "project_sha256": "8115e28e7744c2b1d90542e90de77b4d1ce5028389a938b11f6c93705b1c7909",
+  "project": "11-Trial.3mf",
+  "part_g": 11.38,
+  "other_g": 2.2,
+  "seconds": 1987,
+  "tower_g": 2.13,
+  "tower_percent": 15.7,
+  "toolchange_markers": 40,
+  "by_color_g": {
+    "N": 9.7,
+    "G": 3.88
+  },
+  "boxes": {
+    "141-Trial": {
+      "depth": 20.39999771118164,
+      "height": 23.799999237060547,
+      "width": 36.89999771118164,
+      "x": 146.5500030517578,
+      "y": 99.80000305175781,
+      "z": -1.8530274203953923e-08
+    },
+    "140-Selector": {
+      "depth": 40.0,
+      "height": 8.0,
+      "width": 55.75,
+      "x": 217.125,
+      "y": 209.0,
+      "z": 0.0
+    }
+  }
+}

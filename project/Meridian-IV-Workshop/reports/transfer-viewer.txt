@@ -1,0 +1,47 @@
+0 65 1601 3.809315917968746 0.7199999999998912 2.842170943040401e-14 2.428351918216984e-13
+1 65 1601 3.809315917968746 0.7199999999998912 5.684341886080802e-14 2.4221718197332137e-13
+2 59 1601 2.6888461691621046 0.7199999999998912 5.684341886080802e-14 2.428351918216984e-13
+PASS · endpoints, air routes, interrupted changes, empty plates, reverse and assembly
+
+Eight print layouts including the filtered 00 key and insert.
+open frames 386 peak NDC 0.03244540108867986 first moving [
+  -1.2523707171109641,
+  0.4640448855090572,
+  3.7324061604823,
+  0.0078125,
+  0
+]
+Gallery
+Sweep
+Plates
+Top
+Rim
+["00-Check",2,null,[]]
+["12-Bench",10,11679,[]]
+Plate5
+["13-Controls",3,24733,[]]
+Plate6
+["01-Bed",1,8078,[]]
+["Pair-02-05",12,54759,[]]
+["06-Fasteners",16,4555,[]]
+["07-Fine",4,null,[]]
+Plate4
+["Pair-03-04",23,52762,[]]
+Details
+Building
+Batch
+close frames 400 peak NDC 0.028213295435416865 first moving [
+  -0.5623748335182229,
+  0.44495563834493057,
+  0.8502246092399611,
+  0.9921875,
+  0
+]
+MacroWax
+MacroPLA
+PhonePlates
+Fine
+Small
+Short
+[]
+PASS · 8 print layouts, tower display, macro, entry and exit, zoom restoration, phone

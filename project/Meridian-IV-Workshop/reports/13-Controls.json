@@ -1,0 +1,184 @@
+{
+  "source": "sliced.3mf:Metadata/plate_1.gcode",
+  "scope": "nominal layer wall overlap only",
+  "step_mm": 0.1,
+  "min_rest_mm": 0.1,
+  "max_air_mm": 1.0,
+  "settings": {
+    "brim_type": "no_brim",
+    "curr_bed_type": "Textured PEI Plate",
+    "elefant_foot_compensation": "0.1",
+    "enable_mixed_color_sublayer": "0",
+    "enable_prime_tower": "1",
+    "enable_support": "0",
+    "extruder_nozzle_volume_type": "Standard,Standard,Standard,Standard,Standard,Standard,Standard,TPU285,Standard",
+    "filament_colour": "#FFFFFF;#000000;#042F56;#5B6579;#E4BD68;#A6A9AA",
+    "filament_diameter": "1.75,1.75,1.75,1.75,1.75,1.75",
+    "filament_is_mixed": "0,0,0,0,0,0",
+    "filament_nozzle_map": "0,0,3,2,1,0",
+    "filament_type": "PLA;PLA;PLA;PLA;PLA;PLA",
+    "initial_layer_infill_line_width": "0.6",
+    "initial_layer_line_width": "0.5",
+    "initial_layer_print_height": "0.2",
+    "initial_layer_speed": "50,50",
+    "layer_height": "0.2",
+    "minimum_sparse_infill_area": "15",
+    "outer_wall_speed": "60,60",
+    "print_sequence": "by layer",
+    "print_settings_id": "0.20mm Standard @BBL H3C",
+    "printer_model": "Bambu Lab H3C",
+    "printer_settings_id": "Bambu Lab H3C 0.4 nozzle",
+    "seam_position": "aligned",
+    "sparse_infill_density": "95%",
+    "textured_plate_temp": "55,55,55,55,55,55",
+    "textured_plate_temp_initial_layer": "55,55,55,55,55,55",
+    "wall_generator": "arachne",
+    "wall_loops": "6"
+  },
+  "studio": "02.09.02.65",
+  "time": "2h 47m 56s",
+  "declared_layers": 420,
+  "grams": 74.57,
+  "gcode_sha256": "0cf659ae6129c906646fd2544c43a7317fd1679554e553d925b6f00fcb909370",
+  "box": null,
+  "layer2_nearest_overlap_mm": 0.0975,
+  "tool_layers": {},
+  "layers": 420,
+  "wall_result": "PASS",
+  "longest_wall_mm": 0.48580758,
+  "wall_failures": 0,
+  "worst_walls": [
+    [
+      0.48580758,
+      0.4,
+      162.57,
+      125.28,
+      "Outer wall"
+    ],
+    [
+      0.16440657,
+      0.4,
+      163.51,
+      121.37,
+      "Outer wall"
+    ],
+    [
+      0.099985,
+      0.4,
+      173.64,
+      118.51,
+      "Outer wall"
+    ],
+    [
+      0.09405025,
+      0.4,
+      172.04,
+      117.85,
+      "Outer wall"
+    ],
+    [
+      0.09403669,
+      0.4,
+      176.5,
+      128.62,
+      "Outer wall"
+    ],
+    [
+      0.08786669,
+      0.4,
+      176.08,
+      120.71,
+      "Outer wall"
+    ],
+    [
+      0.08786669,
+      0.4,
+      165.71,
+      118.92,
+      "Outer wall"
+    ]
+  ],
+  "longest_bridge": [
+    [
+      0.79820728,
+      33.2,
+      241.64,
+      107.25,
+      "Bridge"
+    ]
+  ],
+  "run_fields": [
+    "mm",
+    "z",
+    "x",
+    "y",
+    "feature"
+  ],
+  "part_tools": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "part_tool_transitions": 348,
+  "tower_layers": 330,
+  "review": [
+    "Review bridge anchoring and span. Bridges do not decide the wall result.",
+    "Confirm Studio Preview, physical tool assignment, plate and sample results before sending.",
+    "Studio logged 8 warning lines. Inspect studio.log.",
+    "Studio logged 1 error lines. Inspect studio.log."
+  ],
+  "feature_mm": {
+    "Inner wall": 212104.24,
+    "Outer wall": 72584.04,
+    "Prime tower": 145691.76,
+    "Bottom surface": 223.24,
+    "Internal solid infill": 10033.68,
+    "Sparse infill": 195560.42,
+    "Floating vertical shell": 7001.24,
+    "Bridge": 985.47,
+    "Gap infill": 32.34,
+    "Top surface": 1032.81
+  },
+  "checker_sha256": "cd967a5b3f3e43f53a0cbaf27baee8ceedd9b0ad4a1c1a501371044313c629a0",
+  "project_sha256": "b31e3e80560d470142e66862ce64a6b7d9274e2dafd7f5ff8285dabf0bb741cd",
+  "project": "13-Controls.3mf",
+  "part_g": 51.56,
+  "other_g": 23.01,
+  "seconds": 10077,
+  "tower_g": 22.81,
+  "tower_percent": 30.6,
+  "toolchange_markers": 348,
+  "by_color_g": {
+    "K": 34.39,
+    "N": 27.45,
+    "B": 7.48,
+    "G": 5.25
+  },
+  "boxes": {
+    "125-Counterpoise": {
+      "depth": 30.199996948242188,
+      "height": 45.29999923706055,
+      "width": 30.20000457763672,
+      "x": 229.89999389648438,
+      "y": 92.9000015258789,
+      "z": -1.8530274203953923e-08
+    },
+    "120-Spindle-pin": {
+      "depth": 20.31512451171875,
+      "height": 84.0999984741211,
+      "width": 20.39999771118164,
+      "x": 159.8000030517578,
+      "y": 54.842437744140625,
+      "z": -7.907108301452581e-11
+    },
+    "121-Barrel-grip": {
+      "depth": 23.39999771118164,
+      "height": 66.0,
+      "width": 23.39999771118164,
+      "x": 158.3000030517578,
+      "y": 113.30000305175781,
+      "z": 0.0
+    }
+  }
+}

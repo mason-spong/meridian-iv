@@ -1,0 +1,129 @@
+{
+  "units": "mm, degrees, MPa and newtons",
+  "scope": "Discrete rigid poses of exported assembly STLs. No strength, real-world clearance, creep, fit or wear claims. The original screw is sampled separately against the original machine in its own checks.",
+  "source_hash": "602bb29e741ec10c542b9134687bb6c80ea259389d6f318a3d59b6f4be777fc5",
+  "poses": {
+    "mounted": 3,
+    "sleeve slip-on": 162,
+    "sleeve free rotation with axial drift": 180,
+    "left installation with sleeve": 101,
+    "left installation moving sleeve": 101,
+    "counterpoise installation": 101,
+    "spindle 1 degree": 1080,
+    "traverse at three cross reaches": 1017,
+    "parked key": 1,
+    "parked key versus carriage": 5424,
+    "key insertion at six phases": 276,
+    "feed rim upper arc": 242,
+    "horizontal pinch against fixed hardware": 1440,
+    "horizontal pinch against rotating parts": 1440
+  },
+  "exports": {
+    "solids/120-Spindle-pin-G.stl": "a41f9b963074841deb0e237eea41a1c2e7bb679170f6345fab6fbe6aeaf46fe8",
+    "solids/120-Spindle-pin-K.stl": "05158d8a797226bd66cc722bc00edbd8f99fe6c82a0f6d3ad8ac7dc67d61e55a",
+    "solids/121-Barrel-grip-G.stl": "5ae378eb531e806a1faf6ded5c614f9e87c7971f4458e3dcfd1d7f08c307a8b0",
+    "solids/121-Barrel-grip-B.stl": "dc8f8fcd0c1481013e1af24fd8d1c4eee659aa00fb22eaf420e322180a5bfdbe",
+    "solids/121-Barrel-grip-N.stl": "31c32fdc9c8958a677626904de76eb7e801798b0bae7a3400e336e4163bbeca4",
+    "layout/120-Spindle-pin-G.stl": "cea9017ce1b1f72a34f2f6c54360a3034a2d4816182ffdd1d363e2ee375f2ce9",
+    "layout/120-Spindle-pin-K.stl": "8209ec68ce71bf606f47c60dcbc4f16b975ad64f8b629c1a0de1d0e185114cd2",
+    "layout/121-Barrel-grip-G.stl": "3c27f4f5185b7d43c3913394c667f97284bf2489b7f6f2da4003f1b49a8f88b5",
+    "layout/121-Barrel-grip-B.stl": "c8cb487abd56481fe243f4e725509ddb54aa81a730b3ace39d56fbaa02e4d2e0",
+    "layout/121-Barrel-grip-N.stl": "6216c5731e5cb1416418a80b8a7d08556373bd45ac73a8f3928b62d21297c218",
+    "wheel/solids/13-Handwheel-N.stl": "157c7e767f73903a09a2c894a6ab8b013040ab6cbb33339cca0d1888ebbf360e",
+    "wheel/solids/13-Handwheel-K.stl": "fc3e9feee57c6014726cad1109e1d6424c4da05a1fa35d0391bf98e2210448d0",
+    "wheel/solids/13-Handwheel-G.stl": "51f6df7ba8317684fc46e8c82bb8efe0e72e043bcd2531fea836252981d0bace",
+    "wheel/solids/13-Handwheel-B.stl": "df700f3c6bcb73488ecff2b790478a873be299c32a6050e9ac29b8315bcd73ad",
+    "wheel/solids/13-Handwheel-W.stl": "28ce21ba99eb183d77cff1c666edd476e98325cb9bba1a27bbe573697470f781",
+    "wheel/solids/125-Counterpoise-N.stl": "08fb8d3e3b3f882f5cae61802de48735cbdc289776467ece037ef1ec71f22204",
+    "wheel/solids/125-Counterpoise-K.stl": "e3dba094dd88b7d030638109f0670b5aad61235b9cbd751e08f0f7acc3d2ccc3",
+    "wheel/solids/125-Counterpoise-G.stl": "5488f1ee3c0c015b16eae2b5116fc29cac48c81839d36d83ab7cf56c3c4a68cc",
+    "wheel/layout/13-Handwheel-N.stl": "64ed3c27345441090000c60dcd60aed4f7eee3ee778210d220101ee583021554",
+    "wheel/layout/13-Handwheel-K.stl": "bcbc1cdf99a40dd14f82844974893e55bedad7e2222550278ed4ccd2bae948f2",
+    "wheel/layout/13-Handwheel-G.stl": "871dac489c9f8458be612e8fac1010047d6234e1f57e2358e4962c752a4078ab",
+    "wheel/layout/13-Handwheel-B.stl": "a3659b67c9faf3ddc60e7e945c140c9344dda254957c51d79b4e1861e1f22c58",
+    "wheel/layout/13-Handwheel-W.stl": "94cb50d007b2d56fd847305e98882527c13585e660f8b3632d6cefb9eef8da54",
+    "wheel/layout/125-Counterpoise-N.stl": "c7211daf101d4c4526b9dc304ac752605d627cfa87cc2097ef6e327da9c8e9b3",
+    "wheel/layout/125-Counterpoise-K.stl": "382b7a7c67f772e444df3b5018d66adb0f89344f21fd08a85057f3ff05430c24",
+    "wheel/layout/125-Counterpoise-G.stl": "435a3c79abfdeeeb692ee155c7fb23628a296d037c4f183f159d823e450df298",
+    "jaws/installed/100-Anchor-N.stl": "a1467c80aec3d2389254518178c38f9c6015a466e646a82dcb3108a111be4996",
+    "jaws/installed/100-Anchor-G.stl": "888045a66ab318c82a159b93eabe8658a1eb57e753524f3687bf2c8efb98ffd5",
+    "jaws/installed/110-Anchor-N.stl": "f06a055731d265cc3abafd1cb7ab7e5f9d5d8f122add112f11e222f09b8c4472",
+    "jaws/installed/110-Anchor-G.stl": "e9164806280b5b571959ab581d51fc6a566016dd03806bb4a1bb2daf50ee6ebf",
+    "jaws/installed/101-Shoe-nut-G.stl": "58a6ca93102451cf9d7cde4b29ccccced45027917ae5e0fd0c805e039eac9324",
+    "jaws/installed/111-Shoe-nut-G.stl": "eef3704c83f45a973d18659d2de2444a5ee50dd25f1c950baaff9d52f876c852",
+    "jaws/installed/102-Clamp-wheel-N.stl": "af5905e3212255baa4927303b6b0a3d30ed7f4be920afd41724c5cc3cba153b0",
+    "jaws/installed/102-Clamp-wheel-G.stl": "fef4273a5b780730937eeaf0118a425f8e482d82ffab7ae65ef0500a6a1f7fac",
+    "jaws/installed/102-Clamp-wheel-S.stl": "0b5ad9a54a33c261b577a0b0373fb04d09b867b8fa3ffda3eff68f5e70baffc1",
+    "jaws/installed/112-Clamp-wheel-N.stl": "539ec8acd5fa220830f3d9c4eef40177f5d51c9491fd63a8eae8b8c499526fde",
+    "jaws/installed/112-Clamp-wheel-G.stl": "82ad034f6e6b18d6cd5823ac776c0922ad3a050112c431fcfbe6dfb3f3e178be",
+    "jaws/installed/112-Clamp-wheel-S.stl": "afaf36961c25a2779e6d7b3f978c81f788fdccbd3cf3aff83694da3cb625668f",
+    "jaws/installed/103-Pressure-cup-K.stl": "04f017d84d640f0c4b08ae2b306fffee7ec49f5aa6ff0a3a877179d47702500e",
+    "jaws/installed/113-Pressure-cup-K.stl": "1d660dab71fe9cefe6d92343ce886c8ea4322990506c644d8389ea4d542dec82",
+    "jaws/installed/01-Bed-K.stl": "b47886068ecf471d297a57d4353033ad46ac643456ad46a16fcfd5a07bbbbedb",
+    "jaws/installed/01-Bed-B.stl": "b94d31ba888027f92ba8e2f9effb3cff9cb3069af9bf82f7720e86dd3726b46f",
+    "jaws/installed/01-Bed-G.stl": "83701be75bb5c12466f9b06436e8fe291f64eb4695a9aae0f2403919580eaa04",
+    "jaws/installed/01-Bed-N.stl": "42958110fb0f7996cb8cb1006b1b7c373a08bfcd8b15e0b16f787e02cf7e582a",
+    "jaws/installed/01-Bed-W.stl": "be37148fb7b721b9e0296481dc53d8b27d59b01d577fb1c7673206a27675250a"
+  },
+  "clamps_included": true,
+  "key_support_mm2": 96.44643497274696,
+  "pin_gap_above_deck_mm": 1.0,
+  "upper_rim_min_pad_table_mm": 41.05,
+  "grip_121_pad_diameter_18_desk_gap": 50.0,
+  "grip_121_pad_diameter_22_desk_gap": 48.0,
+  "hub_interference_sample_count_of_360_old_and_new": {
+    "-29 at diameter 18": 49,
+    "-62 at diameter 18": 0,
+    "-29 at diameter 22": 71,
+    "-62 at diameter 22": 0
+  },
+  "static_screen": [
+    {
+      "station": "left",
+      "hand_N": 0.42,
+      "arm_mm": 53.0,
+      "moment_Nmm": 22.259999999999998,
+      "minor_mm": 8.645000000000001,
+      "nominal_bending_MPa": 0.35093789987292234,
+      "journal_only_bend_mm": 0.008274444612674493,
+      "projected_pressure_MPa": 0.001583710407239819
+    },
+    {
+      "station": "left",
+      "hand_N": 1.0,
+      "arm_mm": 53.0,
+      "moment_Nmm": 53.0,
+      "minor_mm": 8.645000000000001,
+      "nominal_bending_MPa": 0.8355664282688628,
+      "journal_only_bend_mm": 0.01970105860160594,
+      "projected_pressure_MPa": 0.003770739064856712
+    },
+    {
+      "station": "left",
+      "hand_N": 3.0,
+      "arm_mm": 53.0,
+      "moment_Nmm": 159.0,
+      "minor_mm": 8.645000000000001,
+      "nominal_bending_MPa": 2.5066992848065883,
+      "journal_only_bend_mm": 0.05910317580481782,
+      "projected_pressure_MPa": 0.011312217194570135
+    }
+  ],
+  "counterpoise_hub_gap_mm": 10.04793061219022,
+  "counterpoise_seat_mm2": 74.52592369664872,
+  "left_pin_seat_mm2": 56.94224069163888,
+  "uniform_PLA_gravity_screen": {
+    "old": {
+      "gravity_torque_Nmm": 6.661757996441388,
+      "hand_force_N": 0.16248190235222898
+    },
+    "outboard_on_old_wheel": {
+      "gravity_torque_Nmm": 9.99486669202253,
+      "hand_force_N": 0.2437772363907934
+    },
+    "outboard_balanced": {
+      "gravity_torque_Nmm": 0.028841501307419803,
+      "hand_force_N": 0.000703451251400483
+    }
+  }
+}

@@ -1,0 +1,266 @@
+{
+  "source": "sliced.3mf:Metadata/plate_1.gcode",
+  "scope": "nominal layer wall overlap only",
+  "step_mm": 0.1,
+  "min_rest_mm": 0.1,
+  "max_air_mm": 1.0,
+  "settings": {
+    "brim_type": "no_brim",
+    "curr_bed_type": "Textured PEI Plate",
+    "elefant_foot_compensation": "0.1",
+    "enable_mixed_color_sublayer": "0",
+    "enable_prime_tower": "1",
+    "enable_support": "0",
+    "extruder_nozzle_volume_type": "Standard,Standard,Standard,Standard,Standard,Standard,Standard,TPU285,Standard",
+    "filament_colour": "#FFFFFF;#000000;#042F56;#5B6579;#E4BD68;#A6A9AA",
+    "filament_diameter": "1.75,1.75,1.75,1.75,1.75,1.75",
+    "filament_is_mixed": "0,0,0,0,0,0",
+    "filament_nozzle_map": "5,4,3,2,1,0",
+    "filament_type": "PLA;PLA;PLA;PLA;PLA;PLA",
+    "initial_layer_infill_line_width": "0.6",
+    "initial_layer_line_width": "0.5",
+    "initial_layer_print_height": "0.2",
+    "initial_layer_speed": "50,50",
+    "layer_height": "0.2",
+    "minimum_sparse_infill_area": "15",
+    "outer_wall_speed": "60,60",
+    "print_sequence": "by layer",
+    "print_settings_id": "0.20mm Standard @BBL H3C",
+    "printer_model": "Bambu Lab H3C",
+    "printer_settings_id": "Bambu Lab H3C 0.4 nozzle",
+    "seam_position": "aligned",
+    "sparse_infill_density": "15%",
+    "textured_plate_temp": "55,55,55,55,55,55",
+    "textured_plate_temp_initial_layer": "55,55,55,55,55,55",
+    "wall_generator": "arachne",
+    "wall_loops": "4"
+  },
+  "studio": "02.09.02.65",
+  "time": "2h 37m 16s",
+  "declared_layers": 229,
+  "grams": 72.21,
+  "gcode_sha256": "c6b6e3345ee1f881a927e8dd0824a3125a39dff85826769a1d6f656698bb5520",
+  "box": null,
+  "layer2_nearest_overlap_mm": 0.0997,
+  "tool_layers": {},
+  "layers": 229,
+  "wall_result": "PASS",
+  "longest_wall_mm": 0.28555628,
+  "wall_failures": 0,
+  "worst_walls": [
+    [
+      0.28555628,
+      3.2,
+      246.59,
+      151.32,
+      "Inner wall"
+    ],
+    [
+      0.192,
+      2.4,
+      245.88,
+      143.99,
+      "Inner wall"
+    ],
+    [
+      0.192,
+      2.4,
+      245.88,
+      142.84,
+      "Inner wall"
+    ],
+    [
+      0.192,
+      2.4,
+      245.88,
+      132.48,
+      "Inner wall"
+    ],
+    [
+      0.192,
+      2.4,
+      245.88,
+      131.33,
+      "Inner wall"
+    ],
+    [
+      0.18152479,
+      2.4,
+      246.53,
+      128.42,
+      "Inner wall"
+    ],
+    [
+      0.17924674,
+      2.4,
+      245.91,
+      137.07,
+      "Inner wall"
+    ],
+    [
+      0.17691806,
+      13.2,
+      115.24,
+      144.1,
+      "Inner wall"
+    ],
+    [
+      0.17510883,
+      2.4,
+      246.5,
+      150.29,
+      "Inner wall"
+    ],
+    [
+      0.17164242,
+      2.4,
+      245.9,
+      124.42,
+      "Inner wall"
+    ]
+  ],
+  "longest_bridge": [
+    [
+      5.03835158,
+      5.2,
+      111.76,
+      136.23,
+      "Bridge"
+    ]
+  ],
+  "run_fields": [
+    "mm",
+    "z",
+    "x",
+    "y",
+    "feature"
+  ],
+  "part_tools": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "part_tool_transitions": 361,
+  "tower_layers": 101,
+  "review": [
+    "Review bridge anchoring and span. Bridges do not decide the wall result.",
+    "Confirm Studio Preview, physical tool assignment, plate and sample results before sending.",
+    "Studio logged 15 warning lines. Inspect studio.log.",
+    "Studio logged 1 error lines. Inspect studio.log."
+  ],
+  "feature_mm": {
+    "Inner wall": 274876.83,
+    "Outer wall": 103282.91,
+    "Bottom surface": 4026.07,
+    "Prime tower": 100461.28,
+    "Internal solid infill": 44749.1,
+    "Sparse infill": 85093.89,
+    "Floating vertical shell": 7906.09,
+    "Bridge": 6563.35,
+    "Top surface": 9609.95,
+    "Gap infill": 66.46,
+    "Overhang wall": 0.38
+  },
+  "checker_sha256": "cd967a5b3f3e43f53a0cbaf27baee8ceedd9b0ad4a1c1a501371044313c629a0",
+  "project_sha256": "42e4ea64045870aeb7a4bdd9d3f19a74a1be3ed4355b21a2a3bea2bd499c20c5",
+  "project": "00-Check.3mf",
+  "part_g": 54.03,
+  "other_g": 18.17,
+  "seconds": 9437,
+  "tower_g": 18.05,
+  "tower_percent": 25.0,
+  "toolchange_markers": 361,
+  "by_color_g": {
+    "W": 9.2,
+    "K": 6.76,
+    "N": 9.46,
+    "B": 31.12,
+    "G": 12.57,
+    "S": 3.1
+  },
+  "boxes": {
+    "55-Dial-key": {
+      "depth": 29.600000381469727,
+      "height": 18.0,
+      "width": 24.39999771118164,
+      "x": 107.80000305175781,
+      "y": 89.19999694824219,
+      "z": 0.0
+    },
+    "92-Nut-sample": {
+      "depth": 20.0,
+      "height": 10.0,
+      "width": 20.0,
+      "x": 111.0,
+      "y": 174.0,
+      "z": 0.0
+    },
+    "93-Thread-sample": {
+      "depth": 12.39999771118164,
+      "height": 10.0,
+      "width": 12.399996757507324,
+      "x": 150.8000030517578,
+      "y": 177.8000030517578,
+      "z": 0.0
+    },
+    "94-Wax-plane": {
+      "depth": 42.0,
+      "height": 45.84000015258789,
+      "width": 40.0,
+      "x": 181.0,
+      "y": 154.0,
+      "z": 2.370605400869863e-08
+    },
+    "90-Blunt-insert": {
+      "depth": 32.0,
+      "height": 20.0,
+      "width": 17.0,
+      "x": 103.5,
+      "y": 124.0,
+      "z": 0.0
+    },
+    "95-Trial-key": {
+      "depth": 6.0,
+      "height": 8.399999618530273,
+      "width": 50.0,
+      "x": 133.0,
+      "y": 138.0,
+      "z": 7.34862837248329e-10
+    },
+    "97-Cross-sample": {
+      "depth": 14.45999526977539,
+      "height": 12.0,
+      "width": 14.45999526977539,
+      "x": 113.77000427246094,
+      "y": 206.77000427246094,
+      "z": 0.0
+    },
+    "98-Cross-nut": {
+      "depth": 22.0,
+      "height": 12.0,
+      "width": 22.0,
+      "x": 145.0,
+      "y": 203.0,
+      "z": 0.0
+    },
+    "00-Witness-block": {
+      "depth": 10.0,
+      "height": 5.0,
+      "width": 20.0,
+      "x": 188.0,
+      "y": 212.0,
+      "z": 0.0
+    },
+    "96-Legend": {
+      "depth": 75.0,
+      "height": 11.0,
+      "width": 11.0,
+      "x": 237.5,
+      "y": 114.5,
+      "z": -7.34862837248329e-10
+    }
+  }
+}

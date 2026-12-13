@@ -1,0 +1,32 @@
+[
+  {
+    "part": "60-Cross-slide",
+    "color": "N",
+    "file": "layout/60-Cross-slide-N.stl",
+    "plate": "05-Slide"
+  },
+  {
+    "part": "60-Cross-slide",
+    "color": "K",
+    "file": "layout/60-Cross-slide-K.stl",
+    "plate": "05-Slide"
+  },
+  {
+    "part": "60-Cross-slide",
+    "color": "G",
+    "file": "layout/60-Cross-slide-G.stl",
+    "plate": "05-Slide"
+  },
+  {
+    "part": "60-Cross-slide",
+    "color": "B",
+    "file": "layout/60-Cross-slide-B.stl",
+    "plate": "05-Slide"
+  },
+  {
+    "part": "140-Selector",
+    "color": "G",
+    "file": "layout/140-Selector-G.stl",
+    "plate": "05-Slide"
+  }
+]

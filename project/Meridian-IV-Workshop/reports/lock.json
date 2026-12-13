@@ -1,0 +1,10 @@
+{
+  "scope": "Discrete rigid poses plus imposed selector bend. No friction or force qualification.",
+  "unique_poses": 145,
+  "pitch_mm": 2.5,
+  "released_gap_mm": 1.5625,
+  "selector_mm": 4,
+  "opposed_flanks_mm": 0.49,
+  "rotation_deg": 295.56,
+  "max_overlap_mm3": 1.6236858718640993e-13
+}

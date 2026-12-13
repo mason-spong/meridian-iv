@@ -1,0 +1,97 @@
+[
+  {
+    "part": "100-Anchor",
+    "file": "installed/100-Anchor-N.stl",
+    "color": "N"
+  },
+  {
+    "part": "100-Anchor",
+    "file": "installed/100-Anchor-G.stl",
+    "color": "G"
+  },
+  {
+    "part": "110-Anchor",
+    "file": "installed/110-Anchor-N.stl",
+    "color": "N"
+  },
+  {
+    "part": "110-Anchor",
+    "file": "installed/110-Anchor-G.stl",
+    "color": "G"
+  },
+  {
+    "part": "101-Shoe-nut",
+    "file": "installed/101-Shoe-nut-G.stl",
+    "color": "G"
+  },
+  {
+    "part": "111-Shoe-nut",
+    "file": "installed/111-Shoe-nut-G.stl",
+    "color": "G"
+  },
+  {
+    "part": "102-Clamp-wheel",
+    "file": "installed/102-Clamp-wheel-N.stl",
+    "color": "N"
+  },
+  {
+    "part": "102-Clamp-wheel",
+    "file": "installed/102-Clamp-wheel-G.stl",
+    "color": "G"
+  },
+  {
+    "part": "102-Clamp-wheel",
+    "file": "installed/102-Clamp-wheel-S.stl",
+    "color": "S"
+  },
+  {
+    "part": "112-Clamp-wheel",
+    "file": "installed/112-Clamp-wheel-N.stl",
+    "color": "N"
+  },
+  {
+    "part": "112-Clamp-wheel",
+    "file": "installed/112-Clamp-wheel-G.stl",
+    "color": "G"
+  },
+  {
+    "part": "112-Clamp-wheel",
+    "file": "installed/112-Clamp-wheel-S.stl",
+    "color": "S"
+  },
+  {
+    "part": "103-Pressure-cup",
+    "file": "installed/103-Pressure-cup-K.stl",
+    "color": "K"
+  },
+  {
+    "part": "113-Pressure-cup",
+    "file": "installed/113-Pressure-cup-K.stl",
+    "color": "K"
+  },
+  {
+    "part": "01-Bed",
+    "file": "installed/01-Bed-K.stl",
+    "color": "K"
+  },
+  {
+    "part": "01-Bed",
+    "file": "installed/01-Bed-B.stl",
+    "color": "B"
+  },
+  {
+    "part": "01-Bed",
+    "file": "installed/01-Bed-G.stl",
+    "color": "G"
+  },
+  {
+    "part": "01-Bed",
+    "file": "installed/01-Bed-N.stl",
+    "color": "N"
+  },
+  {
+    "part": "01-Bed",
+    "file": "installed/01-Bed-W.stl",
+    "color": "W"
+  }
+]

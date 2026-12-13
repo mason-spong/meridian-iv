@@ -1,0 +1,98 @@
+[
+  {
+    "part": "80-Crown",
+    "color": "S",
+    "file": "solids/80-Crown-S.stl",
+    "hex": "#A6A9AA",
+    "group": "fixed",
+    "explode": [
+      0,
+      0,
+      142
+    ]
+  },
+  {
+    "part": "81-Crown",
+    "color": "S",
+    "file": "solids/81-Crown-S.stl",
+    "hex": "#A6A9AA",
+    "group": "fixed",
+    "explode": [
+      0,
+      0,
+      142
+    ]
+  },
+  {
+    "part": "82-Crown",
+    "color": "S",
+    "file": "solids/82-Crown-S.stl",
+    "hex": "#A6A9AA",
+    "group": "fixed",
+    "explode": [
+      0,
+      0,
+      142
+    ]
+  },
+  {
+    "part": "83-Crown",
+    "color": "S",
+    "file": "solids/83-Crown-S.stl",
+    "hex": "#A6A9AA",
+    "group": "fixed",
+    "explode": [
+      0,
+      0,
+      142
+    ]
+  },
+  {
+    "part": "84-Crown",
+    "color": "S",
+    "file": "solids/84-Crown-S.stl",
+    "hex": "#A6A9AA",
+    "group": "fixed",
+    "explode": [
+      0,
+      0,
+      142
+    ]
+  },
+  {
+    "part": "85-Crown",
+    "color": "S",
+    "file": "solids/85-Crown-S.stl",
+    "hex": "#A6A9AA",
+    "group": "fixed",
+    "explode": [
+      0,
+      0,
+      142
+    ]
+  },
+  {
+    "part": "86-Crown",
+    "color": "S",
+    "file": "solids/86-Crown-S.stl",
+    "hex": "#A6A9AA",
+    "group": "fixed",
+    "explode": [
+      0,
+      0,
+      142
+    ]
+  },
+  {
+    "part": "87-Crown",
+    "color": "S",
+    "file": "solids/87-Crown-S.stl",
+    "hex": "#A6A9AA",
+    "group": "fixed",
+    "explode": [
+      0,
+      0,
+      142
+    ]
+  }
+]

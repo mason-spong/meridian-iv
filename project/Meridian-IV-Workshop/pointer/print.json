@@ -1,0 +1,212 @@
+[
+  {
+    "part": "52-Way-gib",
+    "color": "G",
+    "file": "../../Meridian-IV/layout/52-Way-gib-G.stl",
+    "plate": "04-Feed"
+  },
+  {
+    "part": "53-Index-nut",
+    "color": "K",
+    "file": "../../Meridian-IV/layout/53-Index-nut-K.stl",
+    "plate": "04-Feed"
+  },
+  {
+    "part": "53-Index-nut",
+    "color": "G",
+    "file": "../../Meridian-IV/layout/53-Index-nut-G.stl",
+    "plate": "04-Feed"
+  },
+  {
+    "part": "53-Index-nut",
+    "color": "W",
+    "file": "../../Meridian-IV/layout/53-Index-nut-W.stl",
+    "plate": "04-Feed"
+  },
+  {
+    "part": "45-Guide-key",
+    "color": "G",
+    "file": "../../Meridian-IV/layout/45-Guide-key-G.stl",
+    "plate": "04-Feed"
+  },
+  {
+    "part": "46-Guide-key",
+    "color": "G",
+    "file": "../../Meridian-IV/layout/46-Guide-key-G.stl",
+    "plate": "04-Feed"
+  },
+  {
+    "part": "44-Cross-way",
+    "color": "K",
+    "file": "../../Meridian-IV/layout/44-Cross-way-K.stl",
+    "plate": "04-Feed"
+  },
+  {
+    "part": "44-Cross-way",
+    "color": "B",
+    "file": "../../Meridian-IV/layout/44-Cross-way-B.stl",
+    "plate": "04-Feed"
+  },
+  {
+    "part": "44-Cross-way",
+    "color": "S",
+    "file": "../../Meridian-IV/layout/44-Cross-way-S.stl",
+    "plate": "04-Feed"
+  },
+  {
+    "part": "40-Saddle",
+    "color": "N",
+    "file": "layout/40-Saddle-N.stl",
+    "plate": "04-Feed"
+  },
+  {
+    "part": "40-Saddle",
+    "color": "B",
+    "file": "layout/40-Saddle-B.stl",
+    "plate": "04-Feed"
+  },
+  {
+    "part": "40-Saddle",
+    "color": "G",
+    "file": "layout/40-Saddle-G.stl",
+    "plate": "04-Feed"
+  },
+  {
+    "part": "40-Saddle",
+    "color": "K",
+    "file": "layout/40-Saddle-K.stl",
+    "plate": "04-Feed"
+  },
+  {
+    "part": "40-Saddle",
+    "color": "W",
+    "file": "layout/40-Saddle-W.stl",
+    "plate": "04-Feed"
+  },
+  {
+    "part": "47-Bearing-bolt",
+    "color": "G",
+    "file": "../../Meridian-IV/layout/47-Bearing-bolt-G.stl",
+    "plate": "04-Feed"
+  },
+  {
+    "part": "48-Bearing-bolt",
+    "color": "G",
+    "file": "../../Meridian-IV/layout/48-Bearing-bolt-G.stl",
+    "plate": "04-Feed"
+  },
+  {
+    "part": "49-Bearing-bolt",
+    "color": "G",
+    "file": "../../Meridian-IV/layout/49-Bearing-bolt-G.stl",
+    "plate": "04-Feed"
+  },
+  {
+    "part": "50-Bearing-bolt",
+    "color": "G",
+    "file": "../../Meridian-IV/layout/50-Bearing-bolt-G.stl",
+    "plate": "04-Feed"
+  },
+  {
+    "part": "54-Thrust-fork",
+    "color": "W",
+    "file": "../../Meridian-IV/layout/54-Thrust-fork-W.stl",
+    "plate": "04-Feed"
+  },
+  {
+    "part": "54-Thrust-fork",
+    "color": "K",
+    "file": "../../Meridian-IV/layout/54-Thrust-fork-K.stl",
+    "plate": "04-Feed"
+  },
+  {
+    "part": "54-Thrust-fork",
+    "color": "G",
+    "file": "../../Meridian-IV/layout/54-Thrust-fork-G.stl",
+    "plate": "04-Feed"
+  },
+  {
+    "part": "42-Left-brass",
+    "color": "B",
+    "file": "../../Meridian-IV/layout/42-Left-brass-B.stl",
+    "plate": "04-Feed"
+  },
+  {
+    "part": "42-Left-brass",
+    "color": "N",
+    "file": "../../Meridian-IV/layout/42-Left-brass-N.stl",
+    "plate": "04-Feed"
+  },
+  {
+    "part": "42-Left-brass",
+    "color": "G",
+    "file": "../../Meridian-IV/layout/42-Left-brass-G.stl",
+    "plate": "04-Feed"
+  },
+  {
+    "part": "42-Left-brass",
+    "color": "K",
+    "file": "../../Meridian-IV/layout/42-Left-brass-K.stl",
+    "plate": "04-Feed"
+  },
+  {
+    "part": "43-Right-brass",
+    "color": "B",
+    "file": "../../Meridian-IV/layout/43-Right-brass-B.stl",
+    "plate": "04-Feed"
+  },
+  {
+    "part": "43-Right-brass",
+    "color": "N",
+    "file": "../../Meridian-IV/layout/43-Right-brass-N.stl",
+    "plate": "04-Feed"
+  },
+  {
+    "part": "43-Right-brass",
+    "color": "G",
+    "file": "../../Meridian-IV/layout/43-Right-brass-G.stl",
+    "plate": "04-Feed"
+  },
+  {
+    "part": "51-Thrust-cap",
+    "color": "N",
+    "file": "../../Meridian-IV/layout/51-Thrust-cap-N.stl",
+    "plate": "04-Feed"
+  },
+  {
+    "part": "51-Thrust-cap",
+    "color": "G",
+    "file": "../../Meridian-IV/layout/51-Thrust-cap-G.stl",
+    "plate": "04-Feed"
+  },
+  {
+    "part": "51-Thrust-cap",
+    "color": "K",
+    "file": "../../Meridian-IV/layout/51-Thrust-cap-K.stl",
+    "plate": "04-Feed"
+  },
+  {
+    "part": "41-Longitudinal-feed",
+    "color": "S",
+    "file": "../../Meridian-IV/layout/41-Longitudinal-feed-S.stl",
+    "plate": "04-Feed"
+  },
+  {
+    "part": "41-Longitudinal-feed",
+    "color": "G",
+    "file": "../../Meridian-IV/layout/41-Longitudinal-feed-G.stl",
+    "plate": "04-Feed"
+  },
+  {
+    "part": "41-Longitudinal-feed",
+    "color": "K",
+    "file": "../../Meridian-IV/layout/41-Longitudinal-feed-K.stl",
+    "plate": "04-Feed"
+  },
+  {
+    "part": "41-Longitudinal-feed",
+    "color": "N",
+    "file": "../../Meridian-IV/layout/41-Longitudinal-feed-N.stl",
+    "plate": "04-Feed"
+  }
+]

@@ -1,0 +1,22 @@
+<svg id="wires" aria-hidden="true"></svg><div id="nodes"></div>
+<div id="say"><i></i><div id="saytext" role="status"></div><button id="fixIssue" hidden>Withdraw</button></div>
+<section id="explorer" aria-label="Parts inspector" inert>
+ <div class="exHead"><div id="exTabs"><button id="tabParts" aria-pressed="true">Parts</button><button id="tabPrint" aria-pressed="false">Print plates</button></div><button id="closeParts" aria-label="Close parts inspector"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
+ <div id="trayPanel">
+  <div id="trayBar"><button id="prevTray" aria-label="Previous print plate">‹</button><select id="traySelect" aria-label="Print plate"></select><button id="nextTray" aria-label="Next print plate">›</button></div>
+  <div id="printTimeline">
+    <div class="layerRead"><button id="playLayers" aria-label="Play build"></button><label for="layerBar" id="layerRead"></label><output id="layerHeight"></output></div>
+    <div class="layerTrack"><button id="layerBack" aria-label="Previous layer">−</button><input id="layerBar" type="range" step="1" min="0" aria-label="Print layer"><button id="layerNext" aria-label="Next layer">+</button></div>
+    <div class="layerEnds"><button id="layerFirst">Empty</button><button id="playRate" aria-label="Playback speed">1×</button><button id="layerLast">Finished</button></div>
+  </div>
+  <div id="trayInfo"></div><section id="trayRecipe" hidden></section><div id="trayList"></div>
+  <div id="navHint">Shift reverses drag · Scroll to zoom</div><div id="trayFoot"><button id="trayFit">All</button><button id="trayDrag" title="Switch drag action · Hold Shift to reverse">Pan</button><button id="trayTop">Top</button><button id="trayTower" title="Show or hide the prime tower">Tower</button></div>
+ </div>
+ <div class="spreadBar"><button id="assembled">Assembled</button><button id="motionButton" aria-label="Pause"><span id="motionIcon"></span> <output id="spreadValue"></output></button><button id="apart">Exploded</button></div>
+ <input id="partSpread" type="range" min="0" max="100" step="1" aria-label="Exploded view separation">
+ <div class="filters"><select id="assemblyGroup" aria-label="Assembly to inspect"><option value="all">Whole lathe</option></select><input type="search" id="findItem" aria-label="Find part" placeholder="Find part" aria-label="Search by number or name"></div>
+ <div id="itemList"></div>
+ <div id="itemDetail" hidden><button id="detailBack">‹ Parts</button><strong id="itemTitle"></strong><p id="itemText"></p><section id="partRecipe"></section><div><button id="framePiece">Focus</button><button id="soloPiece">Isolate</button></div></div>
+</section>
+<div id="partLabel" hidden></div>
+<div id="plateTags"></div>

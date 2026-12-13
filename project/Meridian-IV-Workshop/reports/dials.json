@@ -1,0 +1,44 @@
+{
+  "13 W": {
+    "expected": 44,
+    "design": 44,
+    "observed": 44,
+    "min_iou": 0.9765,
+    "gcode_sha256": "4a78770778b91984827b5f28e1668911a046ff5e15852bc0f6ae7e1baaf43ca4"
+  },
+  "13 G": {
+    "expected": 10,
+    "design": 10,
+    "observed": 10,
+    "min_iou": 0.9863,
+    "gcode_sha256": "4a78770778b91984827b5f28e1668911a046ff5e15852bc0f6ae7e1baaf43ca4"
+  },
+  "41 G": {
+    "expected": 60,
+    "design": 60,
+    "observed": 60,
+    "min_iou": 0.9639,
+    "gcode_sha256": "e91fa05238947465cb87e281dca79efe341d0561d3b244cfaad2ce02598345e5"
+  },
+  "62 W": {
+    "expected": 24,
+    "design": 24,
+    "observed": 24,
+    "min_iou": 0.9877,
+    "gcode_sha256": "d897a1b6fba5c3bf22d6b272d86bfe524f7565c35b96c067db6871018b676f3b"
+  },
+  "62 G": {
+    "expected": 1,
+    "design": 1,
+    "observed": 1,
+    "min_iou": 0.9959,
+    "gcode_sha256": "d897a1b6fba5c3bf22d6b272d86bfe524f7565c35b96c067db6871018b676f3b"
+  },
+  "125 G": {
+    "expected": 2,
+    "design": 2,
+    "observed": 2,
+    "min_iou": 0.9573,
+    "gcode_sha256": "0cf659ae6129c906646fd2544c43a7317fd1679554e553d925b6f00fcb909370"
+  }
+}

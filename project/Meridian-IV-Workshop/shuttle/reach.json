@@ -1,0 +1,1275 @@
+{
+  "scope": "Spherical fingertips only. At rest. Radii 9 and 11 mm. Eight samples per selector stroke plus the starting position. Finger on right side of loose 64, 1.8 mm from rear edge at axial lock datum, \u00b145\u00b0 from horizontal. Contact surface itself omitted. Access to the final position alone does not establish a safe or comfortable grip.",
+  "tests": 666,
+  "failures": [
+    {
+      "x": -28,
+      "d": -2.2,
+      "diameter": 18,
+      "station": "collar right side",
+      "angle": 20,
+      "hits": [
+        60
+      ]
+    },
+    {
+      "x": -28,
+      "d": -2.2,
+      "diameter": 18,
+      "station": "collar right side",
+      "angle": 25,
+      "hits": [
+        60,
+        66
+      ]
+    },
+    {
+      "x": -28,
+      "d": -2.2,
+      "diameter": 18,
+      "station": "collar right side",
+      "angle": 30,
+      "hits": [
+        60,
+        66
+      ]
+    },
+    {
+      "x": -28,
+      "d": -2.2,
+      "diameter": 18,
+      "station": "collar right side",
+      "angle": 35,
+      "hits": [
+        60,
+        66
+      ]
+    },
+    {
+      "x": -28,
+      "d": -2.2,
+      "diameter": 18,
+      "station": "collar right side",
+      "angle": 40,
+      "hits": [
+        60,
+        66
+      ]
+    },
+    {
+      "x": -28,
+      "d": -2.2,
+      "diameter": 18,
+      "station": "collar right side",
+      "angle": 45,
+      "hits": [
+        60,
+        66
+      ]
+    },
+    {
+      "x": -28,
+      "d": -2.2,
+      "diameter": 22,
+      "station": "collar right side",
+      "angle": 15,
+      "hits": [
+        60
+      ]
+    },
+    {
+      "x": -28,
+      "d": -2.2,
+      "diameter": 22,
+      "station": "collar right side",
+      "angle": 20,
+      "hits": [
+        60,
+        66
+      ]
+    },
+    {
+      "x": -28,
+      "d": -2.2,
+      "diameter": 22,
+      "station": "collar right side",
+      "angle": 25,
+      "hits": [
+        60,
+        66
+      ]
+    },
+    {
+      "x": -28,
+      "d": -2.2,
+      "diameter": 22,
+      "station": "collar right side",
+      "angle": 30,
+      "hits": [
+        60,
+        66
+      ]
+    },
+    {
+      "x": -28,
+      "d": -2.2,
+      "diameter": 22,
+      "station": "collar right side",
+      "angle": 35,
+      "hits": [
+        60,
+        66
+      ]
+    },
+    {
+      "x": -28,
+      "d": -2.2,
+      "diameter": 22,
+      "station": "collar right side",
+      "angle": 40,
+      "hits": [
+        60,
+        66
+      ]
+    },
+    {
+      "x": -28,
+      "d": -2.2,
+      "diameter": 22,
+      "station": "collar right side",
+      "angle": 45,
+      "hits": [
+        60,
+        66
+      ]
+    },
+    {
+      "x": -28,
+      "d": 0,
+      "diameter": 18,
+      "station": "collar right side",
+      "angle": 20,
+      "hits": [
+        60
+      ]
+    },
+    {
+      "x": -28,
+      "d": 0,
+      "diameter": 18,
+      "station": "collar right side",
+      "angle": 25,
+      "hits": [
+        60,
+        66
+      ]
+    },
+    {
+      "x": -28,
+      "d": 0,
+      "diameter": 18,
+      "station": "collar right side",
+      "angle": 30,
+      "hits": [
+        60,
+        66
+      ]
+    },
+    {
+      "x": -28,
+      "d": 0,
+      "diameter": 18,
+      "station": "collar right side",
+      "angle": 35,
+      "hits": [
+        60,
+        66
+      ]
+    },
+    {
+      "x": -28,
+      "d": 0,
+      "diameter": 18,
+      "station": "collar right side",
+      "angle": 40,
+      "hits": [
+        60,
+        66
+      ]
+    },
+    {
+      "x": -28,
+      "d": 0,
+      "diameter": 18,
+      "station": "collar right side",
+      "angle": 45,
+      "hits": [
+        60,
+        66
+      ]
+    },
+    {
+      "x": -28,
+      "d": 0,
+      "diameter": 22,
+      "station": "collar right side",
+      "angle": 15,
+      "hits": [
+        60
+      ]
+    },
+    {
+      "x": -28,
+      "d": 0,
+      "diameter": 22,
+      "station": "collar right side",
+      "angle": 20,
+      "hits": [
+        60,
+        66
+      ]
+    },
+    {
+      "x": -28,
+      "d": 0,
+      "diameter": 22,
+      "station": "collar right side",
+      "angle": 25,
+      "hits": [
+        60,
+        66
+      ]
+    },
+    {
+      "x": -28,
+      "d": 0,
+      "diameter": 22,
+      "station": "collar right side",
+      "angle": 30,
+      "hits": [
+        60,
+        66
+      ]
+    },
+    {
+      "x": -28,
+      "d": 0,
+      "diameter": 22,
+      "station": "collar right side",
+      "angle": 35,
+      "hits": [
+        60,
+        66
+      ]
+    },
+    {
+      "x": -28,
+      "d": 0,
+      "diameter": 22,
+      "station": "collar right side",
+      "angle": 40,
+      "hits": [
+        60,
+        66
+      ]
+    },
+    {
+      "x": -28,
+      "d": 0,
+      "diameter": 22,
+      "station": "collar right side",
+      "angle": 45,
+      "hits": [
+        60,
+        66
+      ]
+    },
+    {
+      "x": -28,
+      "d": 2,
+      "diameter": 18,
+      "station": "collar right side",
+      "angle": 20,
+      "hits": [
+        60
+      ]
+    },
+    {
+      "x": -28,
+      "d": 2,
+      "diameter": 18,
+      "station": "collar right side",
+      "angle": 25,
+      "hits": [
+        60,
+        66
+      ]
+    },
+    {
+      "x": -28,
+      "d": 2,
+      "diameter": 18,
+      "station": "collar right side",
+      "angle": 30,
+      "hits": [
+        60,
+        66
+      ]
+    },
+    {
+      "x": -28,
+      "d": 2,
+      "diameter": 18,
+      "station": "collar right side",
+      "angle": 35,
+      "hits": [
+        60,
+        66
+      ]
+    },
+    {
+      "x": -28,
+      "d": 2,
+      "diameter": 18,
+      "station": "collar right side",
+      "angle": 40,
+      "hits": [
+        60,
+        66
+      ]
+    },
+    {
+      "x": -28,
+      "d": 2,
+      "diameter": 18,
+      "station": "collar right side",
+      "angle": 45,
+      "hits": [
+        60,
+        66
+      ]
+    },
+    {
+      "x": -28,
+      "d": 2,
+      "diameter": 22,
+      "station": "collar right side",
+      "angle": 15,
+      "hits": [
+        60
+      ]
+    },
+    {
+      "x": -28,
+      "d": 2,
+      "diameter": 22,
+      "station": "collar right side",
+      "angle": 20,
+      "hits": [
+        60,
+        66
+      ]
+    },
+    {
+      "x": -28,
+      "d": 2,
+      "diameter": 22,
+      "station": "collar right side",
+      "angle": 25,
+      "hits": [
+        60,
+        66
+      ]
+    },
+    {
+      "x": -28,
+      "d": 2,
+      "diameter": 22,
+      "station": "collar right side",
+      "angle": 30,
+      "hits": [
+        60,
+        66
+      ]
+    },
+    {
+      "x": -28,
+      "d": 2,
+      "diameter": 22,
+      "station": "collar right side",
+      "angle": 35,
+      "hits": [
+        60,
+        66
+      ]
+    },
+    {
+      "x": -28,
+      "d": 2,
+      "diameter": 22,
+      "station": "collar right side",
+      "angle": 40,
+      "hits": [
+        60,
+        66
+      ]
+    },
+    {
+      "x": -28,
+      "d": 2,
+      "diameter": 22,
+      "station": "collar right side",
+      "angle": 45,
+      "hits": [
+        60,
+        66
+      ]
+    },
+    {
+      "x": 0,
+      "d": -2.2,
+      "diameter": 18,
+      "station": "collar right side",
+      "angle": 20,
+      "hits": [
+        60
+      ]
+    },
+    {
+      "x": 0,
+      "d": -2.2,
+      "diameter": 18,
+      "station": "collar right side",
+      "angle": 25,
+      "hits": [
+        60,
+        66
+      ]
+    },
+    {
+      "x": 0,
+      "d": -2.2,
+      "diameter": 18,
+      "station": "collar right side",
+      "angle": 30,
+      "hits": [
+        60,
+        66
+      ]
+    },
+    {
+      "x": 0,
+      "d": -2.2,
+      "diameter": 18,
+      "station": "collar right side",
+      "angle": 35,
+      "hits": [
+        60,
+        66
+      ]
+    },
+    {
+      "x": 0,
+      "d": -2.2,
+      "diameter": 18,
+      "station": "collar right side",
+      "angle": 40,
+      "hits": [
+        60,
+        66
+      ]
+    },
+    {
+      "x": 0,
+      "d": -2.2,
+      "diameter": 18,
+      "station": "collar right side",
+      "angle": 45,
+      "hits": [
+        60,
+        66
+      ]
+    },
+    {
+      "x": 0,
+      "d": -2.2,
+      "diameter": 22,
+      "station": "collar right side",
+      "angle": 15,
+      "hits": [
+        60
+      ]
+    },
+    {
+      "x": 0,
+      "d": -2.2,
+      "diameter": 22,
+      "station": "collar right side",
+      "angle": 20,
+      "hits": [
+        60,
+        66
+      ]
+    },
+    {
+      "x": 0,
+      "d": -2.2,
+      "diameter": 22,
+      "station": "collar right side",
+      "angle": 25,
+      "hits": [
+        60,
+        66
+      ]
+    },
+    {
+      "x": 0,
+      "d": -2.2,
+      "diameter": 22,
+      "station": "collar right side",
+      "angle": 30,
+      "hits": [
+        60,
+        66
+      ]
+    },
+    {
+      "x": 0,
+      "d": -2.2,
+      "diameter": 22,
+      "station": "collar right side",
+      "angle": 35,
+      "hits": [
+        60,
+        66
+      ]
+    },
+    {
+      "x": 0,
+      "d": -2.2,
+      "diameter": 22,
+      "station": "collar right side",
+      "angle": 40,
+      "hits": [
+        60,
+        66
+      ]
+    },
+    {
+      "x": 0,
+      "d": -2.2,
+      "diameter": 22,
+      "station": "collar right side",
+      "angle": 45,
+      "hits": [
+        60,
+        66
+      ]
+    },
+    {
+      "x": 0,
+      "d": 0,
+      "diameter": 18,
+      "station": "collar right side",
+      "angle": 20,
+      "hits": [
+        60
+      ]
+    },
+    {
+      "x": 0,
+      "d": 0,
+      "diameter": 18,
+      "station": "collar right side",
+      "angle": 25,
+      "hits": [
+        60,
+        66
+      ]
+    },
+    {
+      "x": 0,
+      "d": 0,
+      "diameter": 18,
+      "station": "collar right side",
+      "angle": 30,
+      "hits": [
+        60,
+        66
+      ]
+    },
+    {
+      "x": 0,
+      "d": 0,
+      "diameter": 18,
+      "station": "collar right side",
+      "angle": 35,
+      "hits": [
+        60,
+        66
+      ]
+    },
+    {
+      "x": 0,
+      "d": 0,
+      "diameter": 18,
+      "station": "collar right side",
+      "angle": 40,
+      "hits": [
+        60,
+        66
+      ]
+    },
+    {
+      "x": 0,
+      "d": 0,
+      "diameter": 18,
+      "station": "collar right side",
+      "angle": 45,
+      "hits": [
+        60,
+        66
+      ]
+    },
+    {
+      "x": 0,
+      "d": 0,
+      "diameter": 22,
+      "station": "collar right side",
+      "angle": 15,
+      "hits": [
+        60
+      ]
+    },
+    {
+      "x": 0,
+      "d": 0,
+      "diameter": 22,
+      "station": "collar right side",
+      "angle": 20,
+      "hits": [
+        60,
+        66
+      ]
+    },
+    {
+      "x": 0,
+      "d": 0,
+      "diameter": 22,
+      "station": "collar right side",
+      "angle": 25,
+      "hits": [
+        60,
+        66
+      ]
+    },
+    {
+      "x": 0,
+      "d": 0,
+      "diameter": 22,
+      "station": "collar right side",
+      "angle": 30,
+      "hits": [
+        60,
+        66
+      ]
+    },
+    {
+      "x": 0,
+      "d": 0,
+      "diameter": 22,
+      "station": "collar right side",
+      "angle": 35,
+      "hits": [
+        60,
+        66
+      ]
+    },
+    {
+      "x": 0,
+      "d": 0,
+      "diameter": 22,
+      "station": "collar right side",
+      "angle": 40,
+      "hits": [
+        60,
+        66
+      ]
+    },
+    {
+      "x": 0,
+      "d": 0,
+      "diameter": 22,
+      "station": "collar right side",
+      "angle": 45,
+      "hits": [
+        60,
+        66
+      ]
+    },
+    {
+      "x": 0,
+      "d": 2,
+      "diameter": 18,
+      "station": "collar right side",
+      "angle": 20,
+      "hits": [
+        60
+      ]
+    },
+    {
+      "x": 0,
+      "d": 2,
+      "diameter": 18,
+      "station": "collar right side",
+      "angle": 25,
+      "hits": [
+        60,
+        66
+      ]
+    },
+    {
+      "x": 0,
+      "d": 2,
+      "diameter": 18,
+      "station": "collar right side",
+      "angle": 30,
+      "hits": [
+        60,
+        66
+      ]
+    },
+    {
+      "x": 0,
+      "d": 2,
+      "diameter": 18,
+      "station": "collar right side",
+      "angle": 35,
+      "hits": [
+        60,
+        66
+      ]
+    },
+    {
+      "x": 0,
+      "d": 2,
+      "diameter": 18,
+      "station": "collar right side",
+      "angle": 40,
+      "hits": [
+        60,
+        66
+      ]
+    },
+    {
+      "x": 0,
+      "d": 2,
+      "diameter": 18,
+      "station": "collar right side",
+      "angle": 45,
+      "hits": [
+        60,
+        66
+      ]
+    },
+    {
+      "x": 0,
+      "d": 2,
+      "diameter": 22,
+      "station": "collar right side",
+      "angle": 15,
+      "hits": [
+        60
+      ]
+    },
+    {
+      "x": 0,
+      "d": 2,
+      "diameter": 22,
+      "station": "collar right side",
+      "angle": 20,
+      "hits": [
+        60,
+        66
+      ]
+    },
+    {
+      "x": 0,
+      "d": 2,
+      "diameter": 22,
+      "station": "collar right side",
+      "angle": 25,
+      "hits": [
+        60,
+        66
+      ]
+    },
+    {
+      "x": 0,
+      "d": 2,
+      "diameter": 22,
+      "station": "collar right side",
+      "angle": 30,
+      "hits": [
+        60,
+        66
+      ]
+    },
+    {
+      "x": 0,
+      "d": 2,
+      "diameter": 22,
+      "station": "collar right side",
+      "angle": 35,
+      "hits": [
+        60,
+        66
+      ]
+    },
+    {
+      "x": 0,
+      "d": 2,
+      "diameter": 22,
+      "station": "collar right side",
+      "angle": 40,
+      "hits": [
+        60,
+        66
+      ]
+    },
+    {
+      "x": 0,
+      "d": 2,
+      "diameter": 22,
+      "station": "collar right side",
+      "angle": 45,
+      "hits": [
+        60,
+        66
+      ]
+    },
+    {
+      "x": 28,
+      "d": -2.2,
+      "diameter": 18,
+      "station": "collar right side",
+      "angle": 20,
+      "hits": [
+        60
+      ]
+    },
+    {
+      "x": 28,
+      "d": -2.2,
+      "diameter": 18,
+      "station": "collar right side",
+      "angle": 25,
+      "hits": [
+        60,
+        66
+      ]
+    },
+    {
+      "x": 28,
+      "d": -2.2,
+      "diameter": 18,
+      "station": "collar right side",
+      "angle": 30,
+      "hits": [
+        60,
+        66
+      ]
+    },
+    {
+      "x": 28,
+      "d": -2.2,
+      "diameter": 18,
+      "station": "collar right side",
+      "angle": 35,
+      "hits": [
+        60,
+        66
+      ]
+    },
+    {
+      "x": 28,
+      "d": -2.2,
+      "diameter": 18,
+      "station": "collar right side",
+      "angle": 40,
+      "hits": [
+        60,
+        66
+      ]
+    },
+    {
+      "x": 28,
+      "d": -2.2,
+      "diameter": 18,
+      "station": "collar right side",
+      "angle": 45,
+      "hits": [
+        60,
+        66
+      ]
+    },
+    {
+      "x": 28,
+      "d": -2.2,
+      "diameter": 22,
+      "station": "collar right side",
+      "angle": 15,
+      "hits": [
+        60
+      ]
+    },
+    {
+      "x": 28,
+      "d": -2.2,
+      "diameter": 22,
+      "station": "collar right side",
+      "angle": 20,
+      "hits": [
+        60,
+        66
+      ]
+    },
+    {
+      "x": 28,
+      "d": -2.2,
+      "diameter": 22,
+      "station": "collar right side",
+      "angle": 25,
+      "hits": [
+        60,
+        66
+      ]
+    },
+    {
+      "x": 28,
+      "d": -2.2,
+      "diameter": 22,
+      "station": "collar right side",
+      "angle": 30,
+      "hits": [
+        60,
+        66
+      ]
+    },
+    {
+      "x": 28,
+      "d": -2.2,
+      "diameter": 22,
+      "station": "collar right side",
+      "angle": 35,
+      "hits": [
+        60,
+        66
+      ]
+    },
+    {
+      "x": 28,
+      "d": -2.2,
+      "diameter": 22,
+      "station": "collar right side",
+      "angle": 40,
+      "hits": [
+        60,
+        66
+      ]
+    },
+    {
+      "x": 28,
+      "d": -2.2,
+      "diameter": 22,
+      "station": "collar right side",
+      "angle": 45,
+      "hits": [
+        60,
+        66
+      ]
+    },
+    {
+      "x": 28,
+      "d": 0,
+      "diameter": 18,
+      "station": "collar right side",
+      "angle": 20,
+      "hits": [
+        60
+      ]
+    },
+    {
+      "x": 28,
+      "d": 0,
+      "diameter": 18,
+      "station": "collar right side",
+      "angle": 25,
+      "hits": [
+        60,
+        66
+      ]
+    },
+    {
+      "x": 28,
+      "d": 0,
+      "diameter": 18,
+      "station": "collar right side",
+      "angle": 30,
+      "hits": [
+        60,
+        66
+      ]
+    },
+    {
+      "x": 28,
+      "d": 0,
+      "diameter": 18,
+      "station": "collar right side",
+      "angle": 35,
+      "hits": [
+        60,
+        66
+      ]
+    },
+    {
+      "x": 28,
+      "d": 0,
+      "diameter": 18,
+      "station": "collar right side",
+      "angle": 40,
+      "hits": [
+        60,
+        66
+      ]
+    },
+    {
+      "x": 28,
+      "d": 0,
+      "diameter": 18,
+      "station": "collar right side",
+      "angle": 45,
+      "hits": [
+        60,
+        66
+      ]
+    },
+    {
+      "x": 28,
+      "d": 0,
+      "diameter": 22,
+      "station": "collar right side",
+      "angle": 15,
+      "hits": [
+        60
+      ]
+    },
+    {
+      "x": 28,
+      "d": 0,
+      "diameter": 22,
+      "station": "collar right side",
+      "angle": 20,
+      "hits": [
+        60,
+        66
+      ]
+    },
+    {
+      "x": 28,
+      "d": 0,
+      "diameter": 22,
+      "station": "collar right side",
+      "angle": 25,
+      "hits": [
+        60,
+        66
+      ]
+    },
+    {
+      "x": 28,
+      "d": 0,
+      "diameter": 22,
+      "station": "collar right side",
+      "angle": 30,
+      "hits": [
+        60,
+        66
+      ]
+    },
+    {
+      "x": 28,
+      "d": 0,
+      "diameter": 22,
+      "station": "collar right side",
+      "angle": 35,
+      "hits": [
+        60,
+        66
+      ]
+    },
+    {
+      "x": 28,
+      "d": 0,
+      "diameter": 22,
+      "station": "collar right side",
+      "angle": 40,
+      "hits": [
+        60,
+        66
+      ]
+    },
+    {
+      "x": 28,
+      "d": 0,
+      "diameter": 22,
+      "station": "collar right side",
+      "angle": 45,
+      "hits": [
+        60,
+        66
+      ]
+    },
+    {
+      "x": 28,
+      "d": 2,
+      "diameter": 18,
+      "station": "collar right side",
+      "angle": 20,
+      "hits": [
+        60
+      ]
+    },
+    {
+      "x": 28,
+      "d": 2,
+      "diameter": 18,
+      "station": "collar right side",
+      "angle": 25,
+      "hits": [
+        60,
+        66
+      ]
+    },
+    {
+      "x": 28,
+      "d": 2,
+      "diameter": 18,
+      "station": "collar right side",
+      "angle": 30,
+      "hits": [
+        60,
+        66
+      ]
+    },
+    {
+      "x": 28,
+      "d": 2,
+      "diameter": 18,
+      "station": "collar right side",
+      "angle": 35,
+      "hits": [
+        60,
+        66
+      ]
+    },
+    {
+      "x": 28,
+      "d": 2,
+      "diameter": 18,
+      "station": "collar right side",
+      "angle": 40,
+      "hits": [
+        60,
+        66
+      ]
+    },
+    {
+      "x": 28,
+      "d": 2,
+      "diameter": 18,
+      "station": "collar right side",
+      "angle": 45,
+      "hits": [
+        60,
+        66
+      ]
+    },
+    {
+      "x": 28,
+      "d": 2,
+      "diameter": 22,
+      "station": "collar right side",
+      "angle": 15,
+      "hits": [
+        60
+      ]
+    },
+    {
+      "x": 28,
+      "d": 2,
+      "diameter": 22,
+      "station": "collar right side",
+      "angle": 20,
+      "hits": [
+        60,
+        66
+      ]
+    },
+    {
+      "x": 28,
+      "d": 2,
+      "diameter": 22,
+      "station": "collar right side",
+      "angle": 25,
+      "hits": [
+        60,
+        66
+      ]
+    },
+    {
+      "x": 28,
+      "d": 2,
+      "diameter": 22,
+      "station": "collar right side",
+      "angle": 30,
+      "hits": [
+        60,
+        66
+      ]
+    },
+    {
+      "x": 28,
+      "d": 2,
+      "diameter": 22,
+      "station": "collar right side",
+      "angle": 35,
+      "hits": [
+        60,
+        66
+      ]
+    },
+    {
+      "x": 28,
+      "d": 2,
+      "diameter": 22,
+      "station": "collar right side",
+      "angle": 40,
+      "hits": [
+        60,
+        66
+      ]
+    },
+    {
+      "x": 28,
+      "d": 2,
+      "diameter": 22,
+      "station": "collar right side",
+      "angle": 45,
+      "hits": [
+        60,
+        66
+      ]
+    }
+  ]
+}

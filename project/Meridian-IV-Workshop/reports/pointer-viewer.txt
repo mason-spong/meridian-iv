@@ -1,0 +1,47 @@
+{ x: 0, sx: 0, edge: 163 }
+{ x: -28, sx: -28, edge: 135 }
+{ x: 28, sx: 28, edge: 191 }
+{ x: 0, sx: 0, edge: 163 }
+{ x: 0, sx: 0.1, edge: 163 }
+passed gold index at zero, both travel limits and during lash take-up
+open frames 386 peak NDC 0.032287585426645116 first moving [
+  -1.2523707171109641,
+  0.4640448855090572,
+  3.7324061604823,
+  0.0078125,
+  0
+]
+Gallery
+Sweep
+Plates
+Top
+Rim
+["12-Bench",10,11679,[]]
+Plate5
+["13-Controls",3,24733,[]]
+Plate6
+["01-Bed",1,8078,[]]
+["Pair-02-05",12,54759,[]]
+["06-Fasteners",16,4555,[]]
+["07-Fine",4,null,[]]
+Plate4
+["Pair-03-04",23,52762,[]]
+Details
+Building
+Batch
+close frames 400 peak NDC 0.028144919119492656 first moving [
+  -0.5623748335182229,
+  0.44495563834493057,
+  0.8502246092399611,
+  0.9921875,
+  0
+]
+MacroWax
+MacroPLA
+PhonePlates
+Fine
+Small
+Short
+[]
+PASS · 7 print layouts, tower display, macro, entry and exit, zoom restoration, phone
+Guide passed plus 97 links and images

@@ -1,0 +1,264 @@
+{
+  "source": "sliced.3mf:Metadata/plate_1.gcode",
+  "scope": "nominal layer wall overlap only",
+  "step_mm": 0.1,
+  "min_rest_mm": 0.1,
+  "max_air_mm": 1.0,
+  "settings": {
+    "brim_type": "no_brim",
+    "curr_bed_type": "Textured PEI Plate",
+    "elefant_foot_compensation": "0.1",
+    "enable_mixed_color_sublayer": "0",
+    "enable_prime_tower": "1",
+    "enable_support": "0",
+    "extruder_nozzle_volume_type": "Standard,Standard,Standard,Standard,Standard,Standard,Standard,TPU285,Standard",
+    "filament_colour": "#FFFFFF;#000000;#042F56;#5B6579;#E4BD68;#A6A9AA",
+    "filament_diameter": "1.75,1.75,1.75,1.75,1.75,1.75",
+    "filament_is_mixed": "0,0,0,0,0,0",
+    "filament_nozzle_map": "0,3,2,0,1,0",
+    "filament_type": "PLA;PLA;PLA;PLA;PLA;PLA",
+    "initial_layer_infill_line_width": "0.45",
+    "initial_layer_line_width": "0.42",
+    "initial_layer_print_height": "0.2",
+    "initial_layer_speed": "50,50",
+    "layer_height": "0.2",
+    "minimum_sparse_infill_area": "15",
+    "outer_wall_speed": "60,60",
+    "print_sequence": "by layer",
+    "print_settings_id": "0.20mm Standard @BBL H3C",
+    "printer_model": "Bambu Lab H3C",
+    "printer_settings_id": "Bambu Lab H3C 0.4 nozzle",
+    "seam_position": "aligned",
+    "sparse_infill_density": "45%",
+    "textured_plate_temp": "55,55,55,55,55,55",
+    "textured_plate_temp_initial_layer": "55,55,55,55,55,55",
+    "wall_generator": "arachne",
+    "wall_loops": "6"
+  },
+  "studio": "02.09.02.65",
+  "time": "11h 29m 36s",
+  "declared_layers": 486,
+  "grams": 314.58,
+  "gcode_sha256": "0deb61506673b197c2ab25241586344907349e395b2c7f8c778e964e27d9d908",
+  "box": null,
+  "layer2_nearest_overlap_mm": 0.0942,
+  "tool_layers": {},
+  "layers": 486,
+  "wall_result": "PASS",
+  "longest_wall_mm": 0.79966023,
+  "wall_failures": 0,
+  "worst_walls": [
+    [
+      0.79966023,
+      2.8,
+      230.17,
+      110.22,
+      "Inner wall"
+    ],
+    [
+      0.79966023,
+      2.8,
+      230.17,
+      31.22,
+      "Inner wall"
+    ],
+    [
+      0.79966023,
+      2.8,
+      227.77,
+      110.22,
+      "Inner wall"
+    ],
+    [
+      0.79966023,
+      2.8,
+      227.77,
+      31.22,
+      "Inner wall"
+    ],
+    [
+      0.79966023,
+      2.8,
+      225.47,
+      110.22,
+      "Inner wall"
+    ],
+    [
+      0.79966023,
+      2.8,
+      225.47,
+      31.22,
+      "Inner wall"
+    ],
+    [
+      0.79966023,
+      2.8,
+      218.48,
+      110.22,
+      "Inner wall"
+    ],
+    [
+      0.79966023,
+      2.8,
+      218.48,
+      31.22,
+      "Inner wall"
+    ],
+    [
+      0.79966023,
+      2.8,
+      211.48,
+      110.22,
+      "Inner wall"
+    ],
+    [
+      0.79966023,
+      2.8,
+      211.48,
+      31.22,
+      "Inner wall"
+    ]
+  ],
+  "longest_bridge": [
+    [
+      2.6453176,
+      27.0,
+      238.84,
+      175.7,
+      "Bridge"
+    ]
+  ],
+  "run_fields": [
+    "mm",
+    "z",
+    "x",
+    "y",
+    "feature"
+  ],
+  "part_tools": [
+    1,
+    2,
+    4,
+    5
+  ],
+  "part_tool_transitions": 246,
+  "tower_layers": 141,
+  "review": [
+    "initial_layer_line_width 0.42 mm below local 0.20 Standard reference 0.5. Check adhesion.",
+    "initial_layer_infill_line_width 0.45 mm below local 0.20 Standard reference 0.6. Check adhesion.",
+    "Review bridge anchoring and span. Bridges do not decide the wall result.",
+    "Confirm Studio Preview, physical tool assignment, plate and sample results before sending.",
+    "Studio logged 15 warning lines. Inspect studio.log.",
+    "Studio logged 1 error lines. Inspect studio.log."
+  ],
+  "feature_mm": {
+    "Inner wall": 1126915.3,
+    "Outer wall": 277125.32,
+    "Bottom surface": 14160.1,
+    "Prime tower": 74434.06,
+    "Internal solid infill": 168476.46,
+    "Sparse infill": 1215786.27,
+    "Floating vertical shell": 48689.7,
+    "Bridge": 21214.24,
+    "Gap infill": 160.7,
+    "Top surface": 27096.34,
+    "Overhang wall": 13.73
+  },
+  "checker_sha256": "cd967a5b3f3e43f53a0cbaf27baee8ceedd9b0ad4a1c1a501371044313c629a0",
+  "project_sha256": "c645e4f4d2c9779bf31816e20135b136575077d26168d97872ad2fd721e7ee18",
+  "project": "12-Bench.3mf",
+  "part_g": 301.57,
+  "other_g": 13.02,
+  "seconds": 41377,
+  "tower_g": 12.86,
+  "tower_percent": 4.1,
+  "toolchange_markers": 246,
+  "by_color_g": {
+    "K": 5.92,
+    "N": 252.23,
+    "G": 25.36,
+    "S": 31.07
+  },
+  "boxes": {
+    "100-Anchor": {
+      "depth": 73.0,
+      "height": 28.0,
+      "width": 131.0,
+      "x": 111.5,
+      "y": 28.499996185302734,
+      "z": 0.0
+    },
+    "110-Anchor": {
+      "depth": 73.0,
+      "height": 28.0,
+      "width": 131.0,
+      "x": 111.5,
+      "y": 107.5,
+      "z": 0.0
+    },
+    "101-Shoe-nut": {
+      "depth": 24.0,
+      "height": 12.0,
+      "width": 24.0,
+      "x": 236.0,
+      "y": 224.0,
+      "z": 0.0
+    },
+    "111-Shoe-nut": {
+      "depth": 24.0,
+      "height": 12.0,
+      "width": 24.0,
+      "x": 236.0,
+      "y": 257.0,
+      "z": 0.0
+    },
+    "102-Clamp-wheel": {
+      "depth": 37.84466552734375,
+      "height": 97.19999694824219,
+      "width": 37.844669342041016,
+      "x": 106.07766723632812,
+      "y": 217.07766723632812,
+      "z": -4.632568106899271e-09
+    },
+    "112-Clamp-wheel": {
+      "depth": 37.84466552734375,
+      "height": 97.19999694824219,
+      "width": 37.844669342041016,
+      "x": 166.07766723632812,
+      "y": 217.07766723632812,
+      "z": -4.632568106899271e-09
+    },
+    "103-Pressure-cup": {
+      "depth": 20.0,
+      "height": 8.0,
+      "width": 20.0,
+      "x": 280.0,
+      "y": 226.0,
+      "z": 0.0
+    },
+    "113-Pressure-cup": {
+      "depth": 20.0,
+      "height": 8.0,
+      "width": 20.0,
+      "x": 280.0,
+      "y": 259.0,
+      "z": 0.0
+    },
+    "104-Escutcheon": {
+      "depth": 27.800006866455078,
+      "height": 28.0,
+      "width": 12.0,
+      "x": 272.0,
+      "y": 51.09999465942383,
+      "z": 0.0
+    },
+    "114-Escutcheon": {
+      "depth": 27.79999351501465,
+      "height": 28.0,
+      "width": 12.0,
+      "x": 272.0,
+      "y": 130.10000610351562,
+      "z": 0.0
+    }
+  }
+}

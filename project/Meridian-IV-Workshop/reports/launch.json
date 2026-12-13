@@ -1,0 +1,8 @@
+{
+  "scope": "Sampled centered release to flight. Nominal 25 mm tabletop and installed clamps. Tests cover rigid meshes, not print tolerances or every possible pose.",
+  "frames": 81,
+  "narrow_phase_tests": 124,
+  "threshold_mm3": 0.001,
+  "contacts": [],
+  "paths_sha256": "737489ed5cb12a5e12e98a0d7eefd32a5c8c3880aa2c2388cdc91b3c960f12e3"
+}

@@ -1,0 +1,73 @@
+<div id="bench">
+ <div id="benchTop">
+  <div id="signature"><div class="wordmark">Meridian<span>№ 04</span></div>
+  <button id="project" title="Choose a practice cut"><span id="taskName">First ring</span><svg class="chev"><use href="#down"/></svg></button></div>
+  <div id="benchMenus">
+   <button id="blank" title="Load a new wax blank"><i id="sampleWax"></i><span id="diameter">Ø26</span><span class="wide">New blank</span></button>
+   <button id="focusCut" title="Switch between the bench and the cutting edge (C)" aria-label="Cut view"><svg viewBox="0 0 24 24"><path d="M8 4H4v4m12-4h4v4M4 16v4h4m8 0h4v-4"/><circle cx="12" cy="12" r="3"/></svg><span>Cut view</span></button>
+   <button id="toStudy" title="Model tools, guided assembly and example cuts"><svg><use href="#iso"/></svg><span>Studio</span></button>
+   <button id="clockRate" title="Rehearsal time scale. No change to machine rpm.">1×</button>
+   <button id="learn" title="Learn the controls (?)" aria-label="How to turn wax">?</button>
+  </div>
+ </div>
+ <div id="controls">
+  <div id="coach"><button id="advice"><span id="instruction" role="status"></span></button><button id="fineStep" title="Turn the depth dial by a half division">Half step</button><button id="recover">Withdraw</button></div>
+  <div id="console">
+   <button id="spin" aria-label="Start crank" title="Left crank · Space"><i><svg><use href="#play"/></svg></i><span><b>Crank</b><small id="speed">Stopped</small></span></button>
+   <div class="machineControl" id="infeed">
+    <button data-d="-1" aria-label="Depth out" title="Out · clockwise from the front (↓)"><svg><use href="#minus"/></svg></button>
+    <button class="meter" id="depthRead" title="Show the depth screw"><b>Depth</b><output id="depth">−0.10</output></button>
+    <button data-d="1" aria-label="Depth in" title="In · counterclockwise from the front (↑)"><svg><use href="#plus"/></svg></button>
+    <button id="collar" title="Lock or release the depth collar (L)" aria-label="Depth lock"><svg viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="2.5"/><path id="shackle" d="M8 10V7a4 4 0 0 1 8 0"/><path d="M12 14v3"/></svg></button>
+   </div>
+   <div class="machineControl" id="travel">
+    <button data-x="-1" title="Left · counterclockwise from the right (←)" aria-label="Feed left"><svg viewBox="0 0 24 24"><path d="M19 12H5m6-6-6 6 6 6"/></svg></button>
+    <button class="meter" id="xRead" title="Show the feed dial"><b>Carriage</b><output id="station">0.00</output></button>
+    <button data-x="1" title="Right · clockwise from the right (→)" aria-label="Feed right"><svg viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></button>
+    <button id="pin" title="Fit or remove key 55 at a long wheel mark (K)" aria-label="Feed key"><svg viewBox="0 0 24 24"><path d="M5 5v10h14V5h-4v6H9V5zM12 15v5"/></svg></button>
+   </div>
+  </div>
+  <div id="profile"><canvas id="sectionPlot" aria-label="Live radial cut profile. Tap to position the carriage when clear."></canvas><div id="profileEnds"><span>−28</span><button id="progress" title="Measure the cut (M)" aria-label="Measure the wax"></button><span>+28</span></div></div>
+ </div>
+</div>
+<dialog id="benchPanel">
+ <button id="closePanel" aria-label="Close"><svg><use href="#close"/></svg></button>
+ <div id="setupPage">
+  <div class="kicker">Meridian &nbsp; / &nbsp; Workholding</div><h2>New blank</h2>
+  <div id="blankDemo"></div>
+  <div class="settingName">Diameter <span>80 mm between end faces</span></div>
+  <div class="options" id="sizes"><button data-size="24">24 mm</button><button data-size="25">25 mm</button><button data-size="26">26 mm</button></div>
+  <div class="settingName">Practice wax <span>Illustrative resistance</span></div>
+  <div class="options" id="waxType"><button data-wax="0">Amber<small>Soft</small></button><button data-wax="1">Ivory<small>Softer</small></button><button data-wax="2">Jade<small>Firmer</small></button></div>
+  <div class="settingName">Feed backlash <span>Simulated settings</span></div>
+  <div class="options"><button data-lash="0.2">Fitted · 0.20 mm</button><button data-lash="1.074">Loose · 1.07 mm</button></div>
+  <p>Loading replaces your cut. The simulator centers the new blank, seats the points and resets the dials. Use Ø26 soft wax for the actual first trial.</p>
+  <button id="loadBlank" class="primary">Load blank</button>
+ </div>
+ <div id="projectsPage">
+  <div class="kicker">Meridian &nbsp; / &nbsp; Practice</div><h2>Choose a cut</h2>
+  <div id="targets"></div>
+  <p>Changing the goal keeps your wax. The fine gold line marks the target. Cut all the way around without going past it.</p>
+  <button class="primary" id="projectBlank">Choose fresh wax</button>
+ </div>
+ <div id="gaugePage">
+  <div class="kicker">Meridian &nbsp; / &nbsp; Measurement</div>
+  <h2>Inspect the wax</h2>
+  <canvas id="meterPlot" aria-label="Axial profile and magnified cross-section at the selected station"></canvas>
+  <div class="settingName">Station <output id="readStation"></output></div>
+  <input id="probeX" type="range" min="-28" max="28" step="0.05" value="0" aria-label="Measurement station">
+  <div id="diameters"><div>Smallest Ø <b id="lowDia"></b></div><div>Largest Ø <b id="highDia"></b></div></div>
+  <p id="meterNote"></p>
+  <p class="fine">Tap the profile or slide the probe. Diameters sum opposing radii in mm. Both views exaggerate the cut. Values describe simulated geometry only.</p>
+ </div>
+ <div id="helpPage">
+  <div class="kicker">Meridian &nbsp; / &nbsp; Operator’s notes</div><h2>Two hands, one cut</h2>
+  <p><strong>At rest</strong> · Front dial 62 turns counterclockwise to advance. Tap + twice from the starting gap. A half step is 0.05 mm. One division moves 0.10 mm radially and reduces the diameter by 0.20 mm. Negative depth means clearance.</p>
+  <p><strong>Set the collar</strong> · Hold the front dial and snug 64 counterclockwise, facing the front. Lock before starting. On reversal the dial turns through 0.51 mm of play. Finish inward. Withdraw releases the collar, backs out to a 0.10 mm gap and takes up play for you.</p>
+  <p><strong>Turn a ring</strong> · With the edge clear, fit key 55 at a long mark to hold the right wheel. Set and lock depth. Click the left crank to turn clockwise as seen from the left. Stop and withdraw before removing the key.</p>
+  <p><strong>Turn a band</strong> · Leave the key out. After one revolution, hold ← to feed left with your right hand. The lower right wheel turns counterclockwise as viewed from the right. One turn travels 3 mm. Tap for a division, hold for continuous feed. Click the wheel itself to latch or stop left feed.</p>
+  <p><strong>Read the profile</strong> · Depth is relative to uncut wax. The plot magnifies average radial loss. Tap a mark to aim the feed hand. While clear it turns rapidly and takes up leftward play. During a cut it feeds slowly, then releases at your mark. Tap again or stop the crank to cancel. The real wheel has no automatic stop. Goal checks use the whole circumference. A stopped cut can leave an uncut sector.</p>
+  <dl><dt>1× / 3× / 6×</dt><dd>Speed up practice time, keeping the same mechanical rates.</dd><dt>Space</dt><dd>Crank / stop</dd><dt>↑ ↓</dt><dd>In / out by one graduation</dd><dt>Shift</dt><dd>Half step with ↑ ↓. Quick feed with ← →.</dd><dt>L · K · W</dt><dd>Depth lock · key · withdraw</dd><dt>M</dt><dd>Inspect a section with the tool clear.</dd><dt>C · R</dt><dd>Cut view · home camera</dd><dt>Drag / scroll</dt><dd>Orbit / zoom. Shift-drag to pan.</dd></dl>
+  <p class="fine">This is a rehearsal. Torque, hand speed, wax resistance and play are estimates. The real machine has no automatic stops. Check the printed parts, blank, tool, workholding and clearance as described in the field book. Never force a bind.</p>
+ </div>
+</dialog>

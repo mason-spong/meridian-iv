@@ -1,0 +1,356 @@
+{
+  "scope": "Studio 02.09.02.65 H3C estimates including trials 00 and 11, excluding optional 14. Current selected jobs include the integral index. Unselected comparison slices are archived from earlier revisions. No physical qualification.",
+  "method": "XY translations only. 9 mm box spacing. Sampled wall-over-air limit 1 mm. Marks give expected, designed, sliced feature counts and lowest intersection over union. Null screen means skipped as slower. Tool changes count CP TOOLCHANGE START markers.",
+  "review": "Studio emitted T65535 during end processing and the original Fine slice had TPU285 configuration diagnostics. Check tool mapping and resolve local slice diagnostics before sending.",
+  "qualification": [
+    "00",
+    "11",
+    "07"
+  ],
+  "original": {
+    "jobs": 11,
+    "seconds": 221095,
+    "grams": 1825.67,
+    "tower_g": 236.53,
+    "toolchange_markers": 4391
+  },
+  "paired": {
+    "jobs": 9,
+    "seconds": 212752,
+    "grams": 1798.14,
+    "tower_g": 209.56,
+    "toolchange_markers": 3817
+  },
+  "saved": {
+    "jobs": 2,
+    "seconds": 8343,
+    "grams": 27.53,
+    "tower_g": 26.97,
+    "toolchange_markers": 574
+  },
+  "chosen": [
+    "Pair-02-05",
+    "Pair-03-04"
+  ],
+  "trials": {
+    "Pair-01-06": {
+      "replaces": [
+        "01",
+        "06"
+      ],
+      "separate": {
+        "jobs": 2,
+        "seconds": 30724,
+        "grams": 382.91,
+        "tower_g": 12.83,
+        "toolchange_markers": 241
+      },
+      "paired": {
+        "jobs": 1,
+        "seconds": 30951,
+        "grams": 386.69,
+        "tower_g": 16.63,
+        "toolchange_markers": 320
+      },
+      "saved": {
+        "jobs": 1,
+        "seconds": -227,
+        "grams": -3.78,
+        "tower_g": -3.8,
+        "toolchange_markers": -79
+      },
+      "project_sha256": "5f996bd8af028e4f0f028884752c3ec731ff16ed4bbbfc05b990a9bcf7b060a3",
+      "gcode_sha256": "1a03af5bdef2fb0e0e8cf20e5914cbf9d3d79fb1d107e52a0b7cced3f55937ac",
+      "wall_result": "PASS",
+      "max_wall_air_mm": 0.48127435,
+      "max_bridge_mm": 6.59272082,
+      "screen": null
+    },
+    "Pair-02-03": {
+      "replaces": [
+        "02",
+        "03"
+      ],
+      "separate": {
+        "jobs": 2,
+        "seconds": 65753,
+        "grams": 611.93,
+        "tower_g": 73.7,
+        "toolchange_markers": 1546
+      },
+      "paired": {
+        "jobs": 1,
+        "seconds": 62061,
+        "grams": 596.76,
+        "tower_g": 58.67,
+        "toolchange_markers": 1141
+      },
+      "saved": {
+        "jobs": 1,
+        "seconds": 3692,
+        "grams": 15.17,
+        "tower_g": 15.03,
+        "toolchange_markers": 405
+      },
+      "project_sha256": "e85dfb52fe1a01570727cc8e9a89555ab35dfe96ce57ca4c30287aef6a135ecc",
+      "gcode_sha256": "e4332f71cef42acb51211c61f725018bed5642e7424c93f1602566a2b098511b",
+      "wall_result": "PASS",
+      "max_wall_air_mm": 0.36476368,
+      "max_bridge_mm": 7.57827201,
+      "screen": {
+        "settings": "identical",
+        "marks": {
+          "13W": [
+            44,
+            44,
+            44,
+            0.9766
+          ],
+          "13G": [
+            10,
+            10,
+            10,
+            0.9864
+          ]
+        },
+        "tower_gap_mm": 29.18,
+        "wall": "PASS",
+        "quality": true
+      }
+    },
+    "Pair-02-05": {
+      "replaces": [
+        "02",
+        "05"
+      ],
+      "separate": {
+        "jobs": 2,
+        "seconds": 65839,
+        "grams": 614.71,
+        "tower_g": 96.52,
+        "toolchange_markers": 1926
+      },
+      "paired": {
+        "jobs": 1,
+        "seconds": 60573,
+        "grams": 587.94,
+        "tower_g": 70.05,
+        "toolchange_markers": 1404
+      },
+      "saved": {
+        "jobs": 1,
+        "seconds": 5266,
+        "grams": 26.77,
+        "tower_g": 26.47,
+        "toolchange_markers": 522
+      },
+      "project_sha256": "ce13fcd203200a95ad47bad2a5e3adbae772f0517a886bfb577f314362ef9003",
+      "gcode_sha256": "e944c02894060a8552d3a9e7e09935dedb1df08a348e6d91ed53ede5dc1d3d73",
+      "wall_result": "PASS",
+      "max_wall_air_mm": 0.68926809,
+      "max_bridge_mm": 5.38515352,
+      "screen": {
+        "settings": "identical",
+        "marks": {
+          "62W": [
+            24,
+            24,
+            24,
+            0.9877
+          ],
+          "62G": [
+            1,
+            1,
+            1,
+            0.9963
+          ]
+        },
+        "tower_gap_mm": 33.35,
+        "wall": "PASS",
+        "quality": true
+      },
+      "layout_residual_mm": 1.720830827650256e-05
+    },
+    "Pair-03-04": {
+      "replaces": [
+        "03",
+        "04"
+      ],
+      "separate": {
+        "jobs": 2,
+        "seconds": 48631,
+        "grams": 335.95,
+        "tower_g": 71.38,
+        "toolchange_markers": 1230
+      },
+      "paired": {
+        "jobs": 1,
+        "seconds": 45554,
+        "grams": 335.19,
+        "tower_g": 70.88,
+        "toolchange_markers": 1178
+      },
+      "saved": {
+        "jobs": 1,
+        "seconds": 3077,
+        "grams": 0.76,
+        "tower_g": 0.5,
+        "toolchange_markers": 52
+      },
+      "project_sha256": "4e22b80535acdf2441b209563d42414a2a6f8dc3fdf6fdbffc44d53c87c291eb",
+      "gcode_sha256": "96fda1a20914134b74af402e31bb1dea607db83262e89d5edc53560d40ed1a72",
+      "wall_result": "PASS",
+      "max_wall_air_mm": 0.71859843,
+      "max_bridge_mm": 9.89551307,
+      "screen": {
+        "settings": "identical",
+        "marks": {
+          "13W": [
+            44,
+            44,
+            44,
+            0.9766
+          ],
+          "13G": [
+            10,
+            10,
+            10,
+            0.9864
+          ],
+          "41G": [
+            60,
+            60,
+            60,
+            0.9639
+          ]
+        },
+        "tower_gap_mm": 29.18,
+        "wall": "PASS",
+        "quality": true
+      },
+      "layout_residual_mm": 1.9056839640774414e-05
+    },
+    "Pair-03-05": {
+      "replaces": [
+        "03",
+        "05"
+      ],
+      "separate": {
+        "jobs": 2,
+        "seconds": 46028,
+        "grams": 351.34,
+        "tower_g": 77.06,
+        "toolchange_markers": 1372
+      },
+      "paired": {
+        "jobs": 1,
+        "seconds": 44554,
+        "grams": 355.19,
+        "tower_g": 81.37,
+        "toolchange_markers": 1437
+      },
+      "saved": {
+        "jobs": 1,
+        "seconds": 1474,
+        "grams": -3.85,
+        "tower_g": -4.31,
+        "toolchange_markers": -65
+      },
+      "project_sha256": "1a99c3d7f6b5e58319755d9c2ede2bc333d5a4a7dd3d3f68ff1fb9c6132292cd",
+      "gcode_sha256": "ab89b2a03ba169471fbdd5bd582ef4e33f2c6469a46cc7cd729f18454e932837",
+      "wall_result": "FAIL",
+      "max_wall_air_mm": 1.35560705,
+      "max_bridge_mm": 9.52137165,
+      "screen": {
+        "settings": "identical",
+        "marks": {
+          "13W": [
+            44,
+            44,
+            44,
+            0.9766
+          ],
+          "13G": [
+            10,
+            10,
+            10,
+            0.9864
+          ],
+          "62W": [
+            24,
+            24,
+            24,
+            0.9878
+          ],
+          "62G": [
+            1,
+            1,
+            1,
+            0.996
+          ]
+        },
+        "tower_gap_mm": 29.18,
+        "wall": "FAIL",
+        "quality": false
+      }
+    },
+    "Pair-04-05": {
+      "replaces": [
+        "04",
+        "05"
+      ],
+      "separate": {
+        "jobs": 2,
+        "seconds": 48629,
+        "grams": 338.9,
+        "tower_g": 94.2,
+        "toolchange_markers": 1610
+      },
+      "paired": {
+        "jobs": 1,
+        "seconds": 46642,
+        "grams": 338.51,
+        "tower_g": 93.72,
+        "toolchange_markers": 1655
+      },
+      "saved": {
+        "jobs": 1,
+        "seconds": 1987,
+        "grams": 0.39,
+        "tower_g": 0.48,
+        "toolchange_markers": -45
+      },
+      "project_sha256": "e3553a04d2f9578093f067570da2aa28502bf3eb9470c9bd8fef944deef3b1e9",
+      "gcode_sha256": "afedff777b61431007f88bb25b63f2f3a21b938a48599f1f981a64d96e2c07c6",
+      "wall_result": "PASS",
+      "max_wall_air_mm": 0.71859843,
+      "max_bridge_mm": 5.29773221,
+      "screen": {
+        "settings": "identical",
+        "marks": {
+          "41G": [
+            60,
+            60,
+            60,
+            0.9639
+          ],
+          "62W": [
+            24,
+            24,
+            24,
+            0.9877
+          ],
+          "62G": [
+            1,
+            1,
+            1,
+            0.9963
+          ]
+        },
+        "tower_gap_mm": 29.18,
+        "wall": "PASS",
+        "quality": true
+      }
+    }
+  }
+}

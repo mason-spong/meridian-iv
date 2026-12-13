@@ -1,0 +1,42 @@
+[
+  {
+    "part": "13-Handwheel",
+    "file": "solids/13-Handwheel-N.stl",
+    "color": "N"
+  },
+  {
+    "part": "13-Handwheel",
+    "file": "solids/13-Handwheel-K.stl",
+    "color": "K"
+  },
+  {
+    "part": "13-Handwheel",
+    "file": "solids/13-Handwheel-G.stl",
+    "color": "G"
+  },
+  {
+    "part": "13-Handwheel",
+    "file": "solids/13-Handwheel-B.stl",
+    "color": "B"
+  },
+  {
+    "part": "13-Handwheel",
+    "file": "solids/13-Handwheel-W.stl",
+    "color": "W"
+  },
+  {
+    "part": "125-Counterpoise",
+    "file": "solids/125-Counterpoise-N.stl",
+    "color": "N"
+  },
+  {
+    "part": "125-Counterpoise",
+    "file": "solids/125-Counterpoise-K.stl",
+    "color": "K"
+  },
+  {
+    "part": "125-Counterpoise",
+    "file": "solids/125-Counterpoise-G.stl",
+    "color": "G"
+  }
+]

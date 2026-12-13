@@ -1,0 +1,51 @@
+{
+  "scope": "Browser sampling of transfer.js after initial release. Min is the least separating-axis gap between enclosing boxes, including the key and wax. MinFloor is clearance above the desk or ahead of the front edge. Dimensions in mm. No continuous collision guarantee.",
+  "paths_sha256": "737489ed5cb12a5e12e98a0d7eefd32a5c8c3880aa2c2388cdc91b3c960f12e3",
+  "runs": [
+    {
+      "mode": 0,
+      "parts": 65,
+      "samples": 1601,
+      "min": 3.809315917968746,
+      "closest": [
+        43,
+        1,
+        30
+      ],
+      "minFloor": 0.7199999999998912,
+      "maxStart": 2.842170943040401e-14,
+      "maxEnd": 2.428351918216984e-13,
+      "configuration": "25 mm desk, parked key, centered"
+    },
+    {
+      "mode": 1,
+      "parts": 65,
+      "samples": 1601,
+      "min": 3.809315917968746,
+      "closest": [
+        43,
+        1,
+        30
+      ],
+      "minFloor": 0.7199999999998912,
+      "maxStart": 5.684341886080802e-14,
+      "maxEnd": 2.4221718197332137e-13,
+      "configuration": "45 mm desk, key fitted, right limit"
+    },
+    {
+      "mode": 2,
+      "parts": 59,
+      "samples": 1601,
+      "min": 2.6888461691621046,
+      "closest": [
+        99,
+        62,
+        408
+      ],
+      "minFloor": 0.7199999999998912,
+      "maxStart": 5.684341886080802e-14,
+      "maxEnd": 2.428351918216984e-13,
+      "configuration": "15 mm desk, socket covers, left limit"
+    }
+  ]
+}

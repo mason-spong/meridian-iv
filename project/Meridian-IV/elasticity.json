@@ -1,0 +1,368 @@
+{
+  "scope": "Isolated ideal elastic members. Hypothetical loads and moduli only. mm, MPa, N. No stress or load rating, creep, joint motion, spreading of local contact, layer effects or chip formation.",
+  "tool_sha": "93a539c6f22ec2077ad1d8116d30856173acdac3b1474bca271b772728defd6a",
+  "cases": [
+    {
+      "setback": 0.05,
+      "force": 0.1,
+      "E": 500,
+      "vertical_bending_mm": 0.0006304695590791421,
+      "side_bending_mm": 0.0022435946813508744,
+      "axial_shortening_mm": 0.00025035677772862914
+    },
+    {
+      "setback": 0.05,
+      "force": 0.1,
+      "E": 1500,
+      "vertical_bending_mm": 0.00021015651969304736,
+      "side_bending_mm": 0.0007478648937836248,
+      "axial_shortening_mm": 8.345225924287638e-05
+    },
+    {
+      "setback": 0.05,
+      "force": 0.1,
+      "E": 3000,
+      "vertical_bending_mm": 0.00010507825984652368,
+      "side_bending_mm": 0.0003739324468918124,
+      "axial_shortening_mm": 4.172612962143819e-05
+    },
+    {
+      "setback": 0.05,
+      "force": 0.5,
+      "E": 500,
+      "vertical_bending_mm": 0.00315234779539571,
+      "side_bending_mm": 0.01121797340675437,
+      "axial_shortening_mm": 0.0012517838886431456
+    },
+    {
+      "setback": 0.05,
+      "force": 0.5,
+      "E": 1500,
+      "vertical_bending_mm": 0.0010507825984652367,
+      "side_bending_mm": 0.0037393244689181235,
+      "axial_shortening_mm": 0.00041726129621438184
+    },
+    {
+      "setback": 0.05,
+      "force": 0.5,
+      "E": 3000,
+      "vertical_bending_mm": 0.0005253912992326183,
+      "side_bending_mm": 0.0018696622344590618,
+      "axial_shortening_mm": 0.00020863064810719092
+    },
+    {
+      "setback": 0.05,
+      "force": 1,
+      "E": 500,
+      "vertical_bending_mm": 0.00630469559079142,
+      "side_bending_mm": 0.02243594681350874,
+      "axial_shortening_mm": 0.0025035677772862913
+    },
+    {
+      "setback": 0.05,
+      "force": 1,
+      "E": 1500,
+      "vertical_bending_mm": 0.0021015651969304733,
+      "side_bending_mm": 0.007478648937836247,
+      "axial_shortening_mm": 0.0008345225924287637
+    },
+    {
+      "setback": 0.05,
+      "force": 1,
+      "E": 3000,
+      "vertical_bending_mm": 0.0010507825984652367,
+      "side_bending_mm": 0.0037393244689181235,
+      "axial_shortening_mm": 0.00041726129621438184
+    },
+    {
+      "setback": 0.1,
+      "force": 0.1,
+      "E": 500,
+      "vertical_bending_mm": 0.0005835599807339558,
+      "side_bending_mm": 0.0021519550366811313,
+      "axial_shortening_mm": 0.00021689650290839568
+    },
+    {
+      "setback": 0.1,
+      "force": 0.1,
+      "E": 1500,
+      "vertical_bending_mm": 0.00019451999357798528,
+      "side_bending_mm": 0.0007173183455603772,
+      "axial_shortening_mm": 7.229883430279856e-05
+    },
+    {
+      "setback": 0.1,
+      "force": 0.1,
+      "E": 3000,
+      "vertical_bending_mm": 9.725999678899264e-05,
+      "side_bending_mm": 0.0003586591727801886,
+      "axial_shortening_mm": 3.614941715139928e-05
+    },
+    {
+      "setback": 0.1,
+      "force": 0.5,
+      "E": 500,
+      "vertical_bending_mm": 0.0029177999036697796,
+      "side_bending_mm": 0.010759775183405658,
+      "axial_shortening_mm": 0.0010844825145419784
+    },
+    {
+      "setback": 0.1,
+      "force": 0.5,
+      "E": 1500,
+      "vertical_bending_mm": 0.0009725999678899265,
+      "side_bending_mm": 0.003586591727801886,
+      "axial_shortening_mm": 0.00036149417151399275
+    },
+    {
+      "setback": 0.1,
+      "force": 0.5,
+      "E": 3000,
+      "vertical_bending_mm": 0.00048629998394496325,
+      "side_bending_mm": 0.001793295863900943,
+      "axial_shortening_mm": 0.00018074708575699638
+    },
+    {
+      "setback": 0.1,
+      "force": 1,
+      "E": 500,
+      "vertical_bending_mm": 0.005835599807339559,
+      "side_bending_mm": 0.021519550366811316,
+      "axial_shortening_mm": 0.0021689650290839567
+    },
+    {
+      "setback": 0.1,
+      "force": 1,
+      "E": 1500,
+      "vertical_bending_mm": 0.001945199935779853,
+      "side_bending_mm": 0.007173183455603772,
+      "axial_shortening_mm": 0.0007229883430279855
+    },
+    {
+      "setback": 0.1,
+      "force": 1,
+      "E": 3000,
+      "vertical_bending_mm": 0.0009725999678899265,
+      "side_bending_mm": 0.003586591727801886,
+      "axial_shortening_mm": 0.00036149417151399275
+    },
+    {
+      "setback": 0.2,
+      "force": 0.1,
+      "E": 500,
+      "vertical_bending_mm": 0.0005324302568189062,
+      "side_bending_mm": 0.001983921085021361,
+      "axial_shortening_mm": 0.00018539021968416028
+    },
+    {
+      "setback": 0.2,
+      "force": 0.1,
+      "E": 1500,
+      "vertical_bending_mm": 0.00017747675227296872,
+      "side_bending_mm": 0.0006613070283404537,
+      "axial_shortening_mm": 6.179673989472009e-05
+    },
+    {
+      "setback": 0.2,
+      "force": 0.1,
+      "E": 3000,
+      "vertical_bending_mm": 8.873837613648436e-05,
+      "side_bending_mm": 0.00033065351417022683,
+      "axial_shortening_mm": 3.0898369947360047e-05
+    },
+    {
+      "setback": 0.2,
+      "force": 0.5,
+      "E": 500,
+      "vertical_bending_mm": 0.0026621512840945306,
+      "side_bending_mm": 0.009919605425106804,
+      "axial_shortening_mm": 0.0009269510984208013
+    },
+    {
+      "setback": 0.2,
+      "force": 0.5,
+      "E": 1500,
+      "vertical_bending_mm": 0.0008873837613648436,
+      "side_bending_mm": 0.0033065351417022677,
+      "axial_shortening_mm": 0.00030898369947360044
+    },
+    {
+      "setback": 0.2,
+      "force": 0.5,
+      "E": 3000,
+      "vertical_bending_mm": 0.0004436918806824218,
+      "side_bending_mm": 0.0016532675708511339,
+      "axial_shortening_mm": 0.00015449184973680022
+    },
+    {
+      "setback": 0.2,
+      "force": 1,
+      "E": 500,
+      "vertical_bending_mm": 0.005324302568189061,
+      "side_bending_mm": 0.019839210850213607,
+      "axial_shortening_mm": 0.0018539021968416026
+    },
+    {
+      "setback": 0.2,
+      "force": 1,
+      "E": 1500,
+      "vertical_bending_mm": 0.0017747675227296872,
+      "side_bending_mm": 0.0066130702834045355,
+      "axial_shortening_mm": 0.0006179673989472009
+    },
+    {
+      "setback": 0.2,
+      "force": 1,
+      "E": 3000,
+      "vertical_bending_mm": 0.0008873837613648436,
+      "side_bending_mm": 0.0033065351417022677,
+      "axial_shortening_mm": 0.00030898369947360044
+    }
+  ],
+  "wax": [
+    {
+      "span": 72,
+      "offset": 0,
+      "E": 20,
+      "force": 0.5,
+      "blank_mm": 0.008666285390771059,
+      "reel_mm": 0.009148437213435062
+    },
+    {
+      "span": 72,
+      "offset": 0,
+      "E": 100,
+      "force": 0.5,
+      "blank_mm": 0.0017332570781542116,
+      "reel_mm": 0.0018296874426870125
+    },
+    {
+      "span": 72,
+      "offset": 0,
+      "E": 500,
+      "force": 0.5,
+      "blank_mm": 0.00034665141563084236,
+      "reel_mm": 0.00036593748853740247
+    },
+    {
+      "span": 72,
+      "offset": 6,
+      "E": 20,
+      "force": 0.5,
+      "blank_mm": 0.008191512048917212,
+      "reel_mm": 0.008617016890800692
+    },
+    {
+      "span": 72,
+      "offset": 6,
+      "E": 100,
+      "force": 0.5,
+      "blank_mm": 0.0016383024097834425,
+      "reel_mm": 0.0017234033781601385
+    },
+    {
+      "span": 72,
+      "offset": 6,
+      "E": 500,
+      "force": 0.5,
+      "blank_mm": 0.0003276604819566885,
+      "reel_mm": 0.0003446806756320277
+    },
+    {
+      "span": 72,
+      "offset": 14,
+      "E": 20,
+      "force": 0.5,
+      "blank_mm": 0.006243215946334331,
+      "reel_mm": 0.006505824135680877
+    },
+    {
+      "span": 72,
+      "offset": 14,
+      "E": 100,
+      "force": 0.5,
+      "blank_mm": 0.001248643189266866,
+      "reel_mm": 0.0013011648271361754
+    },
+    {
+      "span": 72,
+      "offset": 14,
+      "E": 500,
+      "force": 0.5,
+      "blank_mm": 0.00024972863785337326,
+      "reel_mm": 0.00026023296542723506
+    },
+    {
+      "span": 80,
+      "offset": 0,
+      "E": 20,
+      "force": 0.5,
+      "blank_mm": 0.01188790854217428,
+      "reel_mm": 0.012504013947371542
+    },
+    {
+      "span": 80,
+      "offset": 0,
+      "E": 100,
+      "force": 0.5,
+      "blank_mm": 0.002377581708434856,
+      "reel_mm": 0.0025008027894743083
+    },
+    {
+      "span": 80,
+      "offset": 0,
+      "E": 500,
+      "force": 0.5,
+      "blank_mm": 0.0004755163416869712,
+      "reel_mm": 0.0005001605578948616
+    },
+    {
+      "span": 80,
+      "offset": 6,
+      "E": 20,
+      "force": 0.5,
+      "blank_mm": 0.011358970919646529,
+      "reel_mm": 0.011910978188833157
+    },
+    {
+      "span": 80,
+      "offset": 6,
+      "E": 100,
+      "force": 0.5,
+      "blank_mm": 0.0022717941839293055,
+      "reel_mm": 0.0023821956377666313
+    },
+    {
+      "span": 80,
+      "offset": 6,
+      "E": 500,
+      "force": 0.5,
+      "blank_mm": 0.0004543588367858611,
+      "reel_mm": 0.0004764391275533263
+    },
+    {
+      "span": 80,
+      "offset": 14,
+      "E": 20,
+      "force": 0.5,
+      "blank_mm": 0.009153763916836203,
+      "reel_mm": 0.009517920746405189
+    },
+    {
+      "span": 80,
+      "offset": 14,
+      "E": 100,
+      "force": 0.5,
+      "blank_mm": 0.0018307527833672404,
+      "reel_mm": 0.0019035841492810377
+    },
+    {
+      "span": 80,
+      "offset": 14,
+      "E": 500,
+      "force": 0.5,
+      "blank_mm": 0.0003661505566734481,
+      "reel_mm": 0.00038071682985620753
+    }
+  ]
+}

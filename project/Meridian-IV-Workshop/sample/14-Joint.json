@@ -1,0 +1,200 @@
+{
+  "source": "sliced.3mf:Metadata/plate_1.gcode",
+  "scope": "nominal layer wall overlap only",
+  "step_mm": 0.1,
+  "min_rest_mm": 0.1,
+  "max_air_mm": 1.0,
+  "settings": {
+    "brim_type": "no_brim",
+    "curr_bed_type": "Textured PEI Plate",
+    "elefant_foot_compensation": "0.1",
+    "enable_mixed_color_sublayer": "0",
+    "enable_prime_tower": "1",
+    "enable_support": "0",
+    "extruder_nozzle_volume_type": "Standard,Standard,Standard,Standard,Standard,Standard,Standard,TPU285,Standard",
+    "filament_colour": "#FFFFFF;#000000;#042F56;#5B6579;#E4BD68;#A6A9AA",
+    "filament_diameter": "1.75,1.75,1.75,1.75,1.75,1.75",
+    "filament_is_mixed": "0,0,0,0,0,0",
+    "filament_nozzle_map": "0,4,3,2,1,0",
+    "filament_type": "PLA;PLA;PLA;PLA;PLA;PLA",
+    "initial_layer_infill_line_width": "0.45",
+    "initial_layer_line_width": "0.42",
+    "initial_layer_print_height": "0.2",
+    "initial_layer_speed": "50,50",
+    "layer_height": "0.2",
+    "minimum_sparse_infill_area": "15",
+    "outer_wall_speed": "60,60",
+    "print_sequence": "by layer",
+    "print_settings_id": "0.20mm Standard @BBL H3C",
+    "printer_model": "Bambu Lab H3C",
+    "printer_settings_id": "Bambu Lab H3C 0.4 nozzle",
+    "seam_position": "aligned",
+    "sparse_infill_density": "45%",
+    "textured_plate_temp": "55,55,55,55,55,55",
+    "textured_plate_temp_initial_layer": "55,55,55,55,55,55",
+    "wall_generator": "arachne",
+    "wall_loops": "6"
+  },
+  "studio": "02.09.02.65",
+  "time": "3h 1m 39s",
+  "declared_layers": 140,
+  "grams": 82.48,
+  "gcode_sha256": "cd954b72f615de381c8c93ef8abec38b77b77f0543a784e49ae3643984c05007",
+  "box": null,
+  "tool_layers": {},
+  "layers": 140,
+  "wall_result": "PASS",
+  "longest_wall_mm": 0.69742105,
+  "wall_failures": 0,
+  "worst_walls": [
+    [
+      0.69742105,
+      2.8,
+      145.55,
+      117.72,
+      "Inner wall"
+    ],
+    [
+      0.69742105,
+      2.8,
+      138.57,
+      117.72,
+      "Inner wall"
+    ],
+    [
+      0.69742105,
+      2.8,
+      133.89,
+      117.72,
+      "Inner wall"
+    ],
+    [
+      0.69742105,
+      2.8,
+      131.6,
+      117.72,
+      "Inner wall"
+    ],
+    [
+      0.69703125,
+      2.8,
+      147.43,
+      118.13,
+      "Inner wall"
+    ],
+    [
+      0.69703125,
+      2.8,
+      140.46,
+      118.13,
+      "Inner wall"
+    ],
+    [
+      0.69703125,
+      2.8,
+      135.78,
+      118.13,
+      "Inner wall"
+    ],
+    [
+      0.69703125,
+      2.8,
+      128.81,
+      118.13,
+      "Inner wall"
+    ],
+    [
+      0.63965917,
+      19.6,
+      188.09,
+      167.53,
+      "Outer wall"
+    ],
+    [
+      0.63965917,
+      17.2,
+      188.09,
+      167.53,
+      "Outer wall"
+    ]
+  ],
+  "longest_bridge": [
+    [
+      6.85769432,
+      6.0,
+      206.99,
+      171.49,
+      "Bridge"
+    ]
+  ],
+  "run_fields": [
+    "mm",
+    "z",
+    "x",
+    "y",
+    "feature"
+  ],
+  "part_tools": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "part_tool_transitions": 207,
+  "tower_layers": 140,
+  "review": [
+    "initial_layer_line_width 0.42 mm below local 0.20 Standard reference 0.5. Check adhesion.",
+    "initial_layer_infill_line_width 0.45 mm below local 0.20 Standard reference 0.6. Check adhesion.",
+    "Review bridge anchoring and span. Bridges do not decide the wall result.",
+    "Confirm Studio Preview, physical tool assignment, plate and sample results before sending.",
+    "Studio logged 7 warning lines. Inspect studio.log.",
+    "Studio logged 1 error lines. Inspect studio.log."
+  ],
+  "feature_mm": {
+    "Inner wall": 240862.53,
+    "Outer wall": 77455.19,
+    "Bottom surface": 8411.38,
+    "Prime tower": 69902.8,
+    "Internal solid infill": 85279.79,
+    "Sparse infill": 252316.21,
+    "Floating vertical shell": 6943.27,
+    "Bridge": 7111.48,
+    "Gap infill": 46.76,
+    "Top surface": 11577.82
+  },
+  "checker_sha256": "cd967a5b3f3e43f53a0cbaf27baee8ceedd9b0ad4a1c1a501371044313c629a0",
+  "project_sha256": "66385dddc664b2a6b173f3f73da26a2325815cd13f5150f27600f07d1de0c7ab",
+  "project": "14-Joint.3mf",
+  "part_g": 70.8,
+  "other_g": 11.68,
+  "seconds": 10899,
+  "tower_g": 11.44,
+  "tower_percent": 13.9,
+  "toolchange_markers": 207,
+  "by_color_g": {
+    "W": 1.75,
+    "K": 14.52,
+    "N": 54.15,
+    "B": 5.07,
+    "G": 6.99
+  },
+  "boxes": {
+    "150-Seat": {
+      "depth": 125.0,
+      "height": 20.0,
+      "width": 28.0,
+      "x": 188.0,
+      "y": 84.5,
+      "z": 0.0
+    },
+    "151-Crown": {
+      "depth": 62.80000305175781,
+      "height": 28.0,
+      "width": 40.0,
+      "x": 113.0,
+      "y": 114.5999984741211,
+      "z": 0.0
+    }
+  }
+}

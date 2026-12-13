@@ -1,0 +1,197 @@
+{
+  "source": "sliced.3mf:Metadata/plate_1.gcode",
+  "scope": "nominal layer wall overlap only",
+  "step_mm": 0.1,
+  "min_rest_mm": 0.1,
+  "max_air_mm": 1.0,
+  "settings": {
+    "brim_type": "no_brim",
+    "curr_bed_type": "Textured PEI Plate",
+    "elefant_foot_compensation": "0.1",
+    "enable_mixed_color_sublayer": "0",
+    "enable_prime_tower": "1",
+    "enable_support": "0",
+    "extruder_nozzle_volume_type": "Standard,Standard,Standard,Standard,Standard,Standard,Standard,TPU285,Standard",
+    "filament_colour": "#FFFFFF;#000000;#042F56;#5B6579;#E4BD68;#A6A9AA",
+    "filament_diameter": "1.75,1.75,1.75,1.75,1.75,1.75",
+    "filament_is_mixed": "0,0,0,0,0,0",
+    "filament_nozzle_map": "0,3,2,1,0,0",
+    "filament_type": "PLA;PLA;PLA;PLA;PLA;PLA",
+    "initial_layer_infill_line_width": "0.6",
+    "initial_layer_line_width": "0.5",
+    "initial_layer_print_height": "0.2",
+    "initial_layer_speed": "50,50",
+    "layer_height": "0.2",
+    "minimum_sparse_infill_area": "15",
+    "outer_wall_speed": "60,60",
+    "print_sequence": "by layer",
+    "print_settings_id": "0.20mm Standard @BBL H3C",
+    "printer_model": "Bambu Lab H3C",
+    "printer_settings_id": "Bambu Lab H3C 0.4 nozzle",
+    "seam_position": "aligned",
+    "sparse_infill_density": "15%",
+    "textured_plate_temp": "55,55,55,55,55,55",
+    "textured_plate_temp_initial_layer": "55,55,55,55,55,55",
+    "wall_generator": "arachne",
+    "wall_loops": "4"
+  },
+  "studio": "02.09.02.65",
+  "time": "11h 53m 2s",
+  "declared_layers": 350,
+  "grams": 437.65,
+  "gcode_sha256": "d32c092c8e426e7506a012149e56f271888d10845127709c76004513065770f0",
+  "box": null,
+  "layer2_nearest_overlap_mm": 0.0992,
+  "tool_layers": {},
+  "layers": 350,
+  "wall_result": "PASS",
+  "longest_wall_mm": 0.1996016,
+  "wall_failures": 0,
+  "worst_walls": [
+    [
+      0.1996016,
+      69.2,
+      291.21,
+      144.61,
+      "Inner wall"
+    ],
+    [
+      0.1996001,
+      69.2,
+      291.13,
+      173.45,
+      "Inner wall"
+    ],
+    [
+      0.1995758,
+      69.2,
+      281.44,
+      144.03,
+      "Inner wall"
+    ],
+    [
+      0.19701785,
+      69.2,
+      295.74,
+      146.99,
+      "Outer wall"
+    ],
+    [
+      0.19701785,
+      69.2,
+      295.23,
+      146.38,
+      "Outer wall"
+    ],
+    [
+      0.19701785,
+      69.2,
+      268.74,
+      144.01,
+      "Outer wall"
+    ],
+    [
+      0.19701785,
+      69.2,
+      268.13,
+      144.52,
+      "Outer wall"
+    ],
+    [
+      0.19685139,
+      69.2,
+      275.68,
+      144.05,
+      "Outer wall"
+    ],
+    [
+      0.19685139,
+      69.2,
+      275.58,
+      173.92,
+      "Outer wall"
+    ],
+    [
+      0.19680535,
+      69.2,
+      269.35,
+      148.09,
+      "Outer wall"
+    ]
+  ],
+  "longest_bridge": [
+    [
+      4.87550129,
+      49.8,
+      204.96,
+      192.44,
+      "Bridge"
+    ]
+  ],
+  "run_fields": [
+    "mm",
+    "z",
+    "x",
+    "y",
+    "feature"
+  ],
+  "part_tools": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "part_tool_transitions": 1050,
+  "tower_layers": 350,
+  "review": [
+    "Review bridge anchoring and span. Bridges do not decide the wall result.",
+    "Confirm Studio Preview, physical tool assignment, plate and sample results before sending.",
+    "Studio logged 7 warning lines. Inspect studio.log.",
+    "Studio logged 1 error lines. Inspect studio.log."
+  ],
+  "feature_mm": {
+    "Inner wall": 1684337.16,
+    "Outer wall": 841386.62,
+    "Bottom surface": 8311.55,
+    "Prime tower": 259549.43,
+    "Internal solid infill": 71971.04,
+    "Sparse infill": 1170253.03,
+    "Floating vertical shell": 25238.4,
+    "Bridge": 1432.25,
+    "Top surface": 17195.3,
+    "Gap infill": 126.29
+  },
+  "checker_sha256": "cd967a5b3f3e43f53a0cbaf27baee8ceedd9b0ad4a1c1a501371044313c629a0",
+  "project_sha256": "8c48151aae33a377a93b9e1ed6f62bd2d1d8c43377aaf66e06e31660b7e7836c",
+  "project": "02-Stocks.3mf",
+  "part_g": 390.73,
+  "other_g": 46.91,
+  "seconds": 42782,
+  "tower_g": 46.58,
+  "tower_percent": 10.6,
+  "toolchange_markers": 1050,
+  "by_color_g": {
+    "K": 40.09,
+    "N": 120.3,
+    "B": 231.32,
+    "G": 45.94
+  },
+  "boxes": {
+    "10-Headstock": {
+      "depth": 90.0,
+      "height": 70.0,
+      "width": 102.5,
+      "x": 85.75,
+      "y": 114.0,
+      "z": 0.0
+    },
+    "20-Tailstock": {
+      "depth": 90.0,
+      "height": 70.0,
+      "width": 102.5,
+      "x": 200.75,
+      "y": 114.0,
+      "z": 0.0
+    }
+  }
+}

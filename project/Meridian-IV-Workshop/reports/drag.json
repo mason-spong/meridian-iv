@@ -1,0 +1,57 @@
+{
+  "assumptions": "Light cone thrust 1 N, friction .2. Increment at rear journal from 13, 120, 121 and 125 only. Omit journal loads from stock, operator, hub, shaft and dynamic forces. Assumed friction, not measured.",
+  "rotor_g_and_x_mm": [
+    [
+      25.709390588514616,
+      -46.42776748448397
+    ],
+    [
+      25.81957354221693,
+      -26.360454234209712
+    ],
+    [
+      43.3062113428458,
+      -2.7059959938802525
+    ]
+  ],
+  "rear_N": 1.4853881100822846,
+  "gravity_ripple_Nmm": 0.04215028361814452,
+  "scenarios": [
+    {
+      "mu": 0.05,
+      "drag_Nmm": 7.4497716770575995,
+      "no_load_hand_N": 0.18170174822091706,
+      "max_tangential_cut_N": 0.751556024841723
+    },
+    {
+      "mu": 0.1,
+      "drag_Nmm": 8.489543354115199,
+      "no_load_hand_N": 0.20706203302719997,
+      "max_tangential_cut_N": 0.6715735881449846
+    },
+    {
+      "mu": 0.15,
+      "drag_Nmm": 9.529315031172798,
+      "no_load_hand_N": 0.23242231783348288,
+      "max_tangential_cut_N": 0.5915911514482463
+    },
+    {
+      "mu": 0.2,
+      "drag_Nmm": 10.569086708230397,
+      "no_load_hand_N": 0.25778260263976577,
+      "max_tangential_cut_N": 0.5116087147515078
+    },
+    {
+      "mu": 0.25,
+      "drag_Nmm": 11.608858385287995,
+      "no_load_hand_N": 0.28314288744604865,
+      "max_tangential_cut_N": 0.43162627805476955
+    },
+    {
+      "mu": 0.3,
+      "drag_Nmm": 12.648630062345596,
+      "no_load_hand_N": 0.3085031722523316,
+      "max_tangential_cut_N": 0.351643841358031
+    }
+  ]
+}

@@ -1,0 +1,370 @@
+{
+  "source": "sliced.3mf:Metadata/plate_1.gcode",
+  "scope": "nominal layer wall overlap only",
+  "step_mm": 0.1,
+  "min_rest_mm": 0.1,
+  "max_air_mm": 1.0,
+  "settings": {
+    "brim_type": "no_brim",
+    "curr_bed_type": "Textured PEI Plate",
+    "elefant_foot_compensation": "0.1",
+    "enable_mixed_color_sublayer": "0",
+    "enable_prime_tower": "1",
+    "enable_support": "0",
+    "extruder_nozzle_volume_type": "Standard,Standard,Standard,Standard,Standard,Standard,Standard,TPU285,Standard",
+    "filament_colour": "#FFFFFF;#000000;#042F56;#5B6579;#E4BD68;#A6A9AA",
+    "filament_diameter": "1.75,1.75,1.75,1.75,1.75,1.75",
+    "filament_is_mixed": "0,0,0,0,0,0",
+    "filament_nozzle_map": "5,4,3,0,2,1",
+    "filament_type": "PLA;PLA;PLA;PLA;PLA;PLA",
+    "initial_layer_infill_line_width": "0.6",
+    "initial_layer_line_width": "0.5",
+    "initial_layer_print_height": "0.2",
+    "initial_layer_speed": "50,50",
+    "layer_height": "0.2",
+    "minimum_sparse_infill_area": "15",
+    "outer_wall_speed": "60,60",
+    "print_sequence": "by layer",
+    "print_settings_id": "0.20mm Standard @BBL H3C",
+    "printer_model": "Bambu Lab H3C",
+    "printer_settings_id": "Bambu Lab H3C 0.4 nozzle",
+    "seam_position": "aligned",
+    "sparse_infill_density": "15%",
+    "textured_plate_temp": "55,55,55,55,55,55",
+    "textured_plate_temp_initial_layer": "55,55,55,55,55,55",
+    "wall_generator": "arachne",
+    "wall_loops": "4"
+  },
+  "studio": "02.09.02.65",
+  "time": "12h 39m 14s",
+  "declared_layers": 1140,
+  "grams": 335.19,
+  "gcode_sha256": "96fda1a20914134b74af402e31bb1dea607db83262e89d5edc53560d40ed1a72",
+  "box": null,
+  "layer2_nearest_overlap_mm": -0.0961,
+  "tool_layers": {},
+  "layers": 1140,
+  "wall_result": "PASS",
+  "longest_wall_mm": 0.71859843,
+  "wall_failures": 0,
+  "worst_walls": [
+    [
+      0.71859843,
+      1.4,
+      216.15,
+      243.08,
+      "Inner wall"
+    ],
+    [
+      0.71723918,
+      1.4,
+      207.92,
+      238.3,
+      "Inner wall"
+    ],
+    [
+      0.71702302,
+      1.4,
+      192.15,
+      284.47,
+      "Inner wall"
+    ],
+    [
+      0.71640326,
+      1.4,
+      183.91,
+      279.69,
+      "Inner wall"
+    ],
+    [
+      0.71344808,
+      1.4,
+      176.11,
+      266.14,
+      "Inner wall"
+    ],
+    [
+      0.71319959,
+      1.4,
+      223.95,
+      256.63,
+      "Inner wall"
+    ],
+    [
+      0.7094509,
+      1.4,
+      183.96,
+      243.05,
+      "Inner wall"
+    ],
+    [
+      0.70938062,
+      1.4,
+      216.11,
+      279.72,
+      "Inner wall"
+    ],
+    [
+      0.62246751,
+      1.4,
+      176.13,
+      256.56,
+      "Inner wall"
+    ],
+    [
+      0.62143304,
+      1.4,
+      223.94,
+      266.21,
+      "Inner wall"
+    ]
+  ],
+  "longest_bridge": [
+    [
+      9.89551307,
+      11.0,
+      179.67,
+      161.02,
+      "Bridge"
+    ]
+  ],
+  "run_fields": [
+    "mm",
+    "z",
+    "x",
+    "y",
+    "feature"
+  ],
+  "part_tools": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "part_tool_transitions": 1178,
+  "tower_layers": 767,
+  "review": [
+    "Review bridge anchoring and span. Bridges do not decide the wall result.",
+    "Confirm Studio Preview, physical tool assignment, plate and sample results before sending.",
+    "Studio logged 28 warning lines. Inspect studio.log.",
+    "Studio logged 1 error lines. Inspect studio.log."
+  ],
+  "feature_mm": {
+    "Outer wall": 560154.68,
+    "Inner wall": 1281150.19,
+    "Bottom surface": 11480.89,
+    "Prime tower": 434938.54,
+    "Internal solid infill": 123222.58,
+    "Sparse infill": 487729.37,
+    "Floating vertical shell": 85084.82,
+    "Top surface": 31588.07,
+    "Bridge": 17844.66,
+    "Gap infill": 470.35,
+    "Overhang wall": 1.34
+  },
+  "checker_sha256": "cd967a5b3f3e43f53a0cbaf27baee8ceedd9b0ad4a1c1a501371044313c629a0",
+  "project_sha256": "4e22b80535acdf2441b209563d42414a2a6f8dc3fdf6fdbffc44d53c87c291eb",
+  "project": "Pair-03-04.3mf",
+  "part_g": 263.96,
+  "other_g": 71.24,
+  "seconds": 45554,
+  "tower_g": 70.88,
+  "tower_percent": 21.1,
+  "toolchange_markers": 1178,
+  "by_color_g": {
+    "W": 6.23,
+    "K": 137.6,
+    "N": 99.09,
+    "B": 33.48,
+    "G": 32.5,
+    "S": 26.29
+  },
+  "boxes": {
+    "13-Handwheel": {
+      "depth": 97.9407958984375,
+      "height": 14.899999618530273,
+      "width": 97.9407958984375,
+      "x": 116.0,
+      "y": 126.5,
+      "z": 0.0
+    },
+    "11-Spindle": {
+      "depth": 37.0,
+      "height": 132.0,
+      "width": 37.0,
+      "x": 234.0028533935547,
+      "y": 236.41439819335938,
+      "z": 0.0
+    },
+    "12-Spur-Arbor": {
+      "depth": 25.400009155273438,
+      "height": 44.0,
+      "width": 25.400001525878906,
+      "x": 175.0634307861328,
+      "y": 48.319244384765625,
+      "z": 0.0
+    },
+    "14-Hub-Nut": {
+      "depth": 31.819255828857422,
+      "height": 18.0,
+      "width": 31.819250106811523,
+      "x": 116.0,
+      "y": 247.3551788330078,
+      "z": 0.0
+    },
+    "17-Jam-Nut": {
+      "depth": 31.819244384765625,
+      "height": 14.0,
+      "width": 31.819244384765625,
+      "x": 175.0634307861328,
+      "y": 7.5,
+      "z": 0.0
+    },
+    "21-Live-Centre": {
+      "depth": 23.0,
+      "height": 14.0,
+      "width": 23.0,
+      "x": 175.0634307861328,
+      "y": 82.71924591064453,
+      "z": 0.0
+    },
+    "22-Quill": {
+      "depth": 53.885650634765625,
+      "height": 153.3000030517578,
+      "width": 54.0,
+      "x": 264.1907958984375,
+      "y": 126.5,
+      "z": -2.5878904352794052e-08
+    },
+    "23-Lock-Ring": {
+      "depth": 33.75785827636719,
+      "height": 18.0,
+      "width": 34.0,
+      "x": 287.25421142578125,
+      "y": 189.38565063476562,
+      "z": 0.0
+    },
+    "52-Way-gib": {
+      "depth": 8.1510009765625,
+      "height": 42.0,
+      "width": 10.800003051757812,
+      "x": 264.1907958984375,
+      "y": 189.38565063476562,
+      "z": 0.0
+    },
+    "53-Index-nut": {
+      "depth": 20.660472869873047,
+      "height": 10.600000381469727,
+      "width": 20.641204833984375,
+      "x": 221.11842346191406,
+      "y": 82.71924591064453,
+      "z": -7.34862837248329e-10
+    },
+    "45-Guide-key": {
+      "depth": 4.914398193359375,
+      "height": 4.913624286651611,
+      "width": 50.06343078613281,
+      "x": 222.9407958984375,
+      "y": 222.5,
+      "z": -3.3258058529384016e-09
+    },
+    "46-Guide-key": {
+      "depth": 4.91438627243042,
+      "height": 4.913624286651611,
+      "width": 50.06342697143555,
+      "x": 116.0,
+      "y": 233.4407958984375,
+      "z": -3.3258058529384016e-09
+    },
+    "44-Cross-way": {
+      "depth": 110.0,
+      "height": 17.0,
+      "width": 24.0,
+      "x": 83.0,
+      "y": 7.5,
+      "z": 0.0
+    },
+    "40-Saddle": {
+      "depth": 95.39999389648438,
+      "height": 34.0,
+      "width": 32.10000228881836,
+      "x": 222.9407958984375,
+      "y": 118.05000305175781,
+      "z": 0.0
+    },
+    "47-Bearing-bolt": {
+      "depth": 8.573654174804688,
+      "height": 40.599998474121094,
+      "width": 9.900001525878906,
+      "x": 116.0,
+      "y": 100.29290008544922,
+      "z": -3.7060548407907845e-08
+    },
+    "48-Bearing-bolt": {
+      "depth": 8.573654174804688,
+      "height": 40.599998474121094,
+      "width": 9.900005340576172,
+      "x": 250.75962829589844,
+      "y": 81.71924591064453,
+      "z": -3.7060548407907845e-08
+    },
+    "49-Bearing-bolt": {
+      "depth": 8.573654174804688,
+      "height": 40.599998474121094,
+      "width": 9.900005340576172,
+      "x": 250.75962829589844,
+      "y": 99.29290008544922,
+      "z": -3.7060548407907845e-08
+    },
+    "50-Bearing-bolt": {
+      "depth": 8.573654174804688,
+      "height": 40.599998474121094,
+      "width": 9.89999771118164,
+      "x": 134.89999389648438,
+      "y": 100.29290008544922,
+      "z": -3.7060548407907845e-08
+    },
+    "54-Thrust-fork": {
+      "depth": 21.199996948242188,
+      "height": 35.0,
+      "width": 5.05499267578125,
+      "x": 207.0634307861328,
+      "y": 82.71924591064453,
+      "z": 0.0
+    },
+    "42-Left-brass": {
+      "depth": 32.0,
+      "height": 26.0,
+      "width": 12.0,
+      "x": 83.0,
+      "y": 126.5,
+      "z": 0.0
+    },
+    "43-Right-brass": {
+      "depth": 32.0,
+      "height": 14.0,
+      "width": 20.600006103515625,
+      "x": 83.0,
+      "y": 167.5,
+      "z": 0.0
+    },
+    "51-Thrust-cap": {
+      "depth": 32.0,
+      "height": 12.0,
+      "width": 20.600006103515625,
+      "x": 83.0,
+      "y": 208.5,
+      "z": 0.0
+    },
+    "41-Longitudinal-feed": {
+      "depth": 49.93941116333008,
+      "height": 228.0,
+      "width": 49.93941879272461,
+      "x": 175.0634307861328,
+      "y": 236.41439819335938,
+      "z": 0.0
+    }
+  }
+}

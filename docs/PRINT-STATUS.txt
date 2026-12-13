@@ -1,0 +1,23 @@
+MERIDIAN IV    /    UNPRINTED PROTOTYPE
+
+This machine has never been 3D printed, assembled or physically tested.
+Every picture of it is a render. The simulation is illustrative. No one has
+confirmed fit, strength, spindle runout, workholding, chip formation or
+safe operation. Software checks cannot establish physical safety.
+
+These editable Bambu Studio projects target the H3C. They contain no
+executable print job. Read the Workshop guide, inspect the complete
+sliced preview and resolve every profile or tool warning before any trial.
+The original Studio logs included T65535 at end processing and TPU285
+diagnostics on the fine profile. No physical result is implied.
+
+01   Start with the three trial plates in order 00, 11 and 07.
+     Keep key 55 and insert 90 from 00. Plate 07 uses the 0.2 mm nozzle.
+     Verify fit and operation on the trials before committing to the body.
+02   Optional 14 checks the bench joint and color. Use it before 01 and 12.
+03   Only after qualification, review 01, 02+05, 03+04, 06, 12 and 13.
+     The paired plates replace the separate 02, 03, 04 and 05 originals.
+     Review stability of upright parts, especially the tall screw on 03+04.
+
+The nine-job estimate excludes 14, setup, troubleshooting and reprints.
+The proposed use is hand power and soft wax only.

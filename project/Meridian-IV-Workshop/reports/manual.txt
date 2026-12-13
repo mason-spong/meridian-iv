@@ -1,0 +1,7 @@
+manual reversal, linkage and angular indexing passed 1 2.4494111067035576
+manual reversal, linkage and angular indexing passed 8 2.4494111067035576
+manual reversal, linkage and angular indexing passed 720 2.4494111067035576
+key, hard bite, recovery, beyond 0.30 mm and live reversal passed
+volume and full circumference passed 0.5 59.3324220697734
+volume and full circumference passed 0 59.3324220697734
+long turn, unlocked manual feed, backlash and direction change passed

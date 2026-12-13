@@ -1,0 +1,7 @@
+* -text
+*.py diff=python
+*.js diff
+*.cjs diff
+*.md diff
+*.html diff
+*.css diff

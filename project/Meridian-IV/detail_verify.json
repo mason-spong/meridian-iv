@@ -1,0 +1,319 @@
+{
+  "scope": "Nominal G-code footprints only. No measured print, optical contrast or material response.",
+  "method": "Round-ended commanded widths. Bed sampled 0.20 and 0.30 mm inside the front face, stacked by layer. Downward faces use the first layer. Coverage is intersection / STL face area. IoU also penalizes excess material.",
+  "criteria": "Screening thresholds only. Require one connected region per feature, matching counters and at least 80% intersection over union per region.",
+  "sources": {
+    "01-Bed": {
+      "plate": "01-Bed",
+      "gcode_sha256": "5bcacc0b568be8ba6967784daa8dfece424bb6cf05d5280020a0a1d4520d1e9b",
+      "tool_by_color": {
+        "W": 0,
+        "K": 1,
+        "N": 2,
+        "B": 3,
+        "G": 4
+      },
+      "nozzle_map": "4,3,2,0,1,0",
+      "profile": "Bambu Lab H3C 0.4 nozzle"
+    },
+    "13-Handwheel": {
+      "plate": "03-Spindle",
+      "gcode_sha256": "85fe01de8af0b1b0501c18fae9e8ce4ed31f49dd35c1adb47a351de1fd611ccf",
+      "tool_by_color": {
+        "W": 0,
+        "K": 1,
+        "N": 2,
+        "B": 3,
+        "G": 4
+      },
+      "nozzle_map": "5,4,3,2,1,0",
+      "profile": "Bambu Lab H3C 0.4 nozzle"
+    },
+    "41-Longitudinal-feed": {
+      "plate": "04-Feed",
+      "gcode_sha256": "109585ace49f1c35ac41a1be5edde389bff47d2f3492cd6ae0882fe035ae3cdd",
+      "tool_by_color": {
+        "K": 1,
+        "N": 2,
+        "G": 4,
+        "S": 5
+      },
+      "nozzle_map": "5,4,3,2,1,0",
+      "profile": "Bambu Lab H3C 0.4 nozzle"
+    },
+    "62-Depth-dial": {
+      "plate": "05-Slide",
+      "gcode_sha256": "5ecb0a6cd9777502de4029d7e5e9be708feb26096012cbb77389ea0f35045e3a",
+      "tool_by_color": {
+        "W": 0,
+        "K": 1,
+        "N": 2,
+        "G": 4
+      },
+      "nozzle_map": "4,0,3,2,1,0",
+      "profile": "Bambu Lab H3C 0.4 nozzle"
+    },
+    "61-Scraper": {
+      "plate": "07-Fine",
+      "gcode_sha256": "5cb9803c419338b2790f472e3d4dde3dc32e0ebdd37ac7248a513a68c0a9e653",
+      "tool_by_color": {
+        "W": 0
+      },
+      "nozzle_map": "8",
+      "profile": "Bambu Lab H3C 0.2 nozzle"
+    }
+  },
+  "palette": {
+    "W": "#FFFFFF",
+    "K": "#000000",
+    "N": "#042F56",
+    "B": "#5B6579",
+    "G": "#E4BD68",
+    "S": "#A6A9AA"
+  },
+  "checks": {
+    "01 at 0.20 mm scale W": {
+      "expected": 46,
+      "observed": 46,
+      "unique_matches": 46,
+      "coverage": 0.9878,
+      "min_coverage": 0.9878,
+      "min_iou": 0.9878,
+      "max_center_error_mm": 0.0,
+      "max_height_error_mm": 0.0
+    },
+    "01 at 0.20 mm scale G": {
+      "expected": 11,
+      "observed": 11,
+      "unique_matches": 11,
+      "coverage": 0.9406,
+      "min_coverage": 0.9406,
+      "min_iou": 0.9406,
+      "max_center_error_mm": 0.0,
+      "max_height_error_mm": 0.0
+    },
+    "01 at 0.20 mm MERIDIAN": {
+      "expected": 8,
+      "observed": 8,
+      "unique_matches": 8,
+      "coverage": 0.9713,
+      "min_coverage": 0.9524,
+      "min_iou": 0.9294,
+      "expected_counters": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "observed_counters": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "glyph_iou": [
+        0.975,
+        0.929,
+        0.96,
+        0.981,
+        0.959,
+        0.982,
+        0.95,
+        0.973
+      ]
+    },
+    "01 at 0.20 mm NO.04": {
+      "expected": 5,
+      "observed": 5,
+      "unique_matches": 5,
+      "coverage": 0.9713,
+      "min_coverage": 0.8781,
+      "min_iou": 0.8186,
+      "expected_counters": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "observed_counters": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "glyph_iou": [
+        0.961,
+        0.946,
+        0.819,
+        0.953,
+        0.942
+      ]
+    },
+    "01 at 0.20 mm enclosed black counters": {
+      "expected": 5,
+      "observed": 5,
+      "unique_matches": 5,
+      "coverage": 0.9887,
+      "min_coverage": 0.9778,
+      "min_iou": 0.9242
+    },
+    "01 at 0.30 mm scale W": {
+      "expected": 46,
+      "observed": 46,
+      "unique_matches": 46,
+      "coverage": 1.0,
+      "min_coverage": 1.0,
+      "min_iou": 1.0,
+      "max_center_error_mm": 0.0,
+      "max_height_error_mm": 0.0
+    },
+    "01 at 0.30 mm scale G": {
+      "expected": 11,
+      "observed": 11,
+      "unique_matches": 11,
+      "coverage": 1.0,
+      "min_coverage": 1.0,
+      "min_iou": 1.0,
+      "max_center_error_mm": 0.0,
+      "max_height_error_mm": 0.0
+    },
+    "01 at 0.30 mm MERIDIAN": {
+      "expected": 8,
+      "observed": 8,
+      "unique_matches": 8,
+      "coverage": 0.9722,
+      "min_coverage": 0.9527,
+      "min_iou": 0.9295,
+      "expected_counters": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "observed_counters": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "glyph_iou": [
+        0.975,
+        0.929,
+        0.96,
+        0.982,
+        0.96,
+        0.982,
+        0.951,
+        0.974
+      ]
+    },
+    "01 at 0.30 mm NO.04": {
+      "expected": 5,
+      "observed": 5,
+      "unique_matches": 5,
+      "coverage": 0.9745,
+      "min_coverage": 0.8805,
+      "min_iou": 0.8204,
+      "expected_counters": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "observed_counters": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "glyph_iou": [
+        0.964,
+        0.948,
+        0.82,
+        0.954,
+        0.943
+      ]
+    },
+    "01 at 0.30 mm enclosed black counters": {
+      "expected": 5,
+      "observed": 5,
+      "unique_matches": 5,
+      "coverage": 0.9893,
+      "min_coverage": 0.9811,
+      "min_iou": 0.9255
+    },
+    "13 W": {
+      "expected": 46,
+      "observed": 46,
+      "unique_matches": 46,
+      "coverage": 0.9772,
+      "min_coverage": 0.9767,
+      "min_iou": 0.9766
+    },
+    "13 G": {
+      "expected": 11,
+      "observed": 11,
+      "unique_matches": 11,
+      "coverage": 0.9868,
+      "min_coverage": 0.9863,
+      "min_iou": 0.9863
+    },
+    "41 G": {
+      "expected": 60,
+      "observed": 60,
+      "unique_matches": 60,
+      "coverage": 0.9749,
+      "min_coverage": 0.9641,
+      "min_iou": 0.964
+    },
+    "62 W": {
+      "expected": 24,
+      "observed": 24,
+      "unique_matches": 24,
+      "coverage": 0.9895,
+      "min_coverage": 0.9878,
+      "min_iou": 0.9878
+    },
+    "62 G": {
+      "expected": 1,
+      "observed": 1,
+      "unique_matches": 1,
+      "coverage": 0.9961,
+      "min_coverage": 0.9961,
+      "min_iou": 0.9959
+    },
+    "61 W final 1 mm": {
+      "expected": 1,
+      "observed": 1,
+      "unique_matches": 1,
+      "coverage": 0.9776,
+      "min_coverage": 0.9776,
+      "min_iou": 0.9776,
+      "front_setback_mm": 0.017,
+      "expected_width_0p2mm_in_mm": 1.4961,
+      "predicted_width_0p2mm_in_mm": 1.468
+    }
+  },
+  "failed": [],
+  "status": "PASS"
+}

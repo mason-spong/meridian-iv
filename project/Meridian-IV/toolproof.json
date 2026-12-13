@@ -1,0 +1,17 @@
+{
+  "90": {
+    "checks": 163,
+    "largest_mm3": 0.0,
+    "edge_beyond_runners_mm": -9.84
+  },
+  "61": {
+    "checks": 163,
+    "largest_mm3": 0.0,
+    "edge_beyond_runners_mm": 0.16
+  },
+  "89": {
+    "checks": 163,
+    "largest_mm3": 0.0,
+    "edge_beyond_runners_mm": 0.16
+  }
+}

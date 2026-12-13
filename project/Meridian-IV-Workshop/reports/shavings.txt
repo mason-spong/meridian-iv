@@ -1,0 +1,56 @@
+{
+  vol: 10.75578134399488,
+  peak: 2,
+  forming: false,
+  falling: 0,
+  slide: 23,
+  base: 0,
+  consumed: 10.75578134399488,
+  visibleVolume: 10.75578134399488,
+  lost: 0,
+  recycled: 0
+}
+Cross slide shavings 6 [ 134.3525390625, -30.46939697265625, 63.97532272338867 ] [ 158.55313110351562, -15.349909210205078, 103.75984191894531 ]
+{
+  vol: 108.39648007652603,
+  peak: 5,
+  forming: false,
+  falling: 0,
+  slide: 387,
+  base: 0,
+  consumed: 108.39648007652603,
+  visibleVolume: 108.39648007652607,
+  lost: 0,
+  recycled: 0
+}
+Cross slide shavings 83 [ 118.11526489257812, -55.57888641357422, 63.2033576965332 ] [ 153.24879455566406, -13.131599807739258, 105.0658950805664 ]
+Amber {
+  forming: false,
+  falling: 0,
+  slide: 81,
+  base: 0,
+  consumed: 18.004999999999995,
+  visibleVolume: 18.004999999999995,
+  lost: 0,
+  recycled: 0
+}
+Ivory {
+  forming: false,
+  falling: 0,
+  slide: 81,
+  base: 0,
+  consumed: 18.004999999999995,
+  visibleVolume: 18.004999999999995,
+  lost: 0,
+  recycled: 0
+}
+Jade {
+  forming: false,
+  falling: 0,
+  slide: 1536,
+  base: 9,
+  consumed: 384.0049999999978,
+  visibleVolume: 342.6308896108766,
+  lost: 0,
+  recycled: 41.374110389121306
+}

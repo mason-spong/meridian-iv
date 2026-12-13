@@ -1,0 +1,86 @@
+[
+  {
+    "part": "55-Dial-key",
+    "color": "G",
+    "file": "layout/55-Dial-key-G.stl",
+    "plate": "00-Check"
+  },
+  {
+    "part": "92-Nut-sample",
+    "color": "N",
+    "file": "layout/92-Nut-sample-N.stl",
+    "plate": "00-Check"
+  },
+  {
+    "part": "93-Thread-sample",
+    "color": "S",
+    "file": "layout/93-Thread-sample-S.stl",
+    "plate": "00-Check"
+  },
+  {
+    "part": "94-Wax-plane",
+    "color": "B",
+    "file": "layout/94-Wax-plane-B.stl",
+    "plate": "00-Check"
+  },
+  {
+    "part": "90-Blunt-insert",
+    "color": "W",
+    "file": "layout/90-Blunt-insert-W.stl",
+    "plate": "00-Check"
+  },
+  {
+    "part": "95-Trial-key",
+    "color": "G",
+    "file": "layout/95-Trial-key-G.stl",
+    "plate": "00-Check"
+  },
+  {
+    "part": "97-Cross-sample",
+    "color": "K",
+    "file": "layout/97-Cross-sample-K.stl",
+    "plate": "00-Check"
+  },
+  {
+    "part": "98-Cross-nut",
+    "color": "N",
+    "file": "layout/98-Cross-nut-N.stl",
+    "plate": "00-Check"
+  },
+  {
+    "part": "00-Witness-block",
+    "color": "K",
+    "file": "layout/00-Witness-block-K.stl",
+    "plate": "00-Check"
+  },
+  {
+    "part": "96-Legend",
+    "color": "K",
+    "file": "layout/96-Legend-K.stl",
+    "plate": "00-Check"
+  },
+  {
+    "part": "96-Legend",
+    "color": "W",
+    "file": "layout/96-Legend-W.stl",
+    "plate": "00-Check"
+  },
+  {
+    "part": "96-Legend",
+    "color": "N",
+    "file": "layout/96-Legend-N.stl",
+    "plate": "00-Check"
+  },
+  {
+    "part": "96-Legend",
+    "color": "G",
+    "file": "layout/96-Legend-G.stl",
+    "plate": "00-Check"
+  },
+  {
+    "part": "96-Legend",
+    "color": "B",
+    "file": "layout/96-Legend-B.stl",
+    "plate": "00-Check"
+  }
+]

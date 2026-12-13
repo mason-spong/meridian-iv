@@ -1,0 +1,619 @@
+Open stand and bare rim revision · refreshed browser sections for play, inspection, both plate views, key transfer, hover, guide, details, desktop journey and presentation. Other sections are earlier baseline runs.
+
+play
+hit 62 [ 821.8252804695607, 544.8690854421877 ]
+hit 17 [ 301.3609646014814, 318.223635096387 ]
+hit 62 [ 821.8252804695607, 544.8690854421877 ]
+ring passed
+hit 62 [ 835.4309229336498, 543.2341592927958 ]
+hit 62 [ 835.4309229336498, 543.2341592927958 ]
+chips {
+  forming: false,
+  falling: 0,
+  slide: 33,
+  rake: 0,
+  base: 151,
+  consumed: 108.39648008475245,
+  visibleVolume: 108.39648008475196,
+  lost: 0,
+  recycled: 0,
+  rootCuts: 10492,
+  fractures: 184,
+  unseated: 0,
+  attached: []
+}
+band passed
+slider, feed rim, phone, focus and shaders passed
+
+
+drag
+crank 360 false false 360.00000000000006  0
+crank -125 false false -125.00002268691173  0
+feed -72 false false -72.0000012  0
+depth 72 true false 7.2  0
+depth -120 false true -120.00004128  0
+crank 360 false false 360.00000000000006  1.17488291511643
+Drag, reversal, fine, touch, angle entry, wax and flush covers passed.
+
+inspect
+Desk
+Blocked
+Play
+Explode
+All
+Crank
+Weight
+Bench390
+Inspect390
+Bench740
+Inspect740
+Bench320
+Inspect320
+PASS · desktop and mobile fit, inspection, isolation, 3D pick, retained cut, appearance, clear spin and recovery
+
+
+plates-view
+open frames 386 peak NDC 0.032287585426645116 first moving [
+  -1.2523707171109641,
+  0.4640448855090572,
+  3.7324061604823,
+  0.0078125,
+  0
+]
+Gallery
+Sweep
+Plates
+Top
+Rim
+["12-Bench",10,11679,[]]
+Plate5
+["13-Controls",3,24733,[]]
+Plate6
+["01-Bed",1,8078,[]]
+["Pair-02-05",12,54759,[]]
+["06-Fasteners",16,4555,[]]
+["07-Fine",4,null,[]]
+Plate4
+["Pair-03-04",23,52762,[]]
+Details
+Building
+Batch
+close frames 400 peak NDC 0.02814571642880963 first moving [
+  -0.5623748335182229,
+  0.44495563834493057,
+  0.8502246092399611,
+  0.9921875,
+  0
+]
+MacroWax
+MacroPLA
+PhonePlates
+Fine
+Small
+Short
+[]
+PASS · 7 print layouts, tower display, macro, entry and exit, zoom restoration, phone
+
+
+gallery
+Gallery
+NarrowPart
+PASS · 3D part pick, orbit, paired 3MF bounds, slider keyboard, plate exit, phone details and links
+
+
+motion
+Release
+Lift
+Disassembled
+Sweep
+Gallery
+Tall
+PASS · reversible transforms, pause, scrub, interrupted motion, plate fade, direct return, part 41
+
+guide
+Guide passed plus 95 links and images
+
+
+camera
+[
+ {
+  "label": "clip",
+  "zoomRange": 0,
+  "peakStepPx": 0,
+  "driftPx": 0,
+  "extent": 0.8974660195155257
+ },
+ {
+  "label": "low",
+  "zoomRange": 0,
+  "peakStepPx": 0,
+  "driftPx": 0,
+  "extent": 0.9194079068551616
+ },
+ {
+  "label": "overhead",
+  "zoomRange": 0,
+  "peakStepPx": 0,
+  "driftPx": 0,
+  "extent": 0.910581454677985
+ },
+ {
+  "label": "end",
+  "zoomRange": 0,
+  "peakStepPx": 0,
+  "driftPx": 0,
+  "extent": 0.9006067962896714
+ },
+ {
+  "label": "clamps",
+  "zoomRange": 0,
+  "peakStepPx": 0,
+  "driftPx": 0,
+  "extent": 0
+ },
+ {
+  "label": "feed",
+  "zoomRange": 0,
+  "peakStepPx": 0,
+  "driftPx": 0,
+  "extent": 0
+ },
+ {
+  "label": "screw focus",
+  "zoomRange": 0,
+  "peakStepPx": 6.935963651548027,
+  "driftPx": 364.9703264544932,
+  "extent": 0
+ }
+]
+PASS · stable camera and framing over 201 positions in each of seven views, forward and reverse playback
+
+ui-check
+Arrow
+PlateArrow
+Toolbar [ 235.671875, 0, false, 0.42, 1 ] [ 251.765625, 0, false, 0.20648437500000122, 1 ] [ 565.265625, 0, true, 0, 0 ]
+PASS · toolbar during return, menus, dropdowns, controls, lists and details across desktop and phone sizes
+
+hover
+depth 62 roll -0.08 1.00 [ 10.554, 21.109, 21.109, 0, -21.109, 0 ]
+crank 13 roll 0.00 1.00 [ 3.997, 7.995, 7.995, 0, -7.995, 0 ]
+feed 41 roll 0.00 -1.00 [ 7.995, 15.99, 15.99, 0, -15.99, 0 ]
+crank 13 roll 0.00 -1.00 [ 4.239, 8.477, 8.477, 0, -8.477, 0 ]
+feed 41 roll 0.00 1.00 [ 8.477, 16.955, 16.955, 0, -16.955, 0 ]
+depth 62 roll -0.00 -1.00 [ 10.554, 21.109, 21.109, 0, -21.109, 0 ]
+PASS · hover, release, rim direction, reversal, off-axis motion, hub crossing and continuous bench fade
+
+
+listen
+quiet
+feed
+depth
+spin
+cut
+cut volume [ 3.4676399571457406, '', true ]
+explode
+still
+return
+mute
+silenced
+quiet 0.14 -Infinity / -Infinity dBFS
+feed 0.53 -25.3 / -43.9 dBFS
+depth 1.53 -35.1 / -54.7 dBFS
+spin 2.38 -27.0 / -41.8 dBFS
+cut 3.90 -24.1 / -39.0 dBFS
+explode 6.34 -28.6 / -47.0 dBFS
+still 12.76 -52.4 / -75.7 dBFS
+return 13.41 -21.4 / -46.6 dBFS
+mute 19.99 -Infinity / -Infinity dBFS
+silenced 20.63 -Infinity / -Infinity dBFS
+PASS · stereo workshop recording, idle, mute, cut and both assembly directions
+
+steady
+Steady crank {
+  repeat: 0.16718734953949999,
+  lag: 4.223166666666667,
+  seconds: 9.024,
+  turns: 8.908732979984343
+}
+PASS · steady turn, rates, mute, resume and stop
+
+touch
+wheel → pinch [ 1.6220533371920816, 0.09069492890959258, 0, 0 ]
+PASS · touch hit targets, angle drag, pinch, part detail, orientation change, layers, sound unlock and saved mute
+
+free
+wax [
+  59.3324220697734,
+  { i: 590, turns: 20.993055555555557, omega: 6.155335478683197 },
+  [
+    [ 98.51963701172123, 112.2170439563425, 12.891779822452257 ],
+    [ 182.5072984713071, -6.849694511997888, 54.719702383670686 ]
+  ],
+  {
+    forming: false,
+    falling: 0,
+    slide: 57,
+    rake: 0,
+    base: 14,
+    consumed: 59.3324220697734,
+    visibleVolume: 59.3324220697734,
+    lost: 0,
+    recycled: 0,
+    rootCuts: 3094,
+    fractures: 71,
+    unseated: 0,
+    attached: []
+  }
+]
+passed · key park & alignment, feed interlock, lock train, hollow cut, gravity, explode and reload
+
+
+contact
+2 [
+  {
+    x: 146,
+    radius: 12.999652779999998,
+    width: 1.05,
+    length: 0.14771407917082696,
+    volume: 0.00031019956625873667,
+    direction: 1
+  }
+]
+8 [
+  {
+    x: 146,
+    radius: 12.998343115391126,
+    width: 1.1500000000000001,
+    length: 2.2024865619268623,
+    volume: 0.005822327309470065,
+    direction: 1
+  }
+]
+22 [
+  {
+    x: 146,
+    radius: 12.994523695391125,
+    width: 1.1500000000000001,
+    length: 8.752271886355238,
+    volume: 0.05824408149433456,
+    direction: 1
+  }
+]
+46 [
+  {
+    x: 146,
+    radius: 12.987445975268143,
+    width: 1.25,
+    length: 9.731650491286663,
+    volume: 0.2291254978782875,
+    direction: 1
+  }
+]
+pile {
+  forming: false,
+  falling: 0,
+  slide: 33,
+  base: 0,
+  consumed: 24.050408579210153,
+  visibleVolume: 24.050408579210167,
+  lost: 0,
+  recycled: 0,
+  rootCuts: 1406,
+  fractures: 33,
+  unseated: 0,
+  attached: []
+}
+release {
+  forming: false,
+  falling: 0,
+  slide: 0,
+  base: 0,
+  consumed: 24.050408579210153,
+  visibleVolume: 0,
+  lost: 24.050408579210167,
+  recycled: 0,
+  rootCuts: 1406,
+  fractures: 33,
+  unseated: 33,
+  attached: []
+}
+passed · chip contact, gravity and support release
+
+details
+feed released -1 -1.8
+feed released 1 -0.2
+passed · key stand, crowns, feed press and release
+
+
+table
+[
+  { photo: true, min: 12.961868105901978, bad: 0 },
+  { photo: false, min: 641.9056318305875, bad: 0 }
+]
+passed · clear tabletop frustum at 960 camera poses
+
+anchors
+1024 540 steady
+1024 600 steady
+390 844 steady
+740 390 steady
+568 320 steady
+passed · anchored feed and depth
+
+journey
+loose 0 0.1 -0.1 false  false false feed 
+align 0 0 -0.1 false  false false feed 
+zero 0 0 0 false  false false depth 
+bind 0 0 0.12 false The edge is pressing into fresh wax. Ease the dial back. true false depth The edge is pressing into fresh wax. Ease the dial back.
+freed 0 0 -0.1 false  false false  
+passed · desktop walkthrough
+
+
+dense
+{
+  forming: false,
+  falling: 0,
+  slide: 613,
+  base: 512,
+  consumed: 679.8768320061671,
+  visibleVolume: 298.9865343062794,
+  lost: 2.1877526516987915,
+  recycled: 378.7025450481576,
+  rootCuts: 88720,
+  fractures: 1854,
+  unseated: 0,
+  attached: []
+}
+{
+  max: 613,
+  mismatch: [],
+  sampling: false,
+  state: {
+    forming: false,
+    falling: 0,
+    slide: 0,
+    base: 28,
+    consumed: 679.8768320061671,
+    visibleVolume: 5.583631316924831,
+    lost: 295.5906556410532,
+    recycled: 378.7025450481576,
+    rootCuts: 88720,
+    fractures: 1854,
+    unseated: 1097,
+    attached: []
+  }
+}
+
+rendercheck
+{"view":"Orbit","size":[1280,800],"median":16.699999999999818,"p95":16.800000000000182,"fps":60,"elapsed":1334}
+{"view":"Cut","size":[1280,800],"median":16.699999999999818,"p95":16.800000000000182,"fps":60,"elapsed":1331}
+passed · render orbit, tool, wax, layer and detail views
+
+presentation
+Meridian
+Overhead
+Tooling
+Inlay
+Spindle
+passed · presentation
+
+
+offline
+passed · offline standalone viewer, camera PNG, turning and plates with zero remote requests
+
+reviewed
+manual reversal, linkage and angular indexing passed 1 2.4494111067035576
+manual reversal, linkage and angular indexing passed 8 2.4494111067035576
+manual reversal, linkage and angular indexing passed 720 2.4494111067035576
+key, hard bite, recovery, beyond 0.30 mm and live reversal passed
+volume and full circumference passed 0.5 59.3324220697734
+volume and full circumference passed 0 59.3324220697734
+long turn, unlocked manual feed, backlash and direction change passed
+Scripts "build/three.js" and "build/three.min.js" are deprecated with r150+, and will be removed with r160. Please use ES Modules or alternatives: https://threejs.org/docs/index.html#manual/en/introduction/Installation
+{
+  vol: 10.755781352443742,
+  peak: 2,
+  forming: false,
+  falling: 0,
+  slide: 14,
+  base: 3,
+  consumed: 10.755781352443742,
+  visibleVolume: 10.755781352443746,
+  lost: 0,
+  recycled: 0,
+  rootCuts: 736,
+  fractures: 17,
+  unseated: 0,
+  attached: []
+}
+Cross slide shavings 7 [ 137.4729461669922, -28.86836471557617, 64.00910186767578 ] [ 157.2342529296875, -6.006636047363282, 102.16935729980469 ]
+Bed and desktop shavings 0 [ 85.42520904541016, -54.14473342895508, 20.010000228881836 ] [ 105.85411071777344, 5.613160133361816, 22.940462112426758 ]
+{
+  vol: 108.3964800849749,
+  peak: 2,
+  forming: false,
+  falling: 0,
+  slide: 44,
+  base: 137,
+  consumed: 108.3964800849749,
+  visibleVolume: 107.74194451155698,
+  lost: 0.6545355734173366,
+  recycled: 0,
+  rootCuts: 10447,
+  fractures: 182,
+  unseated: 0,
+  attached: []
+}
+Cross slide shavings 7 [ 123.95286560058594, -64.29585113525391, 63.9981803894043 ] [ 154.44793701171875, -6.006636047363282, 102.16935729980469 ]
+Bed and desktop shavings 0 [ 3.3741607666015625, -56.81022644042969, 19.97804069519043 ] [ 192.3021697998047, 54.497318267822266, 41.137359619140625 ]
+Amber {
+  forming: false,
+  falling: 0,
+  slide: 24,
+  base: 22,
+  consumed: 18.004999999999995,
+  visibleVolume: 18.005,
+  lost: 0,
+  recycled: 0,
+  rootCuts: 46,
+  fractures: 46,
+  unseated: 0,
+  attached: []
+}
+Ivory {
+  forming: false,
+  falling: 0,
+  slide: 31,
+  base: 15,
+  consumed: 18.004999999999995,
+  visibleVolume: 18.004999999999995,
+  lost: 0,
+  recycled: 0,
+  rootCuts: 46,
+  fractures: 46,
+  unseated: 0,
+  attached: []
+}
+Jade {
+  forming: false,
+  falling: 0,
+  slide: 444,
+  base: 512,
+  consumed: 384.0049999999978,
+  visibleVolume: 329.59655952611564,
+  lost: 5.703785025498556,
+  recycled: 48.70465544838553,
+  rootCuts: 1093,
+  fractures: 1093,
+  unseated: 0,
+  attached: []
+}
+Scripts "build/three.js" and "build/three.min.js" are deprecated with r150+, and will be removed with r160. Please use ES Modules or alternatives: https://threejs.org/docs/index.html#manual/en/introduction/Installation
+formed 1 [
+  {
+    x: 146,
+    radius: 12.975987555268143,
+    width: 1.25,
+    length: 0.8924400957252958,
+    volume: 0.05102939805632416,
+    direction: 1
+  }
+]
+edge Float32Array(18) [
+              145.375, -12.986433029174805,
+                  100,                 146,
+  -12.975000381469727,                 100,
+              146.625, -12.986433029174805,
+                  100,             145.375,
+                  -13,                 100,
+                  146,                 -13,
+                  100,             146.625,
+                  -13,                 100
+]
+formed -1 [
+  {
+    x: 146,
+    radius: 12.975987555268143,
+    width: 1.25,
+    length: 0.5949600638168638,
+    volume: 0.03401959870421611,
+    direction: -1
+  }
+]
+edge Float32Array(18) [
+              145.375, -12.986433029174805,
+                  100,                 146,
+  -12.975000381469727,                 100,
+              146.625, -12.986433029174805,
+                  100,             145.375,
+                  -13,                 100,
+                  146,                 -13,
+                  100,             146.625,
+                  -13,                 100
+]
+side -1 -0.66 [
+  {
+    x: 144.8,
+    radius: 12.91529214397407,
+    width: 0.35000000000000003,
+    length: 1.1014680385863196,
+    volume: 0.03892538528098815,
+    direction: 1
+  }
+]
+unseated {
+  forming: false,
+  falling: 0,
+  slide: 0,
+  base: 0,
+  consumed: 15.375965824911624,
+  visibleVolume: 0,
+  lost: 15.375965824911631,
+  recycled: 0,
+  rootCuts: 1266,
+  fractures: 29,
+  unseated: 29,
+  attached: []
+} 12
+side 1 0.46 [
+  {
+    x: 147,
+    radius: 12.915292143974069,
+    width: 0.35000000000000003,
+    length: 8.390993635278777,
+    volume: 0.29197016521776853,
+    direction: 1
+  }
+]
+unseated {
+  forming: false,
+  falling: 0,
+  slide: 0,
+  base: 0,
+  consumed: 13.74535433042237,
+  visibleVolume: 0,
+  lost: 13.745354330422364,
+  recycled: 0,
+  rootCuts: 1106,
+  fractures: 26,
+  unseated: 26,
+  attached: []
+} 8
+dual roots {
+  forming: true,
+  falling: 0,
+  slide: 0,
+  base: 0,
+  consumed: 0.006668917823202722,
+  visibleVolume: 0.006668917823202723,
+  lost: 0,
+  recycled: 0,
+  rootCuts: 2,
+  fractures: 0,
+  unseated: 0,
+  attached: [
+    {
+      x: 145.525,
+      radius: 12.982057406808634,
+      width: 0.30000000000000004,
+      length: 0.2975428070461842,
+      volume: 0.003051061074308782,
+      direction: 1
+    },
+    {
+      x: 146.45,
+      radius: 12.981763491550256,
+      width: 0.35000000000000003,
+      length: 0.29754088481008545,
+      volume: 0.0036178567488939404,
+      direction: 1
+    }
+  ]
+}
+passed bonded root, release, side feed, reverse, dual roots, kinetic wake and volume conservation
+passed two 54 mm passes, recycling, pile release and reset, peak in flight 1097
+passed 18 complete projects with 3 diameters and 2 feed fits
+passed 57600 control changes · 2151 jammed samples · 36 combinations of diameter, wax, play and core
+
+lockcheck
+linkage samples 145 peak overlap 1.6236858718640993e-13 bad 0 []

@@ -1,0 +1,190 @@
+{
+  "source": "sliced.3mf:Metadata/plate_1.gcode",
+  "scope": "nominal layer wall overlap only",
+  "step_mm": 0.1,
+  "min_rest_mm": 0.1,
+  "max_air_mm": 1.0,
+  "settings": {
+    "brim_type": "no_brim",
+    "curr_bed_type": "Textured PEI Plate",
+    "elefant_foot_compensation": "0.15",
+    "enable_mixed_color_sublayer": "0",
+    "enable_prime_tower": "1",
+    "enable_support": "0",
+    "extruder_nozzle_volume_type": "Standard,Standard,Standard,Standard,Standard,Standard,Standard,TPU285,Standard",
+    "filament_colour": "#FFFFFF;#000000;#042F56;#5B6579;#E4BD68;#A6A9AA",
+    "filament_diameter": "1.75,1.75,1.75,1.75,1.75,1.75",
+    "filament_is_mixed": "0,0,0,0,0,0",
+    "filament_nozzle_map": "4,3,2,0,1,0",
+    "filament_type": "PLA;PLA;PLA;PLA;PLA;PLA",
+    "initial_layer_infill_line_width": "0.6",
+    "initial_layer_line_width": "0.5",
+    "initial_layer_print_height": "0.2",
+    "initial_layer_speed": "50,50",
+    "layer_height": "0.2",
+    "minimum_sparse_infill_area": "15",
+    "outer_wall_speed": "60,60",
+    "print_sequence": "by layer",
+    "print_settings_id": "0.20mm Standard @BBL H3C",
+    "printer_model": "Bambu Lab H3C",
+    "printer_settings_id": "Bambu Lab H3C 0.4 nozzle",
+    "seam_position": "aligned",
+    "sparse_infill_density": "15%",
+    "textured_plate_temp": "55,55,55,55,55,55",
+    "textured_plate_temp_initial_layer": "55,55,55,55,55,55",
+    "wall_generator": "arachne",
+    "wall_loops": "4"
+  },
+  "studio": "02.09.02.65",
+  "time": "6h 29m 39s",
+  "declared_layers": 192,
+  "grams": 337.95,
+  "gcode_sha256": "6949ebfdf882b3bbf34a8a9c108cc24bb0dde733dcab2c7d9a28d8742f7b6ad8",
+  "box": null,
+  "tool_layers": {},
+  "layers": 192,
+  "wall_result": "PASS",
+  "longest_wall_mm": 0.256,
+  "wall_failures": 0,
+  "worst_walls": [
+    [
+      0.256,
+      10.0,
+      238.4,
+      56.53,
+      "Inner wall"
+    ],
+    [
+      0.1999657,
+      2.6,
+      226.34,
+      299.29,
+      "Outer wall"
+    ],
+    [
+      0.1999657,
+      2.6,
+      224.04,
+      299.29,
+      "Outer wall"
+    ],
+    [
+      0.1999657,
+      2.6,
+      221.74,
+      299.29,
+      "Outer wall"
+    ],
+    [
+      0.1999657,
+      2.6,
+      219.44,
+      299.29,
+      "Outer wall"
+    ],
+    [
+      0.19990622,
+      7.2,
+      236.79,
+      207.65,
+      "Inner wall"
+    ],
+    [
+      0.19990622,
+      7.2,
+      236.79,
+      94.1,
+      "Inner wall"
+    ],
+    [
+      0.1976,
+      2.6,
+      229.78,
+      299.29,
+      "Outer wall"
+    ],
+    [
+      0.19025,
+      9.6,
+      238.4,
+      245.82,
+      "Inner wall"
+    ],
+    [
+      0.163,
+      12.6,
+      238.4,
+      56.59,
+      "Inner wall"
+    ]
+  ],
+  "longest_bridge": [
+    [
+      6.59272082,
+      7.4,
+      208.61,
+      37.28,
+      "Bridge"
+    ]
+  ],
+  "run_fields": [
+    "mm",
+    "z",
+    "x",
+    "y",
+    "feature"
+  ],
+  "part_tools": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "part_tool_transitions": 182,
+  "tower_layers": 101,
+  "review": [
+    "Review bridge anchoring and span. Bridges do not decide the wall result.",
+    "Confirm Studio Preview, physical tool assignment, plate and sample results before sending.",
+    "Studio logged 6 warning lines. Inspect studio.log.",
+    "Studio logged 1 error lines. Inspect studio.log."
+  ],
+  "feature_mm": {
+    "Prime tower": 58429.96,
+    "Inner wall": 485543.94,
+    "Outer wall": 180167.95,
+    "Bottom surface": 60379.45,
+    "Internal solid infill": 484435.32,
+    "Sparse infill": 1785628.77,
+    "Floating vertical shell": 27503.65,
+    "Bridge": 80520.88,
+    "Top surface": 99754.97,
+    "Gap infill": 65.44
+  },
+  "checker_sha256": "cd967a5b3f3e43f53a0cbaf27baee8ceedd9b0ad4a1c1a501371044313c629a0",
+  "project_sha256": "e0594183d72100310901a9ea09e549214cda90cd35363bbf78f000778552dc50",
+  "project": "01-Bed.3mf",
+  "part_g": 328.1,
+  "other_g": 9.85,
+  "seconds": 23379,
+  "tower_g": 9.76,
+  "tower_percent": 2.9,
+  "toolchange_markers": 182,
+  "by_color_g": {
+    "W": 23.44,
+    "K": 122.9,
+    "N": 110.46,
+    "B": 41.35,
+    "G": 39.8
+  },
+  "boxes": {
+    "01-Bed": {
+      "depth": 305.0,
+      "height": 38.400001525878906,
+      "width": 130.0,
+      "x": 109.0,
+      "y": 7.5,
+      "z": 0.0
+    }
+  }
+}

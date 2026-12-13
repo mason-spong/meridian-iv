@@ -1,0 +1,97 @@
+{
+  "mass_g": 1494.79917,
+  "centroid_mm": [
+    138.74941866921824,
+    -26.96597467453504,
+    31.97085446054937
+  ],
+  "swept_cases": 1327104,
+  "anchors": [
+    {
+      "part": 100,
+      "gravity_N": 1.3915976481,
+      "overturn_Nmm": 32.26914269584,
+      "limit_centered_cup_N": 2.00515421462,
+      "pads": [
+        {
+          "preload_N": 0,
+          "eccentricity_mm": 23.188557942662708,
+          "excess_margin_mm": -13.688557942662708,
+          "contact_length_mm": 0,
+          "peak_MPa": null
+        },
+        {
+          "preload_N": 2.5,
+          "eccentricity_mm": 8.292003853891424,
+          "excess_margin_mm": 1.2079961461085755,
+          "contact_length_mm": 3.6239884383257266,
+          "peak_MPa": 0.07670313117968816
+        },
+        {
+          "preload_N": 5,
+          "eccentricity_mm": 5.048681796394442,
+          "excess_margin_mm": 4.451318203605558,
+          "contact_length_mm": 13.353954610816674,
+          "peak_MPa": 0.03418782693631454
+        },
+        {
+          "preload_N": 10,
+          "eccentricity_mm": 2.832714399917571,
+          "excess_margin_mm": 6.66728560008243,
+          "contact_length_mm": 19,
+          "peak_MPa": 0.0405673933012406
+        },
+        {
+          "preload_N": 20,
+          "eccentricity_mm": 1.508496150062272,
+          "excess_margin_mm": 7.991503849937728,
+          "contact_length_mm": 19,
+          "peak_MPa": 0.05936438578244361
+        }
+      ]
+    },
+    {
+      "part": 110,
+      "gravity_N": 1.3916179547999998,
+      "overturn_Nmm": 32.26909719170374,
+      "limit_centered_cup_N": 2.0051291180109203,
+      "pads": [
+        {
+          "preload_N": 0,
+          "eccentricity_mm": 23.18818687298511,
+          "excess_margin_mm": -13.68818687298511,
+          "contact_length_mm": 0,
+          "peak_MPa": null
+        },
+        {
+          "preload_N": 2.5,
+          "eccentricity_mm": 8.291948892851208,
+          "excess_margin_mm": 1.2080511071487923,
+          "contact_length_mm": 3.624153321446377,
+          "peak_MPa": 0.07670004174829052
+        },
+        {
+          "preload_N": 5,
+          "eccentricity_mm": 5.048658636968466,
+          "excess_margin_mm": 4.451341363031534,
+          "contact_length_mm": 13.354024089094601,
+          "peak_MPa": 0.034187757681327126
+        },
+        {
+          "preload_N": 10,
+          "eccentricity_mm": 2.8327053557924806,
+          "excess_margin_mm": 6.667294644207519,
+          "contact_length_mm": 19,
+          "peak_MPa": 0.04056740446096383
+        },
+        {
+          "preload_N": 20,
+          "eccentricity_mm": 1.508492590877773,
+          "excess_margin_mm": 7.991507409122227,
+          "contact_length_mm": 19,
+          "peak_MPa": 0.05936439694216685
+        }
+      ]
+    }
+  ]
+}

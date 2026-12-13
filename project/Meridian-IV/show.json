@@ -1,0 +1,1322 @@
+[
+  {
+    "part": "01-Bed",
+    "color": "K",
+    "file": "solids/01-Bed-K.stl",
+    "hex": "#16181C",
+    "group": "fixed",
+    "explode": [
+      0,
+      0,
+      -20
+    ]
+  },
+  {
+    "part": "01-Bed",
+    "color": "B",
+    "file": "solids/01-Bed-B.stl",
+    "hex": "#5B6579",
+    "group": "fixed",
+    "explode": [
+      0,
+      0,
+      -20
+    ]
+  },
+  {
+    "part": "01-Bed",
+    "color": "G",
+    "file": "solids/01-Bed-G.stl",
+    "hex": "#E4BD68",
+    "group": "fixed",
+    "explode": [
+      0,
+      0,
+      -20
+    ]
+  },
+  {
+    "part": "01-Bed",
+    "color": "N",
+    "file": "solids/01-Bed-N.stl",
+    "hex": "#042F56",
+    "group": "fixed",
+    "explode": [
+      0,
+      0,
+      -20
+    ]
+  },
+  {
+    "part": "01-Bed",
+    "color": "W",
+    "file": "solids/01-Bed-W.stl",
+    "hex": "#FFFFFF",
+    "group": "fixed",
+    "explode": [
+      0,
+      0,
+      -20
+    ]
+  },
+  {
+    "part": "60-Cross-slide",
+    "color": "N",
+    "file": "solids/60-Cross-slide-N.stl",
+    "hex": "#042F56",
+    "group": "cross",
+    "explode": [
+      0,
+      -144,
+      40
+    ]
+  },
+  {
+    "part": "60-Cross-slide",
+    "color": "K",
+    "file": "solids/60-Cross-slide-K.stl",
+    "hex": "#16181C",
+    "group": "cross",
+    "explode": [
+      0,
+      -144,
+      40
+    ]
+  },
+  {
+    "part": "60-Cross-slide",
+    "color": "G",
+    "file": "solids/60-Cross-slide-G.stl",
+    "hex": "#E4BD68",
+    "group": "cross",
+    "explode": [
+      0,
+      -144,
+      40
+    ]
+  },
+  {
+    "part": "60-Cross-slide",
+    "color": "B",
+    "file": "solids/60-Cross-slide-B.stl",
+    "hex": "#5B6579",
+    "group": "cross",
+    "explode": [
+      0,
+      -144,
+      40
+    ]
+  },
+  {
+    "part": "61-Scraper",
+    "color": "W",
+    "file": "solids/61-Scraper-W.stl",
+    "hex": "#FFFFFF",
+    "group": "cross",
+    "explode": [
+      0,
+      -144,
+      84
+    ]
+  },
+  {
+    "part": "62-Depth-dial",
+    "color": "K",
+    "file": "solids/62-Depth-dial-K.stl",
+    "hex": "#16181C",
+    "group": "dial",
+    "explode": [
+      0,
+      -188,
+      40
+    ]
+  },
+  {
+    "part": "62-Depth-dial",
+    "color": "G",
+    "file": "solids/62-Depth-dial-G.stl",
+    "hex": "#E4BD68",
+    "group": "dial",
+    "explode": [
+      0,
+      -188,
+      40
+    ]
+  },
+  {
+    "part": "62-Depth-dial",
+    "color": "N",
+    "file": "solids/62-Depth-dial-N.stl",
+    "hex": "#042F56",
+    "group": "dial",
+    "explode": [
+      0,
+      -188,
+      40
+    ]
+  },
+  {
+    "part": "62-Depth-dial",
+    "color": "W",
+    "file": "solids/62-Depth-dial-W.stl",
+    "hex": "#FFFFFF",
+    "group": "dial",
+    "explode": [
+      0,
+      -188,
+      40
+    ]
+  },
+  {
+    "part": "63-Thrust-key",
+    "color": "G",
+    "file": "solids/63-Thrust-key-G.stl",
+    "hex": "#E4BD68",
+    "group": "saddle",
+    "explode": [
+      58,
+      -65,
+      8
+    ]
+  },
+  {
+    "part": "64-Depth-lock",
+    "color": "G",
+    "file": "solids/64-Depth-lock-G.stl",
+    "hex": "#E4BD68",
+    "group": "cross",
+    "explode": [
+      0,
+      -167,
+      40
+    ]
+  },
+  {
+    "part": "65-Draw-key",
+    "color": "G",
+    "file": "solids/65-Draw-key-G.stl",
+    "hex": "#E4BD68",
+    "group": "cross",
+    "explode": [
+      65,
+      -144,
+      88
+    ]
+  },
+  {
+    "part": "66-Taper-gib",
+    "color": "W",
+    "file": "solids/66-Taper-gib-W.stl",
+    "hex": "#FFFFFF",
+    "group": "cross",
+    "explode": [
+      25,
+      -186,
+      40
+    ]
+  },
+  {
+    "part": "67-Index",
+    "color": "G",
+    "file": "solids/67-Index-G.stl",
+    "hex": "#E4BD68",
+    "group": "cross",
+    "explode": [
+      0,
+      -170,
+      65
+    ]
+  },
+  {
+    "part": "67-Index",
+    "color": "W",
+    "file": "solids/67-Index-W.stl",
+    "hex": "#FFFFFF",
+    "group": "cross",
+    "explode": [
+      0,
+      -170,
+      65
+    ]
+  },
+  {
+    "part": "68-Thrust-nut",
+    "color": "W",
+    "file": "solids/68-Thrust-nut-W.stl",
+    "hex": "#FFFFFF",
+    "group": "dial",
+    "explode": [
+      0,
+      -117,
+      25
+    ]
+  },
+  {
+    "part": "69-Thrust-lock",
+    "color": "G",
+    "file": "solids/69-Thrust-lock-G.stl",
+    "hex": "#E4BD68",
+    "group": "dial",
+    "explode": [
+      0,
+      -137,
+      25
+    ]
+  },
+  {
+    "part": "70-Stud",
+    "color": "K",
+    "file": "solids/70-Stud-K.stl",
+    "hex": "#16181C",
+    "group": "fixed",
+    "explode": [
+      0,
+      0,
+      -72
+    ]
+  },
+  {
+    "part": "80-Crown",
+    "color": "S",
+    "file": "solids/80-Crown-S.stl",
+    "hex": "#A6A9AA",
+    "group": "fixed",
+    "explode": [
+      0,
+      0,
+      142
+    ]
+  },
+  {
+    "part": "71-Stud",
+    "color": "K",
+    "file": "solids/71-Stud-K.stl",
+    "hex": "#16181C",
+    "group": "fixed",
+    "explode": [
+      0,
+      0,
+      -72
+    ]
+  },
+  {
+    "part": "81-Crown",
+    "color": "S",
+    "file": "solids/81-Crown-S.stl",
+    "hex": "#A6A9AA",
+    "group": "fixed",
+    "explode": [
+      0,
+      0,
+      142
+    ]
+  },
+  {
+    "part": "72-Stud",
+    "color": "K",
+    "file": "solids/72-Stud-K.stl",
+    "hex": "#16181C",
+    "group": "fixed",
+    "explode": [
+      0,
+      0,
+      -72
+    ]
+  },
+  {
+    "part": "82-Crown",
+    "color": "S",
+    "file": "solids/82-Crown-S.stl",
+    "hex": "#A6A9AA",
+    "group": "fixed",
+    "explode": [
+      0,
+      0,
+      142
+    ]
+  },
+  {
+    "part": "73-Stud",
+    "color": "K",
+    "file": "solids/73-Stud-K.stl",
+    "hex": "#16181C",
+    "group": "fixed",
+    "explode": [
+      0,
+      0,
+      -72
+    ]
+  },
+  {
+    "part": "83-Crown",
+    "color": "S",
+    "file": "solids/83-Crown-S.stl",
+    "hex": "#A6A9AA",
+    "group": "fixed",
+    "explode": [
+      0,
+      0,
+      142
+    ]
+  },
+  {
+    "part": "74-Stud",
+    "color": "K",
+    "file": "solids/74-Stud-K.stl",
+    "hex": "#16181C",
+    "group": "fixed",
+    "explode": [
+      0,
+      0,
+      -72
+    ]
+  },
+  {
+    "part": "84-Crown",
+    "color": "S",
+    "file": "solids/84-Crown-S.stl",
+    "hex": "#A6A9AA",
+    "group": "fixed",
+    "explode": [
+      0,
+      0,
+      142
+    ]
+  },
+  {
+    "part": "75-Stud",
+    "color": "K",
+    "file": "solids/75-Stud-K.stl",
+    "hex": "#16181C",
+    "group": "fixed",
+    "explode": [
+      0,
+      0,
+      -72
+    ]
+  },
+  {
+    "part": "85-Crown",
+    "color": "S",
+    "file": "solids/85-Crown-S.stl",
+    "hex": "#A6A9AA",
+    "group": "fixed",
+    "explode": [
+      0,
+      0,
+      142
+    ]
+  },
+  {
+    "part": "76-Stud",
+    "color": "K",
+    "file": "solids/76-Stud-K.stl",
+    "hex": "#16181C",
+    "group": "fixed",
+    "explode": [
+      0,
+      0,
+      -72
+    ]
+  },
+  {
+    "part": "86-Crown",
+    "color": "S",
+    "file": "solids/86-Crown-S.stl",
+    "hex": "#A6A9AA",
+    "group": "fixed",
+    "explode": [
+      0,
+      0,
+      142
+    ]
+  },
+  {
+    "part": "77-Stud",
+    "color": "K",
+    "file": "solids/77-Stud-K.stl",
+    "hex": "#16181C",
+    "group": "fixed",
+    "explode": [
+      0,
+      0,
+      -72
+    ]
+  },
+  {
+    "part": "87-Crown",
+    "color": "S",
+    "file": "solids/87-Crown-S.stl",
+    "hex": "#A6A9AA",
+    "group": "fixed",
+    "explode": [
+      0,
+      0,
+      142
+    ]
+  },
+  {
+    "part": "52-Way-gib",
+    "color": "G",
+    "file": "solids/52-Way-gib-G.stl",
+    "hex": "#E4BD68",
+    "group": "saddle",
+    "explode": [
+      0,
+      30,
+      12
+    ]
+  },
+  {
+    "part": "53-Index-nut",
+    "color": "K",
+    "file": "solids/53-Index-nut-K.stl",
+    "hex": "#16181C",
+    "group": "saddle",
+    "explode": [
+      -44,
+      0,
+      0
+    ]
+  },
+  {
+    "part": "53-Index-nut",
+    "color": "G",
+    "file": "solids/53-Index-nut-G.stl",
+    "hex": "#E4BD68",
+    "group": "saddle",
+    "explode": [
+      -44,
+      0,
+      0
+    ]
+  },
+  {
+    "part": "53-Index-nut",
+    "color": "W",
+    "file": "solids/53-Index-nut-W.stl",
+    "hex": "#FFFFFF",
+    "group": "saddle",
+    "explode": [
+      -44,
+      0,
+      0
+    ]
+  },
+  {
+    "part": "45-Guide-key",
+    "color": "G",
+    "file": "solids/45-Guide-key-G.stl",
+    "hex": "#E4BD68",
+    "group": "saddle",
+    "explode": [
+      44,
+      0,
+      32
+    ]
+  },
+  {
+    "part": "46-Guide-key",
+    "color": "G",
+    "file": "solids/46-Guide-key-G.stl",
+    "hex": "#E4BD68",
+    "group": "saddle",
+    "explode": [
+      44,
+      0,
+      32
+    ]
+  },
+  {
+    "part": "44-Cross-way",
+    "color": "K",
+    "file": "solids/44-Cross-way-K.stl",
+    "hex": "#16181C",
+    "group": "saddle",
+    "explode": [
+      0,
+      -26,
+      42
+    ]
+  },
+  {
+    "part": "44-Cross-way",
+    "color": "B",
+    "file": "solids/44-Cross-way-B.stl",
+    "hex": "#5B6579",
+    "group": "saddle",
+    "explode": [
+      0,
+      -26,
+      42
+    ]
+  },
+  {
+    "part": "44-Cross-way",
+    "color": "S",
+    "file": "solids/44-Cross-way-S.stl",
+    "hex": "#A6A9AA",
+    "group": "saddle",
+    "explode": [
+      0,
+      -26,
+      42
+    ]
+  },
+  {
+    "part": "40-Saddle",
+    "color": "N",
+    "file": "solids/40-Saddle-N.stl",
+    "hex": "#042F56",
+    "group": "saddle",
+    "explode": [
+      0,
+      -26,
+      23
+    ]
+  },
+  {
+    "part": "40-Saddle",
+    "color": "B",
+    "file": "solids/40-Saddle-B.stl",
+    "hex": "#5B6579",
+    "group": "saddle",
+    "explode": [
+      0,
+      -26,
+      23
+    ]
+  },
+  {
+    "part": "40-Saddle",
+    "color": "G",
+    "file": "solids/40-Saddle-G.stl",
+    "hex": "#E4BD68",
+    "group": "saddle",
+    "explode": [
+      0,
+      -26,
+      23
+    ]
+  },
+  {
+    "part": "40-Saddle",
+    "color": "K",
+    "file": "solids/40-Saddle-K.stl",
+    "hex": "#16181C",
+    "group": "saddle",
+    "explode": [
+      0,
+      -26,
+      23
+    ]
+  },
+  {
+    "part": "40-Saddle",
+    "color": "W",
+    "file": "solids/40-Saddle-W.stl",
+    "hex": "#FFFFFF",
+    "group": "saddle",
+    "explode": [
+      0,
+      -26,
+      23
+    ]
+  },
+  {
+    "part": "47-Bearing-bolt",
+    "color": "G",
+    "file": "solids/47-Bearing-bolt-G.stl",
+    "hex": "#E4BD68",
+    "group": "fixed",
+    "explode": [
+      0,
+      0,
+      78
+    ]
+  },
+  {
+    "part": "48-Bearing-bolt",
+    "color": "G",
+    "file": "solids/48-Bearing-bolt-G.stl",
+    "hex": "#E4BD68",
+    "group": "fixed",
+    "explode": [
+      0,
+      0,
+      78
+    ]
+  },
+  {
+    "part": "49-Bearing-bolt",
+    "color": "G",
+    "file": "solids/49-Bearing-bolt-G.stl",
+    "hex": "#E4BD68",
+    "group": "fixed",
+    "explode": [
+      0,
+      0,
+      78
+    ]
+  },
+  {
+    "part": "50-Bearing-bolt",
+    "color": "G",
+    "file": "solids/50-Bearing-bolt-G.stl",
+    "hex": "#E4BD68",
+    "group": "fixed",
+    "explode": [
+      0,
+      0,
+      78
+    ]
+  },
+  {
+    "part": "54-Thrust-fork",
+    "color": "W",
+    "file": "solids/54-Thrust-fork-W.stl",
+    "hex": "#FFFFFF",
+    "group": "fixed",
+    "explode": [
+      0,
+      -38,
+      0
+    ]
+  },
+  {
+    "part": "54-Thrust-fork",
+    "color": "K",
+    "file": "solids/54-Thrust-fork-K.stl",
+    "hex": "#16181C",
+    "group": "fixed",
+    "explode": [
+      0,
+      -38,
+      0
+    ]
+  },
+  {
+    "part": "54-Thrust-fork",
+    "color": "G",
+    "file": "solids/54-Thrust-fork-G.stl",
+    "hex": "#E4BD68",
+    "group": "fixed",
+    "explode": [
+      0,
+      -38,
+      0
+    ]
+  },
+  {
+    "part": "42-Left-brass",
+    "color": "B",
+    "file": "solids/42-Left-brass-B.stl",
+    "hex": "#5B6579",
+    "group": "fixed",
+    "explode": [
+      0,
+      0,
+      28
+    ]
+  },
+  {
+    "part": "42-Left-brass",
+    "color": "N",
+    "file": "solids/42-Left-brass-N.stl",
+    "hex": "#042F56",
+    "group": "fixed",
+    "explode": [
+      0,
+      0,
+      28
+    ]
+  },
+  {
+    "part": "42-Left-brass",
+    "color": "G",
+    "file": "solids/42-Left-brass-G.stl",
+    "hex": "#E4BD68",
+    "group": "fixed",
+    "explode": [
+      0,
+      0,
+      28
+    ]
+  },
+  {
+    "part": "42-Left-brass",
+    "color": "K",
+    "file": "solids/42-Left-brass-K.stl",
+    "hex": "#16181C",
+    "group": "fixed",
+    "explode": [
+      0,
+      0,
+      28
+    ]
+  },
+  {
+    "part": "43-Right-brass",
+    "color": "B",
+    "file": "solids/43-Right-brass-B.stl",
+    "hex": "#5B6579",
+    "group": "fixed",
+    "explode": [
+      0,
+      0,
+      22
+    ]
+  },
+  {
+    "part": "43-Right-brass",
+    "color": "N",
+    "file": "solids/43-Right-brass-N.stl",
+    "hex": "#042F56",
+    "group": "fixed",
+    "explode": [
+      0,
+      0,
+      22
+    ]
+  },
+  {
+    "part": "43-Right-brass",
+    "color": "G",
+    "file": "solids/43-Right-brass-G.stl",
+    "hex": "#E4BD68",
+    "group": "fixed",
+    "explode": [
+      0,
+      0,
+      22
+    ]
+  },
+  {
+    "part": "51-Thrust-cap",
+    "color": "N",
+    "file": "solids/51-Thrust-cap-N.stl",
+    "hex": "#042F56",
+    "group": "fixed",
+    "explode": [
+      0,
+      0,
+      47
+    ]
+  },
+  {
+    "part": "51-Thrust-cap",
+    "color": "G",
+    "file": "solids/51-Thrust-cap-G.stl",
+    "hex": "#E4BD68",
+    "group": "fixed",
+    "explode": [
+      0,
+      0,
+      47
+    ]
+  },
+  {
+    "part": "51-Thrust-cap",
+    "color": "K",
+    "file": "solids/51-Thrust-cap-K.stl",
+    "hex": "#16181C",
+    "group": "fixed",
+    "explode": [
+      0,
+      0,
+      47
+    ]
+  },
+  {
+    "part": "41-Longitudinal-feed",
+    "color": "S",
+    "file": "solids/41-Longitudinal-feed-S.stl",
+    "hex": "#A6A9AA",
+    "group": "feed",
+    "explode": [
+      65,
+      0,
+      0
+    ]
+  },
+  {
+    "part": "41-Longitudinal-feed",
+    "color": "G",
+    "file": "solids/41-Longitudinal-feed-G.stl",
+    "hex": "#E4BD68",
+    "group": "feed",
+    "explode": [
+      65,
+      0,
+      0
+    ]
+  },
+  {
+    "part": "41-Longitudinal-feed",
+    "color": "K",
+    "file": "solids/41-Longitudinal-feed-K.stl",
+    "hex": "#16181C",
+    "group": "feed",
+    "explode": [
+      65,
+      0,
+      0
+    ]
+  },
+  {
+    "part": "41-Longitudinal-feed",
+    "color": "N",
+    "file": "solids/41-Longitudinal-feed-N.stl",
+    "hex": "#042F56",
+    "group": "feed",
+    "explode": [
+      65,
+      0,
+      0
+    ]
+  },
+  {
+    "part": "10-Headstock",
+    "color": "N",
+    "file": "solids/10-Headstock-N.stl",
+    "hex": "#042F56",
+    "group": "fixed",
+    "explode": [
+      -36,
+      0,
+      0
+    ]
+  },
+  {
+    "part": "10-Headstock",
+    "color": "B",
+    "file": "solids/10-Headstock-B.stl",
+    "hex": "#5B6579",
+    "group": "fixed",
+    "explode": [
+      -36,
+      0,
+      0
+    ]
+  },
+  {
+    "part": "10-Headstock",
+    "color": "G",
+    "file": "solids/10-Headstock-G.stl",
+    "hex": "#E4BD68",
+    "group": "fixed",
+    "explode": [
+      -36,
+      0,
+      0
+    ]
+  },
+  {
+    "part": "10-Headstock",
+    "color": "K",
+    "file": "solids/10-Headstock-K.stl",
+    "hex": "#16181C",
+    "group": "fixed",
+    "explode": [
+      -36,
+      0,
+      0
+    ]
+  },
+  {
+    "part": "11-Spindle",
+    "color": "K",
+    "file": "solids/11-Spindle-K.stl",
+    "hex": "#16181C",
+    "group": "spindle",
+    "explode": [
+      -64,
+      0,
+      0
+    ]
+  },
+  {
+    "part": "11-Spindle",
+    "color": "G",
+    "file": "solids/11-Spindle-G.stl",
+    "hex": "#E4BD68",
+    "group": "spindle",
+    "explode": [
+      -64,
+      0,
+      0
+    ]
+  },
+  {
+    "part": "11-Spindle",
+    "color": "N",
+    "file": "solids/11-Spindle-N.stl",
+    "hex": "#042F56",
+    "group": "spindle",
+    "explode": [
+      -64,
+      0,
+      0
+    ]
+  },
+  {
+    "part": "12-Spur-Arbor",
+    "color": "B",
+    "file": "solids/12-Spur-Arbor-B.stl",
+    "hex": "#5B6579",
+    "group": "spindle",
+    "explode": [
+      -7,
+      0,
+      0
+    ]
+  },
+  {
+    "part": "12-Spur-Arbor",
+    "color": "G",
+    "file": "solids/12-Spur-Arbor-G.stl",
+    "hex": "#E4BD68",
+    "group": "spindle",
+    "explode": [
+      -7,
+      0,
+      0
+    ]
+  },
+  {
+    "part": "12-Spur-Arbor",
+    "color": "K",
+    "file": "solids/12-Spur-Arbor-K.stl",
+    "hex": "#16181C",
+    "group": "spindle",
+    "explode": [
+      -7,
+      0,
+      0
+    ]
+  },
+  {
+    "part": "12-Spur-Arbor",
+    "color": "S",
+    "file": "solids/12-Spur-Arbor-S.stl",
+    "hex": "#A6A9AA",
+    "group": "spindle",
+    "explode": [
+      -7,
+      0,
+      0
+    ]
+  },
+  {
+    "part": "13-Handwheel",
+    "color": "N",
+    "file": "solids/13-Handwheel-N.stl",
+    "hex": "#042F56",
+    "group": "spindle",
+    "explode": [
+      -112,
+      0,
+      0
+    ]
+  },
+  {
+    "part": "13-Handwheel",
+    "color": "K",
+    "file": "solids/13-Handwheel-K.stl",
+    "hex": "#16181C",
+    "group": "spindle",
+    "explode": [
+      -112,
+      0,
+      0
+    ]
+  },
+  {
+    "part": "13-Handwheel",
+    "color": "G",
+    "file": "solids/13-Handwheel-G.stl",
+    "hex": "#E4BD68",
+    "group": "spindle",
+    "explode": [
+      -112,
+      0,
+      0
+    ]
+  },
+  {
+    "part": "13-Handwheel",
+    "color": "B",
+    "file": "solids/13-Handwheel-B.stl",
+    "hex": "#5B6579",
+    "group": "spindle",
+    "explode": [
+      -112,
+      0,
+      0
+    ]
+  },
+  {
+    "part": "13-Handwheel",
+    "color": "W",
+    "file": "solids/13-Handwheel-W.stl",
+    "hex": "#FFFFFF",
+    "group": "spindle",
+    "explode": [
+      -112,
+      0,
+      0
+    ]
+  },
+  {
+    "part": "14-Hub-Nut",
+    "color": "B",
+    "file": "solids/14-Hub-Nut-B.stl",
+    "hex": "#5B6579",
+    "group": "spindle",
+    "explode": [
+      -144,
+      0,
+      0
+    ]
+  },
+  {
+    "part": "14-Hub-Nut",
+    "color": "G",
+    "file": "solids/14-Hub-Nut-G.stl",
+    "hex": "#E4BD68",
+    "group": "spindle",
+    "explode": [
+      -144,
+      0,
+      0
+    ]
+  },
+  {
+    "part": "14-Hub-Nut",
+    "color": "N",
+    "file": "solids/14-Hub-Nut-N.stl",
+    "hex": "#042F56",
+    "group": "spindle",
+    "explode": [
+      -144,
+      0,
+      0
+    ]
+  },
+  {
+    "part": "17-Jam-Nut",
+    "color": "K",
+    "file": "solids/17-Jam-Nut-K.stl",
+    "hex": "#16181C",
+    "group": "spindle",
+    "explode": [
+      -166,
+      0,
+      0
+    ]
+  },
+  {
+    "part": "17-Jam-Nut",
+    "color": "G",
+    "file": "solids/17-Jam-Nut-G.stl",
+    "hex": "#E4BD68",
+    "group": "spindle",
+    "explode": [
+      -166,
+      0,
+      0
+    ]
+  },
+  {
+    "part": "15-Crank-Axle",
+    "color": "K",
+    "file": "solids/15-Crank-Axle-K.stl",
+    "hex": "#16181C",
+    "group": "spindle",
+    "explode": [
+      -176,
+      0,
+      0
+    ]
+  },
+  {
+    "part": "15-Crank-Axle",
+    "color": "G",
+    "file": "solids/15-Crank-Axle-G.stl",
+    "hex": "#E4BD68",
+    "group": "spindle",
+    "explode": [
+      -176,
+      0,
+      0
+    ]
+  },
+  {
+    "part": "16-Grip",
+    "color": "N",
+    "file": "solids/16-Grip-N.stl",
+    "hex": "#042F56",
+    "group": "spindle",
+    "explode": [
+      -140,
+      0,
+      0
+    ]
+  },
+  {
+    "part": "16-Grip",
+    "color": "G",
+    "file": "solids/16-Grip-G.stl",
+    "hex": "#E4BD68",
+    "group": "spindle",
+    "explode": [
+      -140,
+      0,
+      0
+    ]
+  },
+  {
+    "part": "20-Tailstock",
+    "color": "N",
+    "file": "solids/20-Tailstock-N.stl",
+    "hex": "#042F56",
+    "group": "fixed",
+    "explode": [
+      36,
+      0,
+      0
+    ]
+  },
+  {
+    "part": "20-Tailstock",
+    "color": "B",
+    "file": "solids/20-Tailstock-B.stl",
+    "hex": "#5B6579",
+    "group": "fixed",
+    "explode": [
+      36,
+      0,
+      0
+    ]
+  },
+  {
+    "part": "20-Tailstock",
+    "color": "G",
+    "file": "solids/20-Tailstock-G.stl",
+    "hex": "#E4BD68",
+    "group": "fixed",
+    "explode": [
+      36,
+      0,
+      0
+    ]
+  },
+  {
+    "part": "20-Tailstock",
+    "color": "K",
+    "file": "solids/20-Tailstock-K.stl",
+    "hex": "#16181C",
+    "group": "fixed",
+    "explode": [
+      36,
+      0,
+      0
+    ]
+  },
+  {
+    "part": "21-Live-Centre",
+    "color": "S",
+    "file": "solids/21-Live-Centre-S.stl",
+    "hex": "#A6A9AA",
+    "group": "spindle",
+    "explode": [
+      7,
+      0,
+      0
+    ]
+  },
+  {
+    "part": "21-Live-Centre",
+    "color": "G",
+    "file": "solids/21-Live-Centre-G.stl",
+    "hex": "#E4BD68",
+    "group": "spindle",
+    "explode": [
+      7,
+      0,
+      0
+    ]
+  },
+  {
+    "part": "22-Quill",
+    "color": "K",
+    "file": "solids/22-Quill-K.stl",
+    "hex": "#16181C",
+    "group": "fixed",
+    "explode": [
+      92,
+      0,
+      0
+    ]
+  },
+  {
+    "part": "22-Quill",
+    "color": "N",
+    "file": "solids/22-Quill-N.stl",
+    "hex": "#042F56",
+    "group": "fixed",
+    "explode": [
+      92,
+      0,
+      0
+    ]
+  },
+  {
+    "part": "22-Quill",
+    "color": "G",
+    "file": "solids/22-Quill-G.stl",
+    "hex": "#E4BD68",
+    "group": "fixed",
+    "explode": [
+      92,
+      0,
+      0
+    ]
+  },
+  {
+    "part": "23-Lock-Ring",
+    "color": "K",
+    "file": "solids/23-Lock-Ring-K.stl",
+    "hex": "#16181C",
+    "group": "fixed",
+    "explode": [
+      59,
+      0,
+      0
+    ]
+  },
+  {
+    "part": "23-Lock-Ring",
+    "color": "G",
+    "file": "solids/23-Lock-Ring-G.stl",
+    "hex": "#E4BD68",
+    "group": "fixed",
+    "explode": [
+      59,
+      0,
+      0
+    ]
+  },
+  {
+    "part": "99-Wax",
+    "group": "spindle",
+    "hex": "#C67549",
+    "color": "Wax",
+    "file": "solids/99-Wax.stl",
+    "explode": [
+      0,
+      0,
+      77
+    ]
+  }
+]

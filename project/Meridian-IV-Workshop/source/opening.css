@@ -1,0 +1,130 @@
+/* Reserve the final header geometry before the tool palette is wired up. */
+body.opening{background:#f8f5ed}
+.opening #benchTop{min-height:45px}
+@media(min-width:991px){.opening #benchTop{min-height:max(45px,clamp(28px,3vw,45px))}}
+@media(max-width:990px){.opening #benchTop{min-height:52px}}
+@media(max-width:709px){.opening #benchTop{min-height:49px}}
+@media(max-width:489px) and (min-height:491px){.opening #benchTop{min-height:72px}}
+.opening main>*:not(#loading),.opening #benchTop>*{visibility:hidden}
+.opening #signature .wordmark{visibility:visible}
+.opening #canvas{visibility:visible;pointer-events:none}
+#loading{
+ position:absolute;inset:0;z-index:3;overflow:hidden;isolation:isolate;
+ color:#182f46;background:#f8f5ed;--gold:#a56a25;--ink:#192e43;
+ --pitch:clamp(21px,2.15vw,38px);--progress:0;
+}
+#loading[hidden],#loading [hidden]{display:none}
+#loading::after,#loading::before{content:'';position:absolute;inset:0;pointer-events:none}
+#loading::before{
+ background:
+ linear-gradient(#7c67460d 1px,transparent 1px) 50% 50%/var(--pitch) var(--pitch),
+ linear-gradient(90deg,#7c67460d 1px,transparent 1px) 50% 50%/var(--pitch) var(--pitch);
+ mask-image:radial-gradient(ellipse closest-side,#000 22%,transparent 125%)
+}
+#loading::after{background:radial-gradient(ellipse at 50% 40%,transparent 46%,#b3986412 87%,#7b532216 118%)}
+#folio{
+ position:absolute;transform:translate(-50%,-50%);aspect-ratio:5/4;
+ mix-blend-mode:multiply;pointer-events:none;visibility:hidden;opacity:0;transition:opacity .2s ease-out
+}
+#folio img{width:100%;height:100%;display:block}
+#folio.inked{visibility:visible;opacity:1}
+#datums{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+#datums path{fill:none;stroke:#a57535;vector-effect:non-scaling-stroke;stroke-width:.8}
+#windRose{position:absolute;right:2.7vw;top:22px;width:46px;height:46px;color:#986021}
+#windRose .rose{transform-origin:32px 32px;animation:indexing 6s linear infinite}
+@keyframes indexing{to{transform:rotate(90deg)}}
+#meter{
+ position:absolute;bottom:max(env(safe-area-inset-bottom),clamp(24px,5vh,64px));left:50%;
+ transform:translateX(-50%);width:clamp(212px,20vw,320px);font:500 12px/16px -apple-system,BlinkMacSystemFont,Arial,sans-serif
+}
+#grad{height:12px;position:relative;border-top:1px solid #ac9571}
+#grad::before,#grad::after{position:absolute;content:'';inset:0 0 auto;height:11px;
+ background:linear-gradient(90deg,currentColor 1px,transparent 1px) 0 0/10% 100% repeat-x,
+ linear-gradient(90deg,currentColor 1px,transparent 1px) 0 0/2% 5px repeat-x;
+ border-right:1px solid currentColor;color:#b0a38d}
+#grad::after{color:#975b1b;clip-path:inset(0 calc(100% - var(--progress) * 100%) 0 0);}
+#grad i{position:absolute;top:-9px;left:0;width:100%;transform:translateX(calc(var(--progress)*100%))}
+#grad i::before{content:"";position:absolute;left:-4px;
+ border:4px solid transparent;border-top:6px solid #a04c25;}
+#meterText{margin-top:11px;display:flex;justify-content:space-between;align-items:center;color:#60533f}
+#meterValue{width:42px;text-align:right;color:#885019;font-variant-numeric:tabular-nums}
+#retryBench{width:min(330px,85vw);position:absolute;bottom:8%;left:50%;transform:translateX(-50%);font-size:14px;line-height:1.45}
+#retryBench button{margin:13px auto 0;color:white;background:#192f47;padding:0 18px}
+#loading.failed #meter,#loading.failed #windRose{display:none}
+#loading.failed #folio{opacity:.35}
+#arrival{position:absolute;z-index:2;left:50%;transform:translateX(-50%);bottom:max(4vh,calc(env(safe-area-inset-bottom) + 12px));
+ display:flex;align-items:center;gap:9px;width:max-content;color:#4e4336;pointer-events:none;
+ text-shadow:0 1px 5px #fff7e5;font-size:12px;font-weight:500;opacity:0;transition:opacity .32s}
+#arrival.shown{opacity:1}
+#arrival i{width:3px;height:3px;border-radius:100%;background:#916028}
+#arrival b{font-weight:600;color:#162f47}
+@media(max-width:990px){#windRose{top:15px;right:16px;width:36px;height:36px}}
+@media(max-width:709px){
+ #windRose{width:30px;height:30px;top:12px;right:14px}
+ #meter{bottom:max(9vh,env(safe-area-inset-bottom))}
+}
+@media(max-height:600px){
+ #meter{bottom:14px;width:182px;font-size:11px}
+ #meterText{margin-top:4px}
+ #arrival{display:none}
+}
+@media(max-height:470px){
+ #meter{left:3%;transform:none;width:min(22vw,165px);bottom:6vh}
+ #meterText span:first-child{font-size:0}
+ #meterText span:first-child::after{content:'Loading';font-size:11px}
+ #retryBench{bottom:2%;background:#f8f5edeb;padding:8px}
+}
+@media(max-height:470px) and (max-width:560px){#grad{display:none}#meterText span:first-child{display:none}}
+@media(prefers-reduced-motion:reduce){
+ #loading .rose{animation:none}
+ #grad i,#grad::after,#folio,#arrival{transition:none}
+}
+
+/* Status remains visible while visitors explore the simulation. */
+#bench #prototype{
+ position:absolute;left:0;top:calc(100% + 2px);height:23px;padding:0 3px;
+ background:none;border:0;box-shadow:none;display:flex;align-items:center;
+ color:#804113;gap:6px;font-size:11px;letter-spacing:.01em;font-weight:600;
+ text-shadow:0 0 5px #fffefa,0 0 2px #fffefa;white-space:nowrap
+}
+#bench #prototype::before{content:'';width:6px;height:6px;border-radius:50%;background:#a85921;box-shadow:0 0 0 1px #fff4}
+#bench #prototype:hover{text-decoration:underline}
+#prototypePage .statusNote{border-left:2px solid #ad742c;padding-left:14px;color:#783e1c}
+#workLinks{display:grid;grid-template-columns:1fr;gap:5px;margin-top:18px}
+#workLinks a{display:flex;justify-content:space-between;padding:9px 13px;background:#eee6d7;border-radius:9px;text-decoration:none;color:#172f47;font-weight:600}
+#workLinks a:hover{background:#e4d6bf}
+#workLinks span{color:#895523;font-size:12px}
+@media(max-width:489px) and (min-height:491px){
+ body:not(.exploring,.rebuilding) #bench #prototype{position:static;padding:0 2px;font-size:10px;margin:auto;gap:4px}
+ body:not(.exploring,.rebuilding) #bench #signature{gap:2px}
+}
+@media(max-width:359px){#bench #prototype::before{display:none}}
+@media(max-height:490px){#bench #prototype{font-size:10px;top:100%}}
+@media(max-width:709px) and (max-height:490px){#bench #prototype{display:flex;font-size:9px;height:15px;gap:3px}}
+
+/* Keep every dialog's accessible title and dismiss control in the same row.
+   Moving focus to the heading avoids a focus halo on touch-opened dialogs. */
+#benchPanel[open]{
+ --gutter:26px;display:grid;grid-template-columns:minmax(0,1fr) 44px;
+ grid-template-rows:auto minmax(0,1fr);align-items:center;
+ padding:14px 12px 0 var(--gutter);overflow:hidden;
+ max-height:min(90dvh,760px);box-sizing:border-box
+}
+#benchPanel #panelTitle{margin:0 8px 0 0;line-height:1.1;outline:none;overflow-wrap:anywhere}
+#benchPanel #closePanel{position:static;width:44px;height:44px;outline-offset:-5px}
+#benchPanel>div{
+ grid-column:1/-1;align-self:stretch;min-width:0;min-height:0;
+ overflow:auto;overscroll-behavior:contain;padding:2px calc(var(--gutter) - 12px) var(--gutter) 0;
+ scroll-padding-block:8px;touch-action:pan-y
+}
+#benchPanel>div>h2{display:none}
+#benchPanel :is(#helpPage,#prototypePage)>p:first-of-type{margin-top:8px}
+#benchPanel #helpPage h3{margin-top:14px}
+#benchPanel #workLinks a{align-items:center;min-height:42px;gap:8px;font-size:14px}
+#benchPanel #workLinks span{white-space:nowrap}
+#benchPanel #workLinks a:focus-visible{outline:2px solid var(--accent);outline-offset:-3px}
+@media(max-width:709px),(max-height:520px){
+ #benchPanel[open]{--gutter:18px;padding-top:8px;padding-right:8px;max-height:calc(100dvh - 24px)}
+ #benchPanel>div{padding-right:10px}
+ #benchPanel #panelTitle{font-size:clamp(24px,7vw,28px)}
+}

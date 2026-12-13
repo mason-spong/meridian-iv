@@ -1,0 +1,299 @@
+{
+  "project_sha256": "4e22b80535acdf2441b209563d42414a2a6f8dc3fdf6fdbffc44d53c87c291eb",
+  "gcode_sha256": "96fda1a20914134b74af402e31bb1dea607db83262e89d5edc53560d40ed1a72",
+  "scope": "Nominal bead footprint and fixed-base cantilever bending. Layer 1 then every fifth layer, plus last plate layer. Interpolated minimum principal second moments, perfect bonding, static lateral force at the current top. The first-layer bending estimate is nominal full contact, not peel strength.",
+  "assumptions": "500 and 1000 MPa are sensitivity cases. 2060 MPa is a printed PLA Basic Z coupon reference only. No measured hot modulus, nozzle force, surface bond, ringing or dynamic amplification. The 0.10 mm displacement reference and 0.05 N load are illustrative. No physical pass inferred.",
+  "reference": "https://store.bblcdn.eu/s8/default/073e722a4aa44f7cbfdc419d597475cc/Bambu_PLA_Basic_Technical_Data_Sheet.pdf",
+  "parts": {
+    "11-Spindle": {
+      "height_mm": 132.0,
+      "nominal_base_area_mm2": 604.32,
+      "nominal_base_span_mm": 34.03,
+      "base_bending_kPa_at_0_05N": 1.9382,
+      "compliance_by_E_MPa_then_height_mm": {
+        "500": {
+          "80": {
+            "mm_per_N": 0.01481,
+            "drift_mm_at_0.05N": 0.00074,
+            "force_N_for_0.10mm": 6.75227
+          },
+          "120": {
+            "mm_per_N": 0.06556,
+            "drift_mm_at_0.05N": 0.00328,
+            "force_N_for_0.10mm": 1.52527
+          },
+          "132.0": {
+            "mm_per_N": 0.10086,
+            "drift_mm_at_0.05N": 0.00504,
+            "force_N_for_0.10mm": 0.99149
+          }
+        },
+        "1000": {
+          "80": {
+            "mm_per_N": 0.0074,
+            "drift_mm_at_0.05N": 0.00037,
+            "force_N_for_0.10mm": 13.50454
+          },
+          "120": {
+            "mm_per_N": 0.03278,
+            "drift_mm_at_0.05N": 0.00164,
+            "force_N_for_0.10mm": 3.05055
+          },
+          "132.0": {
+            "mm_per_N": 0.05043,
+            "drift_mm_at_0.05N": 0.00252,
+            "force_N_for_0.10mm": 1.98298
+          }
+        },
+        "2060": {
+          "80": {
+            "mm_per_N": 0.00359,
+            "drift_mm_at_0.05N": 0.00018,
+            "force_N_for_0.10mm": 27.81935
+          },
+          "120": {
+            "mm_per_N": 0.01591,
+            "drift_mm_at_0.05N": 0.0008,
+            "force_N_for_0.10mm": 6.28413
+          },
+          "132.0": {
+            "mm_per_N": 0.02448,
+            "drift_mm_at_0.05N": 0.00122,
+            "force_N_for_0.10mm": 4.08495
+          }
+        }
+      }
+    },
+    "22-Quill": {
+      "height_mm": 153.4,
+      "nominal_base_area_mm2": 2036.03,
+      "nominal_base_span_mm": 51.03,
+      "base_bending_kPa_at_0_05N": 0.5914,
+      "compliance_by_E_MPa_then_height_mm": {
+        "500": {
+          "80": {
+            "mm_per_N": 0.02047,
+            "drift_mm_at_0.05N": 0.00102,
+            "force_N_for_0.10mm": 4.88578
+          },
+          "120": {
+            "mm_per_N": 0.11562,
+            "drift_mm_at_0.05N": 0.00578,
+            "force_N_for_0.10mm": 0.86492
+          },
+          "153.4": {
+            "mm_per_N": 0.31439,
+            "drift_mm_at_0.05N": 0.01572,
+            "force_N_for_0.10mm": 0.31807
+          }
+        },
+        "1000": {
+          "80": {
+            "mm_per_N": 0.01023,
+            "drift_mm_at_0.05N": 0.00051,
+            "force_N_for_0.10mm": 9.77155
+          },
+          "120": {
+            "mm_per_N": 0.05781,
+            "drift_mm_at_0.05N": 0.00289,
+            "force_N_for_0.10mm": 1.72984
+          },
+          "153.4": {
+            "mm_per_N": 0.1572,
+            "drift_mm_at_0.05N": 0.00786,
+            "force_N_for_0.10mm": 0.63614
+          }
+        },
+        "2060": {
+          "80": {
+            "mm_per_N": 0.00497,
+            "drift_mm_at_0.05N": 0.00025,
+            "force_N_for_0.10mm": 20.1294
+          },
+          "120": {
+            "mm_per_N": 0.02806,
+            "drift_mm_at_0.05N": 0.0014,
+            "force_N_for_0.10mm": 3.56347
+          },
+          "153.4": {
+            "mm_per_N": 0.07631,
+            "drift_mm_at_0.05N": 0.00382,
+            "force_N_for_0.10mm": 1.31045
+          }
+        }
+      }
+    },
+    "41-Longitudinal-feed": {
+      "height_mm": 228.0,
+      "nominal_base_area_mm2": 1476.3,
+      "nominal_base_span_mm": 48.25,
+      "base_bending_kPa_at_0_05N": 1.3102,
+      "compliance_by_E_MPa_then_height_mm": {
+        "500": {
+          "80": {
+            "mm_per_N": 0.09327,
+            "drift_mm_at_0.05N": 0.00466,
+            "force_N_for_0.10mm": 1.07219
+          },
+          "120": {
+            "mm_per_N": 0.43809,
+            "drift_mm_at_0.05N": 0.0219,
+            "force_N_for_0.10mm": 0.22827
+          },
+          "160": {
+            "mm_per_N": 1.41348,
+            "drift_mm_at_0.05N": 0.07067,
+            "force_N_for_0.10mm": 0.07075
+          },
+          "200": {
+            "mm_per_N": 3.38851,
+            "drift_mm_at_0.05N": 0.16943,
+            "force_N_for_0.10mm": 0.02951
+          },
+          "228.0": {
+            "mm_per_N": 5.5719,
+            "drift_mm_at_0.05N": 0.2786,
+            "force_N_for_0.10mm": 0.01795
+          }
+        },
+        "1000": {
+          "80": {
+            "mm_per_N": 0.04663,
+            "drift_mm_at_0.05N": 0.00233,
+            "force_N_for_0.10mm": 2.14438
+          },
+          "120": {
+            "mm_per_N": 0.21904,
+            "drift_mm_at_0.05N": 0.01095,
+            "force_N_for_0.10mm": 0.45653
+          },
+          "160": {
+            "mm_per_N": 0.70674,
+            "drift_mm_at_0.05N": 0.03534,
+            "force_N_for_0.10mm": 0.14149
+          },
+          "200": {
+            "mm_per_N": 1.69425,
+            "drift_mm_at_0.05N": 0.08471,
+            "force_N_for_0.10mm": 0.05902
+          },
+          "228.0": {
+            "mm_per_N": 2.78595,
+            "drift_mm_at_0.05N": 0.1393,
+            "force_N_for_0.10mm": 0.03589
+          }
+        },
+        "2060": {
+          "80": {
+            "mm_per_N": 0.02264,
+            "drift_mm_at_0.05N": 0.00113,
+            "force_N_for_0.10mm": 4.41742
+          },
+          "120": {
+            "mm_per_N": 0.10633,
+            "drift_mm_at_0.05N": 0.00532,
+            "force_N_for_0.10mm": 0.94045
+          },
+          "160": {
+            "mm_per_N": 0.34308,
+            "drift_mm_at_0.05N": 0.01715,
+            "force_N_for_0.10mm": 0.29148
+          },
+          "200": {
+            "mm_per_N": 0.82245,
+            "drift_mm_at_0.05N": 0.04112,
+            "force_N_for_0.10mm": 0.12159
+          },
+          "228.0": {
+            "mm_per_N": 1.3524,
+            "drift_mm_at_0.05N": 0.06762,
+            "force_N_for_0.10mm": 0.07394
+          }
+        }
+      }
+    }
+  },
+  "part_41_commanded_linear_extrusion_mm_s_by_z": {
+    "160\u2013200": {
+      "Inner wall": {
+        "lines": 28126,
+        "min_mm_s": 43.65,
+        "max_mm_s": 44.717
+      },
+      "Outer wall": {
+        "lines": 12783,
+        "min_mm_s": 35.0,
+        "max_mm_s": 44.717
+      },
+      "Sparse infill": {
+        "lines": 3998,
+        "min_mm_s": 43.65,
+        "max_mm_s": 44.717
+      },
+      "Floating vertical shell": {
+        "lines": 12961,
+        "min_mm_s": 43.65,
+        "max_mm_s": 44.717
+      }
+    },
+    "200\u2013214": {
+      "Inner wall": {
+        "lines": 9681,
+        "min_mm_s": 24.717,
+        "max_mm_s": 50.183
+      },
+      "Outer wall": {
+        "lines": 4346,
+        "min_mm_s": 24.717,
+        "max_mm_s": 50.183
+      },
+      "Floating vertical shell": {
+        "lines": 3837,
+        "min_mm_s": 38.133,
+        "max_mm_s": 44.717
+      },
+      "Sparse infill": {
+        "lines": 1329,
+        "min_mm_s": 38.133,
+        "max_mm_s": 44.717
+      },
+      "Bridge": {
+        "lines": 43,
+        "min_mm_s": 50.0,
+        "max_mm_s": 50.0
+      },
+      "Internal solid infill": {
+        "lines": 217,
+        "min_mm_s": 24.717,
+        "max_mm_s": 50.183
+      }
+    },
+    "214\u2013228": {
+      "Inner wall": {
+        "lines": 6422,
+        "min_mm_s": 20.0,
+        "max_mm_s": 24.75
+      },
+      "Outer wall": {
+        "lines": 2344,
+        "min_mm_s": 20.0,
+        "max_mm_s": 24.75
+      },
+      "Internal solid infill": {
+        "lines": 5388,
+        "min_mm_s": 20.0,
+        "max_mm_s": 24.75
+      },
+      "Gap infill": {
+        "lines": 16,
+        "min_mm_s": 20.0,
+        "max_mm_s": 20.0
+      },
+      "Top surface": {
+        "lines": 10,
+        "min_mm_s": 20.0,
+        "max_mm_s": 20.0
+      }
+    }
+  }
+}

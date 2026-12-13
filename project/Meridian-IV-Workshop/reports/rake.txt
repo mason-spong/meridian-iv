@@ -1,0 +1,78 @@
+Meridian IV · Ø26 mm first-ring plunge · 70 simulated seconds per run
+Clip depth 1.41–1.46 mm. Runs with zero sampled frames did not reach that depth.
+Counts exclude the ribbon still attached to the cutting edge.
+
+Amber 8 rpm 20 Hz peak resting 1 loose 1 at clip depth 0 frames
+Amber 8 rpm 60 Hz peak resting 1 loose 1 at clip depth 0 frames
+Amber 15 rpm 20 Hz peak resting 1 loose 1 at clip depth 0 frames
+Amber 15 rpm 60 Hz peak resting 1 loose 1 at clip depth 0 frames
+Amber 30 rpm 20 Hz peak resting 0 loose 1 at clip depth 0 frames
+Amber 30 rpm 60 Hz peak resting 0 loose 1 at clip depth 0 frames
+Amber 60 rpm 20 Hz peak resting 0 loose 1 at clip depth 42 frames
+Amber 60 rpm 60 Hz peak resting 0 loose 1 at clip depth 126 frames
+Amber 90 rpm 20 Hz peak resting 0 loose 1 at clip depth 28 frames
+Amber 90 rpm 60 Hz peak resting 0 loose 1 at clip depth 84 frames
+Amber 120 rpm 20 Hz peak resting 0 loose 1 at clip depth 21 frames
+Amber 120 rpm 60 Hz peak resting 0 loose 1 at clip depth 63 frames
+Ivory 8 rpm 20 Hz peak resting 1 loose 1 at clip depth 0 frames
+Ivory 8 rpm 60 Hz peak resting 1 loose 1 at clip depth 0 frames
+Ivory 15 rpm 20 Hz peak resting 1 loose 1 at clip depth 0 frames
+Ivory 15 rpm 60 Hz peak resting 1 loose 1 at clip depth 0 frames
+Ivory 30 rpm 20 Hz peak resting 0 loose 1 at clip depth 0 frames
+Ivory 30 rpm 60 Hz peak resting 0 loose 1 at clip depth 0 frames
+Ivory 60 rpm 20 Hz peak resting 0 loose 1 at clip depth 41 frames
+Ivory 60 rpm 60 Hz peak resting 0 loose 1 at clip depth 124 frames
+Ivory 90 rpm 20 Hz peak resting 0 loose 1 at clip depth 28 frames
+Ivory 90 rpm 60 Hz peak resting 0 loose 1 at clip depth 83 frames
+Ivory 120 rpm 20 Hz peak resting 0 loose 1 at clip depth 21 frames
+Ivory 120 rpm 60 Hz peak resting 0 loose 1 at clip depth 63 frames
+Jade 8 rpm 20 Hz peak resting 1 loose 1 at clip depth 0 frames
+Jade 8 rpm 60 Hz peak resting 1 loose 1 at clip depth 0 frames
+Jade 15 rpm 20 Hz peak resting 1 loose 1 at clip depth 0 frames
+Jade 15 rpm 60 Hz peak resting 1 loose 1 at clip depth 0 frames
+Jade 30 rpm 20 Hz peak resting 0 loose 1 at clip depth 0 frames
+Jade 30 rpm 60 Hz peak resting 0 loose 1 at clip depth 0 frames
+Jade 60 rpm 20 Hz peak resting 0 loose 1 at clip depth 44 frames
+Jade 60 rpm 60 Hz peak resting 0 loose 1 at clip depth 130 frames
+Jade 90 rpm 20 Hz peak resting 0 loose 1 at clip depth 29 frames
+Jade 90 rpm 60 Hz peak resting 0 loose 1 at clip depth 86 frames
+Jade 120 rpm 20 Hz peak resting 0 loose 1 at clip depth 21 frames
+Jade 120 rpm 60 Hz peak resting 0 loose 1 at clip depth 65 frames
+passed 36 plunges, 5468 fractures, 258 rest and release cycles, volume and mesh accounting
+
+Two full traverses and disassembly in Chrome
+{
+  forming: false,
+  falling: 0,
+  slide: 1537,
+  rake: 1,
+  base: 85,
+  consumed: 679.8768320061671,
+  visibleVolume: 539.359016642955,
+  lost: 0,
+  recycled: 140.51781536317984,
+  rootCuts: 88720,
+  fractures: 1854,
+  unseated: 0,
+  attached: []
+}
+{
+  max: 1537,
+  mismatch: [],
+  sampling: false,
+  state: {
+    forming: false,
+    falling: 0,
+    slide: 0,
+    rake: 0,
+    base: 0,
+    consumed: 679.8768320061671,
+    visibleVolume: 0,
+    lost: 539.359016642955,
+    recycled: 140.51781536317984,
+    rootCuts: 88720,
+    fractures: 1854,
+    unseated: 1622,
+    attached: []
+  }
+}

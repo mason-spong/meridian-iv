@@ -1,0 +1,22 @@
+[
+  {
+    "part": "104-Escutcheon",
+    "file": "installed/104-Escutcheon-N.stl",
+    "color": "N"
+  },
+  {
+    "part": "104-Escutcheon",
+    "file": "installed/104-Escutcheon-G.stl",
+    "color": "G"
+  },
+  {
+    "part": "114-Escutcheon",
+    "file": "installed/114-Escutcheon-N.stl",
+    "color": "N"
+  },
+  {
+    "part": "114-Escutcheon",
+    "file": "installed/114-Escutcheon-G.stl",
+    "color": "G"
+  }
+]

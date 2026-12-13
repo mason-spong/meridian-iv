@@ -1,0 +1,270 @@
+[
+  {
+    "project_sha256": "42e4ea64045870aeb7a4bdd9d3f19a74a1be3ed4355b21a2a3bea2bd499c20c5",
+    "grams": 72.21,
+    "seconds": 9437,
+    "time": "2h 37m 16s",
+    "wall_result": "PASS",
+    "longest_wall_mm": 0.28555628,
+    "longest_bridge": [
+      [
+        5.03835158,
+        5.2,
+        111.76,
+        136.23,
+        "Bridge"
+      ]
+    ],
+    "review": [
+      "Review bridge anchoring and span. Bridges do not decide the wall result.",
+      "Confirm Studio Preview, physical tool assignment, plate and sample results before sending.",
+      "Studio logged 15 warning lines. Inspect studio.log.",
+      "Studio logged 1 error lines. Inspect studio.log."
+    ],
+    "plate": "00-Check"
+  },
+  {
+    "project_sha256": "e0594183d72100310901a9ea09e549214cda90cd35363bbf78f000778552dc50",
+    "grams": 337.95,
+    "seconds": 23379,
+    "time": "6h 29m 39s",
+    "wall_result": "PASS",
+    "longest_wall_mm": 0.256,
+    "longest_bridge": [
+      [
+        6.59272082,
+        7.4,
+        208.61,
+        37.28,
+        "Bridge"
+      ]
+    ],
+    "review": [
+      "Review bridge anchoring and span. Bridges do not decide the wall result.",
+      "Confirm Studio Preview, physical tool assignment, plate and sample results before sending.",
+      "Studio logged 6 warning lines. Inspect studio.log.",
+      "Studio logged 1 error lines. Inspect studio.log."
+    ],
+    "plate": "01-Bed"
+  },
+  {
+    "project_sha256": "8c48151aae33a377a93b9e1ed6f62bd2d1d8c43377aaf66e06e31660b7e7836c",
+    "grams": 437.65,
+    "seconds": 42782,
+    "time": "11h 53m 2s",
+    "wall_result": "PASS",
+    "longest_wall_mm": 0.1996016,
+    "longest_bridge": [
+      [
+        4.87550129,
+        49.8,
+        204.96,
+        192.44,
+        "Bridge"
+      ]
+    ],
+    "review": [
+      "Review bridge anchoring and span. Bridges do not decide the wall result.",
+      "Confirm Studio Preview, physical tool assignment, plate and sample results before sending.",
+      "Studio logged 7 warning lines. Inspect studio.log.",
+      "Studio logged 1 error lines. Inspect studio.log."
+    ],
+    "plate": "02-Stocks"
+  },
+  {
+    "project_sha256": "25f0c7ef7a24339e8c882db4de74b0bdc0eeeae33e9578dd79364e0801a30d18",
+    "grams": 174.28,
+    "seconds": 22971,
+    "time": "6h 22m 50s",
+    "wall_result": "PASS",
+    "longest_wall_mm": 0.36475572,
+    "longest_bridge": [
+      [
+        9.90401124,
+        11.0,
+        161.7,
+        90.55,
+        "Bridge"
+      ]
+    ],
+    "review": [
+      "Review bridge anchoring and span. Bridges do not decide the wall result.",
+      "Confirm Studio Preview, physical tool assignment, plate and sample results before sending.",
+      "Studio logged 59 warning lines. Inspect studio.log.",
+      "Studio logged 1 error lines. Inspect studio.log."
+    ],
+    "plate": "03-Spindle"
+  },
+  {
+    "project_sha256": "fb4d987f369b9fb2a2e4cf785366123001aba574951b46d23e2062de93a9e9a4",
+    "grams": 161.67,
+    "seconds": 25660,
+    "time": "7h 7m 40s",
+    "wall_result": "PASS",
+    "longest_wall_mm": 0.71645315,
+    "longest_bridge": [
+      [
+        4.95094595,
+        6.0,
+        270.55,
+        235.57,
+        "Bridge"
+      ]
+    ],
+    "review": [
+      "Review bridge anchoring and span. Bridges do not decide the wall result.",
+      "Confirm Studio Preview, physical tool assignment, plate and sample results before sending.",
+      "Studio logged 20 warning lines. Inspect studio.log.",
+      "Studio logged 1 error lines. Inspect studio.log."
+    ],
+    "plate": "04-Feed"
+  },
+  {
+    "project_sha256": "b152de1c34b630eae2db4fc7fcdd44ef228cff95482d19519795a35ebdbf296d",
+    "grams": 177.06,
+    "seconds": 23057,
+    "time": "6h 24m 16s",
+    "wall_result": "PASS",
+    "longest_wall_mm": 0.68926809,
+    "longest_bridge": [
+      [
+        5.390455,
+        15.2,
+        183.47,
+        192.15,
+        "Bridge"
+      ]
+    ],
+    "review": [
+      "Review bridge anchoring and span. Bridges do not decide the wall result.",
+      "Confirm Studio Preview, physical tool assignment, plate and sample results before sending.",
+      "Studio logged 15 warning lines. Inspect studio.log.",
+      "Studio logged 1 error lines. Inspect studio.log."
+    ],
+    "plate": "05-Slide"
+  },
+  {
+    "project_sha256": "e58887e878f837d378a96fbd310d2ba8d0efb505ea9edb96629594910d3db2b9",
+    "grams": 39.52,
+    "seconds": 7040,
+    "time": "1h 57m 20s",
+    "wall_result": "PASS",
+    "longest_wall_mm": 0.56183248,
+    "longest_bridge": [
+      [
+        1.5944248,
+        45.2,
+        253.61,
+        131.07,
+        "Bridge"
+      ]
+    ],
+    "review": [
+      "Review bridge anchoring and span. Bridges do not decide the wall result.",
+      "Confirm Studio Preview, physical tool assignment, plate and sample results before sending.",
+      "Studio logged 21 warning lines. Inspect studio.log.",
+      "Studio logged 1 error lines. Inspect studio.log."
+    ],
+    "plate": "06-Fasteners"
+  },
+  {
+    "project_sha256": "c0d6f95e88432850343e45e9ee7ad438fb9dfc2672c1ccb6f24f20d4f90c1938",
+    "grams": 22.6,
+    "seconds": 13328,
+    "time": "3h 42m 7s",
+    "wall_result": "PASS",
+    "longest_wall_mm": 0.5652,
+    "longest_bridge": [
+      [
+        3.34120833,
+        1.3,
+        173.95,
+        176.1,
+        "Bridge"
+      ]
+    ],
+    "review": [
+      "initial_layer_line_width 0.24 mm below local 0.20 Standard reference 0.5. Check adhesion.",
+      "initial_layer_infill_line_width 0.24 mm below local 0.20 Standard reference 0.6. Check adhesion.",
+      "Review bridge anchoring and span. Bridges do not decide the wall result.",
+      "Confirm Studio Preview, physical tool assignment, plate and sample results before sending.",
+      "Studio logged 9 warning lines. Inspect studio.log.",
+      "Studio logged 4 error lines. Inspect studio.log."
+    ],
+    "plate": "07-Fine"
+  },
+  {
+    "project_sha256": "8115e28e7744c2b1d90542e90de77b4d1ce5028389a938b11f6c93705b1c7909",
+    "grams": 13.58,
+    "seconds": 1987,
+    "time": "33m 7s",
+    "wall_result": "PASS",
+    "longest_wall_mm": 0.09990616,
+    "longest_bridge": [
+      [
+        4.7979175,
+        23.0,
+        175.06,
+        116.19,
+        "Bridge"
+      ]
+    ],
+    "review": [
+      "Review bridge anchoring and span. Bridges do not decide the wall result.",
+      "Confirm Studio Preview, physical tool assignment, plate and sample results before sending.",
+      "Studio logged 7 warning lines. Inspect studio.log.",
+      "Studio logged 1 error lines. Inspect studio.log."
+    ],
+    "plate": "11-Trial"
+  },
+  {
+    "project_sha256": "c645e4f4d2c9779bf31816e20135b136575077d26168d97872ad2fd721e7ee18",
+    "grams": 314.58,
+    "seconds": 41377,
+    "time": "11h 29m 36s",
+    "wall_result": "PASS",
+    "longest_wall_mm": 0.79966023,
+    "longest_bridge": [
+      [
+        2.6453176,
+        27.0,
+        238.84,
+        175.7,
+        "Bridge"
+      ]
+    ],
+    "review": [
+      "initial_layer_line_width 0.42 mm below local 0.20 Standard reference 0.5. Check adhesion.",
+      "initial_layer_infill_line_width 0.45 mm below local 0.20 Standard reference 0.6. Check adhesion.",
+      "Review bridge anchoring and span. Bridges do not decide the wall result.",
+      "Confirm Studio Preview, physical tool assignment, plate and sample results before sending.",
+      "Studio logged 15 warning lines. Inspect studio.log.",
+      "Studio logged 1 error lines. Inspect studio.log."
+    ],
+    "plate": "12-Bench"
+  },
+  {
+    "project_sha256": "b31e3e80560d470142e66862ce64a6b7d9274e2dafd7f5ff8285dabf0bb741cd",
+    "grams": 74.57,
+    "seconds": 10077,
+    "time": "2h 47m 56s",
+    "wall_result": "PASS",
+    "longest_wall_mm": 0.48580758,
+    "longest_bridge": [
+      [
+        0.79820728,
+        33.2,
+        241.64,
+        107.25,
+        "Bridge"
+      ]
+    ],
+    "review": [
+      "Review bridge anchoring and span. Bridges do not decide the wall result.",
+      "Confirm Studio Preview, physical tool assignment, plate and sample results before sending.",
+      "Studio logged 8 warning lines. Inspect studio.log.",
+      "Studio logged 1 error lines. Inspect studio.log."
+    ],
+    "plate": "13-Controls"
+  }
+]

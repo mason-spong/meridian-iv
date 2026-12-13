@@ -1,0 +1,305 @@
+{
+  "source": "sliced.3mf:Metadata/plate_1.gcode",
+  "scope": "nominal layer wall overlap only",
+  "step_mm": 0.1,
+  "min_rest_mm": 0.1,
+  "max_air_mm": 1.0,
+  "settings": {
+    "brim_type": "no_brim",
+    "curr_bed_type": "Textured PEI Plate",
+    "elefant_foot_compensation": "0.15",
+    "enable_mixed_color_sublayer": "0",
+    "enable_prime_tower": "1",
+    "enable_support": "0",
+    "extruder_nozzle_volume_type": "Standard,Standard,Standard,Standard,Standard,Standard,Standard,TPU285,Standard",
+    "filament_colour": "#FFFFFF;#000000;#042F56;#5B6579;#E4BD68;#A6A9AA",
+    "filament_diameter": "1.75,1.75,1.75,1.75,1.75,1.75",
+    "filament_is_mixed": "0,0,0,0,0,0",
+    "filament_nozzle_map": "0,0,0,0,0,1",
+    "filament_type": "PLA;PLA;PLA;PLA;PLA;PLA",
+    "initial_layer_infill_line_width": "0.6",
+    "initial_layer_line_width": "0.5",
+    "initial_layer_print_height": "0.2",
+    "initial_layer_speed": "50,50",
+    "layer_height": "0.2",
+    "minimum_sparse_infill_area": "15",
+    "outer_wall_speed": "60,60",
+    "print_sequence": "by layer",
+    "print_settings_id": "0.20mm Standard @BBL H3C",
+    "printer_model": "Bambu Lab H3C",
+    "printer_settings_id": "Bambu Lab H3C 0.4 nozzle",
+    "seam_position": "aligned",
+    "sparse_infill_density": "15%",
+    "textured_plate_temp": "55,55,55,55,55,55",
+    "textured_plate_temp_initial_layer": "55,55,55,55,55,55",
+    "wall_generator": "arachne",
+    "wall_loops": "4"
+  },
+  "studio": "02.09.02.65",
+  "time": "1h 57m 20s",
+  "declared_layers": 230,
+  "grams": 39.52,
+  "gcode_sha256": "97f016a5c65335bd60b9c88e8d1881713bde7f18bf174aeadf32427e7d9a4b67",
+  "box": null,
+  "layer2_nearest_overlap_mm": 0.0933,
+  "tool_layers": {},
+  "layers": 230,
+  "wall_result": "PASS",
+  "longest_wall_mm": 0.56183248,
+  "wall_failures": 0,
+  "worst_walls": [
+    [
+      0.56183248,
+      7.6,
+      181.97,
+      169.82,
+      "Inner wall"
+    ],
+    [
+      0.56183248,
+      7.6,
+      136.77,
+      169.82,
+      "Inner wall"
+    ],
+    [
+      0.56183248,
+      7.6,
+      91.57,
+      169.82,
+      "Inner wall"
+    ],
+    [
+      0.47796888,
+      7.6,
+      227.16,
+      169.82,
+      "Inner wall"
+    ],
+    [
+      0.46734623,
+      0.4,
+      258.44,
+      176.36,
+      "Outer wall"
+    ],
+    [
+      0.46734623,
+      0.4,
+      235.84,
+      176.36,
+      "Outer wall"
+    ],
+    [
+      0.46734623,
+      0.4,
+      213.24,
+      176.36,
+      "Outer wall"
+    ],
+    [
+      0.46734623,
+      0.4,
+      190.64,
+      176.36,
+      "Outer wall"
+    ],
+    [
+      0.46734623,
+      0.4,
+      168.04,
+      176.36,
+      "Outer wall"
+    ],
+    [
+      0.46734623,
+      0.4,
+      145.44,
+      176.36,
+      "Outer wall"
+    ]
+  ],
+  "longest_bridge": [
+    [
+      1.5944248,
+      45.2,
+      253.61,
+      131.07,
+      "Bridge"
+    ]
+  ],
+  "run_fields": [
+    "mm",
+    "z",
+    "x",
+    "y",
+    "feature"
+  ],
+  "part_tools": [
+    1,
+    5
+  ],
+  "part_tool_transitions": 58,
+  "tower_layers": 58,
+  "review": [
+    "Review bridge anchoring and span. Bridges do not decide the wall result.",
+    "Confirm Studio Preview, physical tool assignment, plate and sample results before sending.",
+    "Studio logged 21 warning lines. Inspect studio.log.",
+    "Studio logged 1 error lines. Inspect studio.log."
+  ],
+  "feature_mm": {
+    "Inner wall": 212573.56,
+    "Outer wall": 88437.3,
+    "Bottom surface": 1656.39,
+    "Prime tower": 17503.16,
+    "Internal solid infill": 6528.79,
+    "Sparse infill": 36677.56,
+    "Floating vertical shell": 15803.33,
+    "Gap infill": 86.39,
+    "Top surface": 2347.28,
+    "Bridge": 299.18
+  },
+  "checker_sha256": "cd967a5b3f3e43f53a0cbaf27baee8ceedd9b0ad4a1c1a501371044313c629a0",
+  "project_sha256": "e58887e878f837d378a96fbd310d2ba8d0efb505ea9edb96629594910d3db2b9",
+  "project": "06-Fasteners.3mf",
+  "part_g": 36.5,
+  "other_g": 3.02,
+  "seconds": 7040,
+  "tower_g": 3.02,
+  "tower_percent": 7.7,
+  "toolchange_markers": 58,
+  "by_color_g": {
+    "K": 25.96,
+    "S": 13.56
+  },
+  "boxes": {
+    "70-Stud": {
+      "depth": 18.0,
+      "height": 46.0,
+      "width": 15.588455200195312,
+      "x": 88.20577239990234,
+      "y": 121.0,
+      "z": 0.0
+    },
+    "80-Crown": {
+      "depth": 15.39999771118164,
+      "height": 11.599998474121094,
+      "width": 14.5,
+      "x": 88.75,
+      "y": 166.3000030517578,
+      "z": 2.9394531253501555e-09
+    },
+    "71-Stud": {
+      "depth": 18.0,
+      "height": 46.0,
+      "width": 15.588460922241211,
+      "x": 110.80577087402344,
+      "y": 121.0,
+      "z": 0.0
+    },
+    "81-Crown": {
+      "depth": 15.39999771118164,
+      "height": 11.599998474121094,
+      "width": 14.5,
+      "x": 111.3499984741211,
+      "y": 166.3000030517578,
+      "z": 2.9394531253501555e-09
+    },
+    "72-Stud": {
+      "depth": 18.0,
+      "height": 46.0,
+      "width": 15.58845043182373,
+      "x": 133.40577697753906,
+      "y": 121.0,
+      "z": 0.0
+    },
+    "82-Crown": {
+      "depth": 15.39999771118164,
+      "height": 11.599998474121094,
+      "width": 14.500003814697266,
+      "x": 133.9499969482422,
+      "y": 166.3000030517578,
+      "z": 2.9394531253501555e-09
+    },
+    "73-Stud": {
+      "depth": 18.0,
+      "height": 46.0,
+      "width": 15.588460922241211,
+      "x": 156.00576782226562,
+      "y": 121.0,
+      "z": 0.0
+    },
+    "83-Crown": {
+      "depth": 15.39999771118164,
+      "height": 11.599998474121094,
+      "width": 14.49999713897705,
+      "x": 156.5500030517578,
+      "y": 166.3000030517578,
+      "z": 2.9394531253501555e-09
+    },
+    "74-Stud": {
+      "depth": 18.0,
+      "height": 46.0,
+      "width": 15.588456153869629,
+      "x": 178.60577392578125,
+      "y": 121.0,
+      "z": 0.0
+    },
+    "84-Crown": {
+      "depth": 15.39999771118164,
+      "height": 11.599998474121094,
+      "width": 14.500005722045898,
+      "x": 179.14999389648438,
+      "y": 166.3000030517578,
+      "z": 2.9394531253501555e-09
+    },
+    "75-Stud": {
+      "depth": 18.0,
+      "height": 46.0,
+      "width": 15.588447570800781,
+      "x": 201.20578002929688,
+      "y": 121.0,
+      "z": 0.0
+    },
+    "85-Crown": {
+      "depth": 15.39999771118164,
+      "height": 11.599998474121094,
+      "width": 14.5,
+      "x": 201.75,
+      "y": 166.3000030517578,
+      "z": 2.9394531253501555e-09
+    },
+    "76-Stud": {
+      "depth": 18.0,
+      "height": 46.0,
+      "width": 15.588455200195312,
+      "x": 223.80577087402344,
+      "y": 121.0,
+      "z": 0.0
+    },
+    "86-Crown": {
+      "depth": 15.39999771118164,
+      "height": 11.599998474121094,
+      "width": 14.500007629394531,
+      "x": 224.34999084472656,
+      "y": 166.3000030517578,
+      "z": 2.9394531253501555e-09
+    },
+    "77-Stud": {
+      "depth": 18.0,
+      "height": 46.0,
+      "width": 15.588459014892578,
+      "x": 246.40577697753906,
+      "y": 121.0,
+      "z": 0.0
+    },
+    "87-Crown": {
+      "depth": 15.39999771118164,
+      "height": 11.599998474121094,
+      "width": 14.5,
+      "x": 246.9499969482422,
+      "y": 166.3000030517578,
+      "z": 2.9394531253501555e-09
+    }
+  }
+}

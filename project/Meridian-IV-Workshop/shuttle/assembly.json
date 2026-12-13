@@ -1,0 +1,62 @@
+[
+  {
+    "part": "60-Cross-slide",
+    "color": "N",
+    "file": "solids/60-Cross-slide-N.stl",
+    "hex": "#042F56",
+    "group": "cross",
+    "explode": [
+      0,
+      -144,
+      40
+    ]
+  },
+  {
+    "part": "60-Cross-slide",
+    "color": "K",
+    "file": "solids/60-Cross-slide-K.stl",
+    "hex": "#16181C",
+    "group": "cross",
+    "explode": [
+      0,
+      -144,
+      40
+    ]
+  },
+  {
+    "part": "60-Cross-slide",
+    "color": "G",
+    "file": "solids/60-Cross-slide-G.stl",
+    "hex": "#E4BD68",
+    "group": "cross",
+    "explode": [
+      0,
+      -144,
+      40
+    ]
+  },
+  {
+    "part": "60-Cross-slide",
+    "color": "B",
+    "file": "solids/60-Cross-slide-B.stl",
+    "hex": "#5B6579",
+    "group": "cross",
+    "explode": [
+      0,
+      -144,
+      40
+    ]
+  },
+  {
+    "part": "140-Selector",
+    "color": "G",
+    "file": "solids/140-Selector-G.stl",
+    "hex": "#E4BD68",
+    "group": "cross",
+    "explode": [
+      -100,
+      -144,
+      40
+    ]
+  }
+]

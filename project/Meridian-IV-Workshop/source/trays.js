@@ -55,7 +55,73 @@ function printedTower(j){
   temp.rotation.z=Math.atan2(w-y,u-x);temp.updateMatrix();
   tower.setMatrixAt(k,temp.matrix);tower.setColorAt(k,c.set(stockColors[d.getUint8(i+11)]))
  }
- tower.castShadow=tower.receiveShadow=true;tower.name='Prime tower';return tower
+ tower.computeBoundingSphere();
+ // At plate scale each 0.2 mm layer is subpixel. Find repeating four-layer
+ // cycles in the slicer output. Keep transitions, base, and exposed paths
+ // exact. Only a buried repeat can use a single thicker representative.
+ const ends=[0],height=i=>d.getUint16(i*12+8,true);
+ for(let i=1;i<tower.count;i++)if(height(i)!==height(i-1))ends.push(i);
+ ends.push(tower.count);
+ const repeats=l=>{
+  if(l<4||ends[l+1]-ends[l]!==ends[l-3]-ends[l-4])return false;
+  for(let i=ends[l],r=ends[l-4];i<ends[l+1];i++,r++){
+   const a=i*12,b=r*12;
+   if(d.getUint32(a)!==d.getUint32(b)||d.getUint32(a+4)!==d.getUint32(b+4)||
+      d.getUint16(a+10)!==d.getUint16(b+10)||height(i)-height(r)!==Math.round(400*j.layer))return false
+  }
+  return true
+ };
+ const spans=[],prefix=[0],cut=new Map();
+ let maxCap=0;
+ for(let l=0;l<ends.length-1;){
+  const start=l;
+  let stop=l;
+  while(stop<ends.length-1&&stop<l+8&&repeats(stop))stop++;
+  // Never compact a partial cycle or a change of deposition pattern.
+  l+=stop-start>=8?8:stop-start>=4?4:1;
+  const n=prefix[start];
+  spans.push([ends[start],ends[start+1],l-start]);
+  for(let r=start;r<l;r++)prefix[r]=n;
+  prefix[l]=n+ends[start+1]-ends[start]
+ }
+ for(let l=1;l<ends.length;l++){
+  let base=Math.max(0,l-4);
+  while(base&&prefix[base]===prefix[base-1])base--;
+  cut.set(ends[l],[prefix[base],ends[base]]);
+  maxCap=Math.max(maxCap,ends[l]-ends[base])
+ }
+ const make=n=>{
+  const m=new T.InstancedMesh(tower.geometry,tower.material,n);
+  m.instanceColor=new T.InstancedBufferAttribute(new Float32Array(3*n),3);
+  m.boundingSphere=tower.boundingSphere.clone();return m
+ };
+ const body=make(prefix.at(-1)),cap=make(maxCap);
+ function copy(m,to,a,b){
+  m.instanceMatrix.array.set(tower.instanceMatrix.array.subarray(16*a,16*b),16*to);
+  m.instanceColor.array.set(tower.instanceColor.array.subarray(3*a,3*b),3*to)
+ }
+ let offset=0;
+ for(const [a,b,layers] of spans){
+  copy(body,offset,a,b);
+  const extra=j.layer*(layers-1),buf=body.instanceMatrix.array;
+  for(let i=a;i<b;i++,offset++){buf[offset*16+10]+=extra;buf[offset*16+14]+=extra*.5}
+ }
+ const group=new T.Group();group.name='Prime tower';group.count=tower.count;
+ for(const m of [tower,body,cap]){m.castShadow=m.receiveShadow=true;group.add(m)}
+ let previous=-1;
+ group.display=detail=>{
+  group.visible=trays.towers&&group.count>0;
+  if(!group.visible)return;
+  tower.visible=detail;body.visible=!detail&&body.count>0;cap.visible=!detail;
+  if(detail){tower.count=group.count;return}
+  if(previous===group.count)return;
+  const [count,first]=cut.get(group.count);
+  body.count=count;body.visible=count>0;
+  cap.count=group.count-first;copy(cap,0,first,group.count);
+  cap.instanceMatrix.needsUpdate=cap.instanceColor.needsUpdate=true;
+  previous=group.count
+ };
+ return group
 }
 // An illustrative textured sheet in the same millimetre coordinate system
 // as the sliced paths. No external plate model or manufacturer artwork.
@@ -151,7 +217,10 @@ function makeRoads(j,capacity){
   s.fragmentShader='varying vec3 trackColor;varying float beadU;\n'+s.fragmentShader.replace('#include <color_fragment>',`#include <color_fragment>
     diffuseColor.rgb=trackColor*(1.-.15*pow(abs(beadU),6.)*(1.-smoothstep(.35,1.6,fwidth(beadU))));`)
  };
- const m=new T.Mesh(g,mat);m.frustumCulled=false;m.name='Sliced layers';m.receiveShadow=true;
+ // Vertex shader places beads anywhere on the sheet, outside the unit box.
+ const half=j.cutaway.levels.at(-1)*.5;
+ g.boundingSphere=new T.Sphere(v(165,160,half),Math.hypot(170,165,half));
+ const m=new T.Mesh(g,mat);m.name='Sliced layers';m.receiveShadow=true;
  if(j.beads){const old=j.beads.mesh;old.removeFromParent();old.geometry.dispose();old.material.dispose()}
  j.group.add(m);
  return j.beads={mesh:m,xy,zw,capacity}
@@ -160,7 +229,6 @@ function drawLayers(j,k,close){
  const {levels,index}=j.cutaway;
  const last=k===levels.length;
  if(j.tower){
-  j.tower.visible=trays.towers&&k>0;
   j.tower.count=last?j.deposits.byteLength/12:j.towerEnds[k]
  }
  if(k===0||last||!j.trace){
@@ -193,7 +261,10 @@ function drawLayers(j,k,close){
    b.zw.setXYZW(n++,z,h,w,tool);x=u;y=vv;p+=4;
   }
  }
- b.xy.needsUpdate=b.zw.needsUpdate=true;b.mesh.visible=true;b.mesh.geometry.instanceCount=n;
+ for(const a of [b.xy,b.zw]){
+  a.clearUpdateRanges();if(n)a.addUpdateRange(0,4*n);a.needsUpdate=true
+ }
+ b.mesh.visible=n>0;b.mesh.geometry.instanceCount=n;
  j.lastK=k;j.detail=close
 }
 function prepareJob(job,i){
@@ -209,10 +280,10 @@ function prepareJob(job,i){
    while(k<job.tower.count&&job.deposits.getUint16(k*12+8,true)<=z*100+.01)k++;
    job.towerEnds.push(k)
   }
-  job.tower.computeBoundingSphere()
  }
  for(const row of job.objects){
   row.box=new T.Box3(v(...row.lo),v(...row.hi));
+  row.pickBox=row.box.clone().expandByScalar(.05);
   row.mid=row.box.getCenter(v());row.q=new T.Quaternion();
   row.offset=v();row.meshes=[];
   if(row.rot){
@@ -420,7 +491,12 @@ function pickTray(x,y){
  for(const [i,j] of jobs.entries()){
   const hit=ray.intersectObject(j.sheet,false)[0];
   if(hit&&hit.distance<near){near=hit.distance;id=pickId(i)}
-  for(const h of ray.intersectObjects(j.picks,false)){
+  // At rest the job transform is translation only. Reject whole parts
+  // before triangle tests, preserving the exact hit and cut-plane rules.
+  const localRay=ray.ray.clone(),candidates=[];
+  localRay.origin.sub(j.origin);
+  for(const row of j.objects)if(row.meshes[0]?.visible&&localRay.intersectsBox(row.pickBox))candidates.push(...row.meshes);
+  for(const h of ray.intersectObjects(candidates,false)){
    if(!h.object.visible||h.distance>=near)continue;
    if(h.point.z>j.plane.constant+.001){
     if(j.cursor===0||h.object.userData.row.lo[2]>=j.plane.constant-j.origin.z+2.5)continue;
@@ -497,7 +573,10 @@ function poseTrays(){
   const build=ease((u-land)/.04);
   const k=Math.round(j.cutaway.levels.length+(j.cursor-j.cutaway.levels.length)*ease((u-.935)/.065));
   drawLayers(j,k,!t.all&&i===t.index);
-  if(j.tower&&u<.935)j.tower.count=j.towerEnds[Math.round(build*j.cutaway.levels.length)];
+  if(j.tower){
+   if(u<.935)j.tower.count=j.towerEnds[Math.round(build*j.cutaway.levels.length)];
+   j.tower.display(scale*renderer.getPixelRatio()*j.layer>=1)
+  }
   j.sheet.material.emissive.setHex(t.hover===pickId(i)?0x261805:0);
   for(const row of j.objects){
    const carried=!!row.route&&installed(row.n),moving=carried&&u<land;
